@@ -1,6 +1,6 @@
 # Historias de usuario — Seguimiento, cierre, reportes y análisis geográfico
 
-**Responsable:** Karina · **Alcance:** MOD-05 (sin SC-47), MOD-06, MOD-07 y MOD-09 · **20 historias**
+**Responsable:** Karina · **Alcance:** MOD-05 (sin SC-47), MOD-06, MOD-07 y MOD-09 · **19 historias**
 
 **Formato** (ejemplo del profesor): «Como **[rol]**, deseo **[acción]**, considerando al menos **[elementos]**, a fin de **[para qué]**».
 
@@ -66,19 +66,12 @@ Los ID **HU-K01 a HU-K20** son provisionales. Se renumeran al juntar las histori
 
 > Como **Unidad Jurídica (UJIGEV)**, deseo **adjuntar al expediente el comprobante del reintegro**, considerando al menos **el requerimiento al que corresponde, el monto devuelto, la fecha del depósito y el archivo del comprobante**, a fin de **dar por atendido el reintegro y dejar el soporte que permite solicitar la exclusión del Listado de Incumplidos**.
 
-### HU-K08 · Informar la conclusión de las actividades comprometidas
-**Servicio:** ninguno en la tabla 2.3 (ver nota) · **Necesidad:** NG-067
-
-> Como **persona beneficiaria**, deseo **informar a mi Delegación Regional Forestal la conclusión de mis actividades comprometidas y entregar el informe que pida mi programa**, considerando al menos **la fecha de conclusión, los trabajos ejecutados y finalizados y, cuando el programa lo pida, el informe final de actividades con la comprobación de gastos**, a fin de **que PROBOSQUE programe la verificación y pueda cerrar mi apoyo**.
-
-*Nota: el aviso de término a la Delegación Regional Forestal está en CC (por correo electrónico, teléfono o en persona; RO-CC p. 8, fr. VII), RHF (por cualquier medio; RO-RHF p. 17) y PS (por cualquier vía; RO-PS p. 8). El informe final de actividades está en PSAH, con la comprobación de gastos y a más tardar el último día de la vigencia del contrato (RO-PSAH p. 16, fr. XVII), y en CC, en el formato FO-PB-509-A firmado por la persona beneficiaria y el personal comisionado (RO-CC p. 7).*
-
-***Hueco en la tabla 2.3:** la matriz asigna esta necesidad a SC-26 *Aviso e informe de conclusión*, pero ese servicio ya no aparece en la tabla 2.3 y ningún otro dice que recibe el aviso. Hay que pedir que se agregue, por ejemplo a SC-27 o a SC-29.*
-
 ### HU-K09 · Confirmar el cierre del apoyo de una persona beneficiaria
-**Servicio:** SC-29 · **Necesidad:** NG-068
+**Servicio:** SC-29 · **Necesidades:** NG-067 (de HU-K08, pendiente de actualizar en la tabla 2.3 y la matriz), NG-068
 
-> Como **área responsable del programa**, deseo **confirmar el cierre del apoyo de una persona beneficiaria tras comprobar el cumplimiento de sus compromisos**, considerando al menos **el resultado de la visita de campo y de la evaluación documental, y si cumplió el total de lo comprometido o el ajuste autorizado**, a fin de **dar por concluido su apoyo y que el resultado quede consultable para el refrendo y para convocatorias siguientes**.
+> Como **personal de la Delegación Regional Forestal o del área responsable del programa**, deseo **confirmar el cierre del apoyo y, cuando corresponda, registrar la fecha de recepción del aviso de término y adjuntar al expediente el informe final de actividades o la minuta**, considerando al menos **el cumplimiento de todos los compromisos o del ajuste autorizado y los resultados de la visita de campo y la evaluación documental, cuando se realicen**, a fin de **dejar constancia del cierre para el refrendo y futuras convocatorias**.
+
+*Nota: la persona beneficiaria avisa a la Delegación en CC (correo, teléfono o en persona, RO-CC p. 8, fr. VII), RHF y PS (por cualquier medio, RO-RHF p. 17 y RO-PS p. 8). Registrar la fecha de recepción es una decisión de diseño. PSAH pide el informe final con la comprobación de gastos que corresponda, en el plazo del contrato o del Convenio de Concertación (RO-PSAH p. 16, fr. XVII). CC prevé el informe FO-PB-509-A firmado por la persona beneficiaria y el personal comisionado o, en su defecto, la minuta de verificación en campo (RO-CC pp. 7–8).*
 
 *Nota: las cinco reglas con predio tienen el apartado §8.2 «Graduación de las personas beneficiarias» (RO-PSAH p. 18, RO-RHF p. 15, RO-CC p. 16, RO-PS p. 16, RO-MFS p. 23). Los compromisos de varios años se cierran hasta que terminan. En PEG, el cierre del programa en el ejercicio lo acuerda el CASPEG (RO-PEG p. 11).*
 
