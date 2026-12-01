@@ -246,26 +246,73 @@ Se propone una **arquitectura cliente-servidor de tres capas, con un backend mon
 | Capa                  | Herramientas propuestas                         | Responsabilidad                                                                                                          |
 | --------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 | **Presentación**      | React                                           | Mostrar pantallas, formularios, expedientes y resultados en el navegador.                                                |
-| **Lógica de negocio** | Node.js + Express                               | Procesar solicitudes, comprobar permisos, aplicar reglas de cada programa y ejecutar los servicios de los nueve módulos. |
+| **Lógica de negocio** | Node.js + Express                               | Procesar solicitudes, comprobar permisos, aplicar reglas de cada programa y ejecutar los servicios de los módulos del trámite, transversales y específicos. |
 | **Persistencia**      | PostgreSQL y almacenamiento privado de archivos | Conservar datos relacionados, documentos, versiones y evidencias.                                                        |
 
-Los nueve módulos estarían organizados dentro de una misma aplicación de servidor. Cada módulo tendría sus servicios y compartiría información del expediente.
+Los módulos del trámite, transversales y específicos se organizan dentro de una misma aplicación de servidor. Reutilizan información del expediente. El solicitante accede mediante folio y clave privada; el beneficiario cuenta con acceso propio, al igual que Administrador, Personal operativo y Coordinador de programa.
 
 ```mermaid
 flowchart TB
-    U["Usuarios en el navegador"]
-    R["React · Presentación"]
-    B["Node.js + Express<br/>Backend monolítico modular<br/>9 módulos y 30 servicios funcionales"]
-    D[("PostgreSQL<br/>Datos relacionados")]
-    A["Almacenamiento privado<br/>Documentos y evidencias"]
+    SOL["Solicitante sin cuenta permanente"]
+    BEN["Beneficiario con cuenta"]
+    INT["Personal interno<br/>Administrador · Operativo · Coordinador"]
 
-    U --> R
-    R <-->|"Peticiones y respuestas HTTP"| B
-    B <--> D
-    B <--> A
+    subgraph APP["Aplicación web · Monolito modular"]
+        subgraph PRESENTACION["1. Presentación"]
+            PUBLICO["Portal de solicitudes<br/>Convocatorias · Entrega de documentos<br/>Seguimiento con folio y clave privada"]
+            PORTALBEN["Portal del beneficiario<br/>Apoyos · Avisos · Informes<br/>Evidencias y comprobantes"]
+            INTERNO["Portal interno<br/>Gestión de trámites y programas"]
+        end
+
+        subgraph NEGOCIO["2. Lógica de negocio"]
+            SEGUIMIENTO["Verificación de acceso<br/>al trámite del solicitante"]
+            CUENTAS["Autenticación y permisos<br/>Rol · Programa · Región · Expediente"]
+
+            TRAMITE["Módulos del trámite<br/>Convocatoria · Recepción · Evaluación<br/>Contratos · Seguimiento · Cierre"]
+            COMUNES["Servicios transversales<br/>Expedientes · Documentos<br/>Análisis geográfico · Reportes"]
+            ESPECIFICOS["Servicios específicos<br/>RFI · MFS · Guardabosques<br/>Carbono · Mexbosque"]
+
+            ACTIVACION["Activar cuenta de beneficiario<br/>Vinculada al expediente existente"]
+
+            SEGUIMIENTO --> TRAMITE
+            CUENTAS --> TRAMITE
+            CUENTAS --> COMUNES
+            CUENTAS --> ESPECIFICOS
+
+            TRAMITE -->|Reutiliza| COMUNES
+            ESPECIFICOS -->|Reutiliza| COMUNES
+            TRAMITE <-->|Intercambia información| ESPECIFICOS
+
+            TRAMITE -->|Apoyo autorizado registrado| ACTIVACION
+            ACTIVACION --> CUENTAS
+        end
+
+        subgraph PERSISTENCIA["3. Persistencia"]
+            ACCESO["Acceso a datos y archivos"]
+            BD[("Base de datos relacional<br/>Personas · Solicitudes · Expedientes<br/>Cuentas · Permisos · Apoyos")]
+            ARCHIVOS[("Almacenamiento documental<br/>Contratos · Informes · Fotografías<br/>Comprobantes · Cartografía")]
+
+            ACCESO --> BD
+            ACCESO --> ARCHIVOS
+        end
+
+        PUBLICO --> SEGUIMIENTO
+        PORTALBEN --> CUENTAS
+        INTERNO --> CUENTAS
+
+        TRAMITE --> ACCESO
+        COMUNES --> ACCESO
+        ESPECIFICOS --> ACCESO
+        ACTIVACION --> ACCESO
+        CUENTAS --> ACCESO
+    end
+
+    SOL --> PUBLICO
+    BEN --> PORTALBEN
+    INT --> INTERNO
 ```
 
-Los **30 servicios** definidos son funciones del negocio, como recibir solicitudes o tramitar reintegros. Se implementarían dentro de los módulos del backend.
+Los servicios son capacidades del negocio, como recibir solicitudes o tramitar reintegros, y se implementan dentro de los módulos del backend. Los tres portales son vistas de la misma aplicación; la cuenta de beneficiario se activa al registrarse el apoyo autorizado y se vincula a la persona y al expediente existentes.
 
 ## 10. Fuentes de consulta
 
@@ -278,3 +325,23 @@ La trazabilidad completa, con páginas, numerales y vacíos por necesidad, se co
 - [Reglas de Operación de PS 2026](../Comun/Programas%20de%20apoyo/RO_2026_PlantacionesSustentables.pdf).
 - [Reglas de Operación de MFS 2026](../Comun/Programas%20de%20apoyo/RO_2026_ManejoForestalSustentable.pdf).
 - [Manual General de Organización](../Comun/Manual%20Jurídico/dic161d.pdf).
+
+
+## Roles de acceso y arquitectura de la aplicación web
+
+Propuesta de diseño actualizada al **1 de diciembre de 2026**. La aplicación conserva una arquitectura en tres capas y un monolito modular. Los roles agrupan capacidades de acceso; los permisos se delimitan por funciones, programa, región y expediente asignado.
+
+### Roles de acceso
+
+| Rol | Quién lo utiliza | Capacidades |
+| --- | --- | --- |
+| Administrador | Responsable técnico de la aplicación. | Gestionar cuentas, permisos y configuración técnica. |
+| Personal operativo | Personal que atiende los trámites. | Gestionar expedientes, documentos, dictámenes, visitas, datos bancarios, pagos y comprobantes, según sus permisos y programas asignados. |
+| Coordinador de programa | Responsable de coordinar y supervisar un programa. | Gestionar convocatorias, supervisar trámites y registrar asignaciones, reasignaciones y decisiones autorizadas. Consultar resultados y reportes. |
+| Beneficiario | Persona con apoyo autorizado y cuenta vinculada a su expediente. | Consultar sus apoyos y avisos, entregar informes, evidencias o comprobantes y atender requerimientos de sus expedientes. |
+
+El solicitante no tiene una cuenta permanente: presenta su solicitud y consulta su trámite mediante folio y clave privada de seguimiento. Una vez registrado el apoyo autorizado, puede activar su cuenta de beneficiario vinculada a la persona, solicitud y expediente existentes, sin volver a capturar sus datos. La condición de beneficiario corresponde a un programa y ejercicio; no convierte todas las solicitudes de la persona en apoyos autorizados.
+
+Registrar o tramitar un pago no equivale a autorizarlo o ejecutarlo. Los permisos del personal conservan las atribuciones y decisiones del procedimiento correspondiente.
+
+El diagrama de arquitectura y accesos se encuentra en el [punto 9: Arquitectura de la aplicación](#9-arquitectura-de-la-aplicación).
