@@ -40,7 +40,11 @@ Los perfiles se toman de la [propuesta de solución](Alan/Solucion.md#roles-de-a
 
 **Acceso al trámite de la persona solicitante.** SC-04 permite preparar y enviar la solicitud y recuperar el comprobante. El seguimiento se hace mediante folio y clave privada, según la propuesta de solución. El aviso de faltantes de SC-55 se dirige a la persona solicitante. La revisión de restricciones y documentos es una acción interna.
 
-Referencias para las acciones por función. [Matriz y catálogo de Alan](Alan/Arquitectura_y_matriz_de_servicios.md#3-catálogo-general-de-servicios) · [Historias consolidadas y matrices](<../historias/Historias de usuario.pdf>) · [Seguimiento, cierre, reportes y SIG](Karina/Historias_de_usuario_Karina.md)
+Referencias para las acciones por función. [Matriz y catálogo de Alan](Alan/Arquitectura_y_matriz_de_servicios.md#3-catálogo-general-de-servicios) · [Historias de Leo y Octavio](<historias de usuario.md>) · [Historias de Karina](Karina/Historias_de_usuario_Karina.md)
+
+## Entregas
+
+[Plan de entregas de historias de usuario](entregas.md)
 
 ## Matriz de necesidades × módulos y servicios
 
