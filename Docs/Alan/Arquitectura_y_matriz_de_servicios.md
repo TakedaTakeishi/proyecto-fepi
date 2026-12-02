@@ -432,7 +432,7 @@ flowchart TB
 
     subgraph APP["Aplicación web · Monolito modular"]
         subgraph PRESENTACION["1. Presentación"]
-            PUBLICO["Portal de solicitudes<br/>Convocatorias · Entrega de documentos<br/>Seguimiento con folio y clave privada"]
+            PUBLICO["Portal de solicitudes<br/>Convocatorias · Entrega de documentos<br/>Seguimiento con folio y clave privada<br/>Datos geobosque"]
             PORTALBEN["Portal del beneficiario<br/>Apoyos · Avisos · Informes<br/>Evidencias y comprobantes"]
             INTERNO["Portal interno<br/>Gestión de trámites y programas"]
         end
@@ -441,7 +441,7 @@ flowchart TB
             SEGUIMIENTO["Verificación de acceso<br/>al trámite del solicitante"]
             CUENTAS["Autenticación y permisos<br/>Rol · Programa · Región · Expediente"]
 
-            TRAMITE["Módulos del trámite<br/>Convocatoria · Recepción · Evaluación<br/>Contratos · Seguimiento · Cierre"]
+            TRAMITE["Módulos del trámite<br/>Convocatoria · Recepción · Evaluación<br/>Contratos · Seguimiento · Cierre<br/> Geobosque"]
             COMUNES["Servicios transversales<br/>Expedientes · Documentos<br/>Análisis geográfico · Reportes"]
             ESPECIFICOS["Servicios específicos<br/>RFI · MFS · Guardabosques<br/>Carbono · Mexbosque"]
 
@@ -462,7 +462,7 @@ flowchart TB
 
         subgraph PERSISTENCIA["3. Persistencia"]
             ACCESO["Acceso a datos y archivos"]
-            BD[("Base de datos relacional<br/>Personas · Solicitudes · Expedientes<br/>Cuentas · Permisos · Apoyos")]
+            BD[("Base de datos relacional<br/>Personas · Solicitudes · Expedientes<br/>Cuentas · Permisos · Apoyos<br/>datosGIS")]
             ARCHIVOS[("Almacenamiento documental<br/>Contratos · Informes · Fotografías<br/>Comprobantes · Cartografía")]
 
             ACCESO --> BD
