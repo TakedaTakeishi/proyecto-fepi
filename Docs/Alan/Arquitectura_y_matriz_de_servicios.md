@@ -403,3 +403,86 @@ Los recorridos explican las entradas y resultados de los servicios de la tabla 2
 | Evidencias de campo     | SC-27 registra evidencias y resultado de revisión → SC-28 consulta → se utilizan como antecedente del pago o cierre correspondiente.                               | Consultar evidencias no equivale a autorizar un pago o cierre.                                             |
 | Incumplimientos         | SC-30 registra incumplimiento y resolución autorizada → actualiza la situación del beneficiario y el listado aplicable.                                            | La baja del programa y la exclusión del Listado de Incumplidos son actuaciones distintas.                 |
 | Sustituciones PEG       | SE-04 registra evaluación mensual → se registra la baja autorizada cuando proceda → SE-05 registra sustitución aprobada por CASPEG → SC-36 actualiza el padrón. | La sustitución puede provenir de la lista de espera o de personas registradas que cumplan los requisitos. |
+
+
+## Roles de acceso y arquitectura de la aplicación web
+
+Propuesta de diseño actualizada al **1 de diciembre de 2026**. La aplicación conserva una arquitectura en tres capas y un monolito modular. Los roles agrupan capacidades de acceso; los permisos se delimitan por funciones, programa, región y expediente asignado.
+
+### Roles de acceso
+
+| Rol | Quién lo utiliza | Capacidades |
+| --- | --- | --- |
+| Administrador | Responsable técnico de la aplicación. | Gestionar cuentas, permisos y configuración técnica. |
+| Personal operativo | Personal que atiende los trámites. | Gestionar expedientes, documentos, dictámenes, visitas, datos bancarios, pagos y comprobantes, según sus permisos y programas asignados. |
+| Coordinador de programa | Responsable de coordinar y supervisar un programa. | Gestionar convocatorias, supervisar trámites y registrar asignaciones, reasignaciones y decisiones autorizadas. Consultar resultados y reportes. |
+| Beneficiario | Persona con apoyo autorizado y cuenta vinculada a su expediente. | Consultar sus apoyos y avisos, entregar informes, evidencias o comprobantes y atender requerimientos de sus expedientes. |
+
+El solicitante no tiene una cuenta permanente: presenta su solicitud y consulta su trámite mediante folio y clave privada de seguimiento. Una vez registrado el apoyo autorizado, puede activar su cuenta de beneficiario vinculada a la persona, solicitud y expediente existentes, sin volver a capturar sus datos. La condición de beneficiario corresponde a un programa y ejercicio; no convierte todas las solicitudes de la persona en apoyos autorizados.
+
+Registrar o tramitar un pago no equivale a autorizarlo o ejecutarlo. Los permisos del personal conservan las atribuciones y decisiones del procedimiento correspondiente.
+
+### Diagrama de arquitectura y accesos
+
+```mermaid
+flowchart TB
+    SOL["Solicitante sin cuenta permanente"]
+    BEN["Beneficiario con cuenta"]
+    INT["Personal interno<br/>Administrador · Operativo · Coordinador"]
+
+    subgraph APP["Aplicación web · Monolito modular"]
+        subgraph PRESENTACION["1. Presentación"]
+            PUBLICO["Portal de solicitudes<br/>Convocatorias · Entrega de documentos<br/>Seguimiento con folio y clave privada"]
+            PORTALBEN["Portal del beneficiario<br/>Apoyos · Avisos · Informes<br/>Evidencias y comprobantes"]
+            INTERNO["Portal interno<br/>Gestión de trámites y programas"]
+        end
+
+        subgraph NEGOCIO["2. Lógica de negocio"]
+            SEGUIMIENTO["Verificación de acceso<br/>al trámite del solicitante"]
+            CUENTAS["Autenticación y permisos<br/>Rol · Programa · Región · Expediente"]
+
+            TRAMITE["Módulos del trámite<br/>Convocatoria · Recepción · Evaluación<br/>Contratos · Seguimiento · Cierre"]
+            COMUNES["Servicios transversales<br/>Expedientes · Documentos<br/>Análisis geográfico · Reportes"]
+            ESPECIFICOS["Servicios específicos<br/>RFI · MFS · Guardabosques<br/>Carbono · Mexbosque"]
+
+            ACTIVACION["Activar cuenta de beneficiario<br/>Vinculada al expediente existente"]
+
+            SEGUIMIENTO --> TRAMITE
+            CUENTAS --> TRAMITE
+            CUENTAS --> COMUNES
+            CUENTAS --> ESPECIFICOS
+
+            TRAMITE -->|Reutiliza| COMUNES
+            ESPECIFICOS -->|Reutiliza| COMUNES
+            TRAMITE <-->|Intercambia información| ESPECIFICOS
+
+            TRAMITE -->|Apoyo autorizado registrado| ACTIVACION
+            ACTIVACION --> CUENTAS
+        end
+
+        subgraph PERSISTENCIA["3. Persistencia"]
+            ACCESO["Acceso a datos y archivos"]
+            BD[("Base de datos relacional<br/>Personas · Solicitudes · Expedientes<br/>Cuentas · Permisos · Apoyos")]
+            ARCHIVOS[("Almacenamiento documental<br/>Contratos · Informes · Fotografías<br/>Comprobantes · Cartografía")]
+
+            ACCESO --> BD
+            ACCESO --> ARCHIVOS
+        end
+
+        PUBLICO --> SEGUIMIENTO
+        PORTALBEN --> CUENTAS
+        INTERNO --> CUENTAS
+
+        TRAMITE --> ACCESO
+        COMUNES --> ACCESO
+        ESPECIFICOS --> ACCESO
+        ACTIVACION --> ACCESO
+        CUENTAS --> ACCESO
+    end
+
+    SOL --> PUBLICO
+    BEN --> PORTALBEN
+    INT --> INTERNO
+```
+
+Los tres portales son vistas de la misma aplicación, no sistemas independientes. Activar la cuenta de beneficiario reutiliza la persona, solicitud y expediente ya registrados. El control de acceso se realiza en la lógica de negocio, además de mostrar en cada portal las acciones permitidas.
