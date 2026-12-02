@@ -94,7 +94,7 @@ Estas tareas aparecen en **4 o 5 de los 5 programas con predio** (PSAH, RHF, CC,
 | Detección de traslapes entre polígonos de todos los programas | Ventana de traslape (años) y si excluye o solo resta puntos |
 | Visor para dictamen y supervisión | Causas de baja espaciales (porcentaje de cambio permitido) |
 
-**Relación con la tabla de necesidades:** este núcleo atiende [NG-011](<../TABLA_NECESIDADES.md>) (registrar la geometría del polígono), [NG-012](<../TABLA_NECESIDADES.md>) y [NG-013](<../TABLA_NECESIDADES.md>) (cobertura y cruce con información institucional, hoy en Baja por Geobosques), [NG-014](<../TABLA_NECESIDADES.md>) (cambios de cobertura) y [NG-073](<../TABLA_NECESIDADES.md>) (GPS y fotos de campo). El complemento con las funcionalidades no geoespaciales está en [Docs/Joni/FUNCIONALIDADES_por_programa.md](<../Joni/FUNCIONALIDADES_por_programa.md>).
+**Relación con la tabla de necesidades:** este núcleo atiende [NG-011](<../TABLA_NECESIDADES.md>) (registrar la geometría del polígono), [NG-012](<../TABLA_NECESIDADES.md>) y [NG-013](<../TABLA_NECESIDADES.md>) (cobertura y cruce con información institucional, hoy en Baja por Geobosques), [NG-014](<../TABLA_NECESIDADES.md>) (cambios de cobertura) y [NG-073](<../TABLA_NECESIDADES.md>) (GPS y fotos de campo). El complemento con las funcionalidades no geoespaciales está en [Docs/Joni/Programas de apoyo/FUNCIONALIDADES_por_programa.md](<../Joni/Programas%20de%20apoyo/FUNCIONALIDADES_por_programa.md>).
 
 ---
 
@@ -129,4 +129,4 @@ Estas tareas aparecen en **4 o 5 de los 5 programas con predio** (PSAH, RHF, CC,
 | GUIA | Guía del Proyecto Técnico de Restauración Forestal Integral 2026 | [GUÍA_ProyectoTécnico_RestauraciónForestalIntegral_2026.pdf](<../Comun/Programas%20de%20apoyo/GUÍA_ProyectoTécnico_RestauraciónForestalIntegral_2026.pdf>) |
 | CONV | Convocatoria 2026 de los Programas de Apoyo | [CONVOCATORIA_2026_Programas_Apoyo.pdf](<../Comun/Programas%20de%20apoyo/CONVOCATORIA_2026_Programas_Apoyo.pdf>) |
 | TABLA-NG | Tabla maestra de necesidades (NG-###) | [TABLA_NECESIDADES.md](<../TABLA_NECESIDADES.md>) |
-| FUNC | Funcionalidades no geoespaciales por programa (complemento de este documento) | [FUNCIONALIDADES_por_programa.md](<../Joni/FUNCIONALIDADES_por_programa.md>) |
+| FUNC | Funcionalidades no geoespaciales por programa (complemento de este documento) | [FUNCIONALIDADES_por_programa.md](<../Joni/Programas%20de%20apoyo/FUNCIONALIDADES_por_programa.md>) |

@@ -9,7 +9,7 @@
 Todas de la rama `main`, commit `cbf911f` (29-nov-2026):
 
 - **Servicios:** tabla 2.3 de `Docs/modulos.md`.
-- **Necesidades que atiende cada historia:** matriz §4 de `Docs/Alan/Arquitectura_y_matriz_de_servicios.md`, solo las marcas **G** (la necesidad generó el servicio). Cuando un servicio de la matriz se fusionó en otro de la tabla 2.3, se indica según `Docs/Joni/BITACORA_TABLA_2.3_2026-11-27.md` o según el texto de la tabla 2.3.
+- **Necesidades que atiende cada historia:** matriz §4 de `Docs/Alan/Arquitectura_y_matriz_de_servicios.md`, solo las marcas **G** (la necesidad generó el servicio). Cuando un servicio de la matriz se fusionó en otro de la tabla 2.3, se indica según `Docs/Joni/Revisiones/BITACORA_TABLA_2.3_2026-11-27.md` o según el texto de la tabla 2.3.
 - **Roles:** columna *Stakeholder* de `Docs/TABLA_NECESIDADES.md`. Se nombra el cargo o el área, no a la persona.
 - **Reglas por programa:** Reglas de Operación 2026 en `Docs/Comun/Programas de apoyo/`. Las páginas son las del PDF.
 

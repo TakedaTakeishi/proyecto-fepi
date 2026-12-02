@@ -381,7 +381,7 @@ Se cotejaron los documentos locales y las páginas citadas para condiciones de p
 Referencias de análisis complementario
 
 - [Tabla maestra de necesidades](../TABLA_NECESIDADES.md).
-- [Funcionalidades por programa, Joni](../Joni/FUNCIONALIDADES_por_programa.md).
+- [Funcionalidades por programa, Joni](../Joni/Programas%20de%20apoyo/FUNCIONALIDADES_por_programa.md).
 - [Tareas GIS por programa, Karina](../Karina/Tareas_GIS_por_programa.md).
 - [Propuesta anterior](Solucion.md).
 
