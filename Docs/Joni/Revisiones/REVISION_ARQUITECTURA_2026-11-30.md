@@ -6,7 +6,7 @@ El profesor quiere poder tomar una necesidad, ver qué servicios la atienden y e
 
 ## De qué partimos
 
-Los merges en `main` reunieron la tabla 2.3 con **38 servicios**, incluido Mexbosque, y las historias de [Octavio](<../../Octavio/Historias de usuario.md>), [Karina](../../Karina/Historias_de_usuario_Karina.md), Leonardo (`historias/Historias_de_usuario_Leonardo.md`) y Alan (Mexbosque). Hay **60 historias de partida** antes de revisar duplicidades y cobertura. También están los [mockups de Karina](../Mockups/) y la [propuesta de solución](../../Alan/Solucion.md).
+Los merges en `main` reunieron la tabla 2.3 con **38 servicios**, incluido Mexbosque, y las aportaciones iniciales de Octavio, Karina, Leonardo y Alan. La revisión partió de **60 historias** antes de revisar duplicidades y cobertura. Las versiones actualizadas están en el [PDF consolidado](<../../../historias/Historias de usuario.pdf>) y en el [bloque revisado de Karina](../../Karina/Historias_de_usuario_Karina.md). También están los [mockups de Karina](../Mockups/) y la [propuesta de solución](../../Alan/Solucion.md).
 
 Para la revisión, usar [`Docs/modulos.md`](../../modulos.md) como punto de entrada. Ahí van la tabla 2.3, los perfiles y accesos, la lista de entregas y el resumen de arquitectura, con enlaces a la solución, a las historias y a las dos matrices.
 
