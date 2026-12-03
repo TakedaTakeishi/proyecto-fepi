@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1440" height="900" viewBox="0 0 1440 900" id="svg-0">
+  <title id="title-1">Comprobante de entrega</title>
+  <g inkscape:label="Fondo" id="g-2" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="900" fill="#ffffff" rx="0" id="rect-3"/>
+  </g>
+  <g inkscape:label="Cabecera" id="g-4" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="72" fill="#ffffff" rx="0" id="rect-5"/>
+    <path d="M0 71h1440" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-6"/>
+    <g transform="translate(32,20)" inkscape:label="Símbolo forestal" id="g-7">
+      <path d="M0 26l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-8"/>
+      <path d="M0 20l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-9"/>
+      <path d="M0 14l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-10"/>
+    </g>
+    <text x="66" y="47" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#202020" id="text-11">PROBOSQUE</text>
+    <path d="M240 21v30" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-12"/>
+    <text x="264" y="45" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="500" fill="#545454" id="text-13">Programas de apoyo</text>
+    <text x="1396" y="45" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="500" fill="#545454" text-anchor="end" id="text-14">Espacio de la persona solicitante</text>
+  </g>
+  <g inkscape:label="Identificación de la vista" id="g-15" inkscape:groupmode="layer">
+    <text x="72" y="113" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-16">Recepción</text>
+    <text x="72" y="174" font-family="Noto Serif, Georgia, serif" font-size="39" font-weight="500" fill="#202020" id="text-17">Comprobante de entrega</text>
+    <text x="72" y="213" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="20" font-weight="400" fill="#545454" id="text-18">Consulta o descarga el comprobante de tu solicitud.</text>
+    <rect x="1190" y="142" width="118" height="30" fill="#f3f3f3" rx="15" id="rect-19"/>
+    <circle cx="1205" cy="157" r="3.7" fill="#545454" id="circle-20"/>
+    <text x="1216" y="162" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="15" font-weight="600" fill="#202020" id="text-21">Disponible</text>
+  </g>
+  <g inkscape:label="Pie de pantalla" id="g-22" inkscape:groupmode="layer">
+    <path d="M0 864h1440" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-23"/>
+    <text x="32" y="887" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#545454" id="text-24">Ejemplo de uso con datos ilustrativos</text>
+    <text x="1416" y="887" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="13" font-weight="600" fill="#545454" text-anchor="end" id="text-25">PROBOSQUE</text>
+  </g>
+  <g inkscape:label="Comprobante recuperado" id="g-26" inkscape:groupmode="layer">
+    <rect x="72" y="249" width="824" height="563" fill="#ffffff" stroke="#cdcdcd" rx="7" id="rect-27"/>
+    <text x="96" y="292" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="23" font-weight="650" fill="#202020" id="text-28">Comprobante de recepción</text>
+    <path d="M96 311h776" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-29"/>
+    <g inkscape:label="Vista del documento" id="g-30">
+      <rect x="98" y="334" width="770" height="421" fill="#f1f1f1" stroke="#cdcdcd" rx="5" id="rect-31"/>
+      <rect x="122" y="353" width="722" height="383" fill="#ffffff" stroke="#cdcdcd" rx="0" id="rect-32"/>
+      <text x="144" y="391" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#202020" id="text-33">PROBOSQUE</text>
+      <path d="M144 405h678" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-34"/>
+      <text x="144" y="440" font-family="Noto Serif, Georgia, serif" font-size="23" font-weight="500" fill="#202020" id="text-35">Recepción de solicitud</text>
+      <text x="144" y="475" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#202020" id="text-36">PSAH · Ejercicio 2026</text>
+      <text x="144" y="505" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#202020" id="text-37">Persona solicitante     Ejido El Encinal</text>
+      <text x="144" y="535" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#202020" id="text-38">Predio     El Encinal</text>
+      <text x="144" y="565" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#202020" id="text-39">Delegación receptora     Valle de Bravo</text>
+      <text x="144" y="595" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#202020" id="text-40">Fecha de entrega     12 feb 2026</text>
+      <text x="144" y="625" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#202020" id="text-41">Folio de solicitud     PSAH-026</text>
+      <text x="144" y="655" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#202020" id="text-42">Documentación completa     17 feb 2026</text>
+    </g>
+    <rect x="920" y="249" width="450" height="563" fill="#ffffff" stroke="#cdcdcd" rx="7" id="rect-43"/>
+    <text x="944" y="292" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="23" font-weight="650" fill="#202020" id="text-44">Recuperar comprobante</text>
+    <path d="M944 311h402" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-45"/>
+    <g inkscape:label="Folio de solicitud" id="g-46">
+      <text x="946" y="355" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="600" fill="#202020" id="text-47">Folio de solicitud</text>
+      <rect x="946" y="364" width="398" height="43" fill="#ffffff" stroke="#aaaaaa" rx="4" id="rect-48"/>
+      <text x="958" y="392" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#202020" id="text-49">PSAH-026</text>
+    </g>
+    <g inkscape:label="Consultar comprobante" id="g-50">
+      <rect x="946" y="435" width="398" height="44" fill="#ffffff" stroke="#cdcdcd" rx="5" id="rect-51"/>
+      <text x="1145.0" y="463" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="600" fill="#202020" text-anchor="middle" id="text-52">Consultar comprobante</text>
+    </g>
+    <g inkscape:label="Documento disponible" id="g-53">
+      <rect x="946" y="538" width="398" height="107" fill="#f3f3f3" rx="5" id="rect-54"/>
+      <text x="962" y="564" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="650" fill="#202020" id="text-55">Documento disponible</text>
+      <text x="962" y="593" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#202020" id="text-56">Incluye el asiento de recepción</text>
+      <text x="962" y="618" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#202020" id="text-57">y la fecha de integración.</text>
+    </g>
+    <g inkscape:label="Descargar comprobante" id="g-58">
+      <rect x="946" y="738" width="398" height="44" fill="#202020" stroke="#202020" rx="5" id="rect-59"/>
+      <text x="1145.0" y="766" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="600" fill="#ffffff" text-anchor="middle" id="text-60">Descargar comprobante</text>
+    </g>
+  </g>
+</svg>

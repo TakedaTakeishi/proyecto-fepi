@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1440" height="900" viewBox="0 0 1440 900" id="svg-0">
+  <title id="title-1">Dictaminación de la solicitud</title>
+  <g inkscape:label="Fondo" id="g-2" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="900" fill="#ffffff" rx="0" id="rect-3"/>
+  </g>
+  <g inkscape:label="Cabecera" id="g-4" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="72" fill="#ffffff" rx="0" id="rect-5"/>
+    <path d="M0 71h1440" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-6"/>
+    <g transform="translate(32,20)" inkscape:label="Símbolo forestal" id="g-7">
+      <path d="M0 26l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-8"/>
+      <path d="M0 20l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-9"/>
+      <path d="M0 14l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-10"/>
+    </g>
+    <text x="66" y="47" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#202020" id="text-11">PROBOSQUE</text>
+    <path d="M240 21v30" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-12"/>
+    <text x="264" y="45" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="500" fill="#545454" id="text-13">Gestión documental</text>
+    <text x="1396" y="45" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="500" fill="#545454" text-anchor="end" id="text-14">Área de trabajo</text>
+  </g>
+  <g inkscape:label="Navegación del trámite" id="g-15" inkscape:groupmode="layer">
+    <rect x="0" y="73" width="232" height="790" fill="#f5f5f5" rx="0" id="rect-16"/>
+    <text x="26" y="119" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="650" fill="#202020" id="text-17">Programas de apoyo</text>
+    <text x="32" y="171" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-18">Convocatorias</text>
+    <text x="32" y="222" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-19">Recepción</text>
+    <text x="32" y="273" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-20">Cartografía</text>
+    <rect x="12" y="297" width="206" height="42" fill="#e1e1e1" rx="5" id="rect-21"/>
+    <rect x="12" y="305" width="3" height="26" fill="#202020" rx="0" id="rect-22"/>
+    <text x="32" y="324" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="650" fill="#202020" id="text-23">Dictámenes</text>
+    <text x="32" y="375" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-24">Asignación</text>
+    <text x="32" y="426" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-25">Contratos</text>
+    <text x="32" y="477" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-26">Ministraciones</text>
+    <path d="M25 556h178" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-27"/>
+    <text x="26" y="588" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-28">Ejercicio 2026</text>
+  </g>
+  <g inkscape:label="Identificación de la vista" id="g-29" inkscape:groupmode="layer">
+    <text x="274" y="113" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-30">Programas de apoyo   /   Dictámenes</text>
+    <text x="274" y="174" font-family="Noto Serif, Georgia, serif" font-size="39" font-weight="500" fill="#202020" id="text-31">Dictaminación de la solicitud</text>
+    <text x="274" y="213" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="20" font-weight="400" fill="#545454" id="text-32">PSAH-026 · El Encinal · PSAH 2026</text>
+  </g>
+  <g inkscape:label="Pie de pantalla" id="g-33" inkscape:groupmode="layer">
+    <path d="M0 864h1440" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-34"/>
+    <text x="32" y="887" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#545454" id="text-35">Ejemplo de uso con datos ilustrativos</text>
+    <text x="1416" y="887" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="13" font-weight="600" fill="#545454" text-anchor="end" id="text-36">PROBOSQUE</text>
+  </g>
+  <g inkscape:label="Dictamen jurídico" id="g-37" inkscape:groupmode="layer">
+    <rect x="274" y="249" width="720" height="563" fill="#ffffff" stroke="#cdcdcd" rx="7" id="rect-38"/>
+    <text x="298" y="292" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="23" font-weight="650" fill="#202020" id="text-39">Evaluación del expediente</text>
+    <path d="M298 311h672" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-40"/>
+    <text x="307" y="353" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="650" fill="#202020" id="text-41">Dictamen jurídico</text>
+    <rect x="298" y="364" width="230" height="3" fill="#202020" rx="0" id="rect-42"/>
+    <text x="537" y="353" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#545454" id="text-43">Dictamen técnico</text>
+    <rect x="528" y="364" width="230" height="1" fill="#cdcdcd" rx="0" id="rect-44"/>
+    <g inkscape:label="Área que emite" id="g-45">
+      <text x="298" y="420" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="600" fill="#202020" id="text-46">Área que emite</text>
+      <rect x="298" y="429" width="670" height="43" fill="#ffffff" stroke="#aaaaaa" rx="4" id="rect-47"/>
+      <text x="310" y="457" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#202020" id="text-48">Unidad Jurídica</text>
+    </g>
+    <g inkscape:label="Resultado del dictamen" id="g-49">
+      <text x="298" y="515" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="600" fill="#202020" id="text-50">Resultado del dictamen</text>
+      <rect x="298" y="524" width="670" height="43" fill="#ffffff" stroke="#aaaaaa" rx="4" id="rect-51"/>
+      <text x="310" y="552" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#202020" id="text-52">Solicitud jurídicamente procedente</text>
+    </g>
+    <g inkscape:label="Fundamento del resultado" id="g-53">
+      <rect x="298" y="605" width="670" height="107" fill="#f3f3f3" rx="5" id="rect-54"/>
+      <text x="314" y="631" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="650" fill="#202020" id="text-55">Fundamento del resultado</text>
+      <text x="314" y="660" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#202020" id="text-56">Acreditación del predio y representación del núcleo agrario</text>
+      <text x="314" y="685" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#202020" id="text-57">revisadas con la documentación vigente.</text>
+    </g>
+    <text x="298" y="770" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="550" fill="#202020" id="text-58">Dictamen adjunto</text>
+    <text x="475" y="770" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="400" fill="#202020" id="text-59">Dictamen jurídico · PSAH-026.pdf</text>
+  </g>
+  <g inkscape:label="Registro del dictamen" id="g-60" inkscape:groupmode="layer">
+    <rect x="1018" y="249" width="374" height="563" fill="#ffffff" stroke="#cdcdcd" rx="7" id="rect-61"/>
+    <text x="1042" y="292" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="23" font-weight="650" fill="#202020" id="text-62">Registro del dictamen</text>
+    <path d="M1042 311h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-63"/>
+    <text x="1042" y="352" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-64">Folio de solicitud</text>
+    <text x="1042" y="381" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-65">PSAH-026</text>
+    <path d="M1042 395h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-66"/>
+    <text x="1042" y="436" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-67">Predio</text>
+    <text x="1042" y="465" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-68">El Encinal</text>
+    <path d="M1042 479h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-69"/>
+    <text x="1042" y="520" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-70">Etapa</text>
+    <text x="1042" y="549" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-71">Clasificación preliminar</text>
+    <path d="M1042 563h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-72"/>
+    <g inkscape:label="Registrar dictamen" id="g-73">
+      <rect x="1042" y="738" width="326" height="44" fill="#202020" stroke="#202020" rx="5" id="rect-74"/>
+      <text x="1205.0" y="766" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="600" fill="#ffffff" text-anchor="middle" id="text-75">Registrar dictamen</text>
+    </g>
+  </g>
+</svg>

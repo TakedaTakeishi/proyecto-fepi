@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1440" height="900" viewBox="0 0 1440 900" id="svg-0">
+  <title id="title-1">Primera ministración</title>
+  <g inkscape:label="Fondo" id="g-2" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="900" fill="#ffffff" rx="0" id="rect-3"/>
+  </g>
+  <g inkscape:label="Cabecera" id="g-4" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="72" fill="#ffffff" rx="0" id="rect-5"/>
+    <path d="M0 71h1440" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-6"/>
+    <g transform="translate(32,20)" inkscape:label="Símbolo forestal" id="g-7">
+      <path d="M0 26l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-8"/>
+      <path d="M0 20l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-9"/>
+      <path d="M0 14l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-10"/>
+    </g>
+    <text x="66" y="47" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#202020" id="text-11">PROBOSQUE</text>
+    <path d="M240 21v30" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-12"/>
+    <text x="264" y="45" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="500" fill="#545454" id="text-13">Gestión documental</text>
+    <text x="1396" y="45" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="500" fill="#545454" text-anchor="end" id="text-14">Área de trabajo</text>
+  </g>
+  <g inkscape:label="Navegación del trámite" id="g-15" inkscape:groupmode="layer">
+    <rect x="0" y="73" width="232" height="790" fill="#f5f5f5" rx="0" id="rect-16"/>
+    <text x="26" y="119" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="650" fill="#202020" id="text-17">Programas de apoyo</text>
+    <text x="32" y="171" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-18">Convocatorias</text>
+    <text x="32" y="222" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-19">Recepción</text>
+    <text x="32" y="273" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-20">Cartografía</text>
+    <text x="32" y="324" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-21">Dictámenes</text>
+    <text x="32" y="375" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-22">Asignación</text>
+    <text x="32" y="426" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-23">Contratos</text>
+    <rect x="12" y="450" width="206" height="42" fill="#e1e1e1" rx="5" id="rect-24"/>
+    <rect x="12" y="458" width="3" height="26" fill="#202020" rx="0" id="rect-25"/>
+    <text x="32" y="477" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="650" fill="#202020" id="text-26">Ministraciones</text>
+    <path d="M25 556h178" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-27"/>
+    <text x="26" y="588" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-28">Ejercicio 2026</text>
+  </g>
+  <g inkscape:label="Identificación de la vista" id="g-29" inkscape:groupmode="layer">
+    <text x="274" y="113" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-30">Programas de apoyo   /   Ministraciones</text>
+    <text x="274" y="174" font-family="Noto Serif, Georgia, serif" font-size="39" font-weight="500" fill="#202020" id="text-31">Primera ministración</text>
+    <text x="274" y="213" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="20" font-weight="400" fill="#545454" id="text-32">PSAH-026 · El Encinal · PSAH 2026</text>
+    <rect x="1190" y="142" width="182" height="30" fill="#f3f3f3" rx="15" id="rect-33"/>
+    <circle cx="1205" cy="157" r="3.7" fill="#545454" id="circle-34"/>
+    <text x="1216" y="162" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="15" font-weight="600" fill="#202020" id="text-35">Lista para trámite</text>
+  </g>
+  <g inkscape:label="Pie de pantalla" id="g-36" inkscape:groupmode="layer">
+    <path d="M0 864h1440" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-37"/>
+    <text x="32" y="887" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#545454" id="text-38">Ejemplo de uso con datos ilustrativos</text>
+    <text x="1416" y="887" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="13" font-weight="600" fill="#545454" text-anchor="end" id="text-39">PROBOSQUE</text>
+  </g>
+  <g inkscape:label="Control de la ministración" id="g-40" inkscape:groupmode="layer">
+    <rect x="274" y="249" width="720" height="563" fill="#ffffff" stroke="#cdcdcd" rx="7" id="rect-41"/>
+    <text x="298" y="292" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="23" font-weight="650" fill="#202020" id="text-42">Pago del apoyo</text>
+    <path d="M298 311h672" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-43"/>
+    <text x="300" y="359" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="600" fill="#545454" id="text-44">Primera ministración · 70 %</text>
+    <text x="300" y="424" font-family="Noto Serif, Georgia, serif" font-size="48" font-weight="500" fill="#202020" id="text-45">$58,800.00</text>
+    <text x="300" y="475" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-46">Apoyo aprobado</text>
+    <text x="300" y="504" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-47">$84,000.00</text>
+    <path d="M300 518h310" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-48"/>
+    <text x="637" y="475" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-49">Medio de pago</text>
+    <text x="637" y="504" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-50">Cheque</text>
+    <path d="M637 518h325" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-51"/>
+    <g inkscape:label="Contrato de adhesión firmado" id="g-52">
+      <path d="M302 568h15l7 7v21h-22z M317 568v8h7 M307 584h12" fill="none" stroke="#545454" stroke-width="1.3" id="path-53"/>
+      <text x="338" y="589" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="20" font-weight="550" fill="#202020" id="text-54">Contrato de adhesión firmado</text>
+      <text x="958" y="589" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="450" fill="#545454" text-anchor="end" id="text-55">Verificado</text>
+      <path d="M300 611h658" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-56"/>
+    </g>
+    <g inkscape:label="Solicitud de pago a fiduciaria" id="g-57">
+      <path d="M302 631h15l7 7v21h-22z M317 631v8h7 M307 647h12" fill="none" stroke="#545454" stroke-width="1.3" id="path-58"/>
+      <text x="338" y="652" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="20" font-weight="550" fill="#202020" id="text-59">Solicitud de pago a fiduciaria</text>
+      <text x="958" y="652" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="450" fill="#545454" text-anchor="end" id="text-60">Preparada</text>
+      <path d="M300 674h658" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-61"/>
+    </g>
+    <g inkscape:label="Aviso a la persona beneficiaria" id="g-62">
+      <path d="M302 694h15l7 7v21h-22z M317 694v8h7 M307 710h12" fill="none" stroke="#545454" stroke-width="1.3" id="path-63"/>
+      <text x="338" y="715" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="20" font-weight="550" fill="#202020" id="text-64">Aviso a la persona beneficiaria</text>
+      <text x="958" y="715" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="450" fill="#545454" text-anchor="end" id="text-65">Por emitir</text>
+      <path d="M300 737h658" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-66"/>
+    </g>
+  </g>
+  <g inkscape:label="Trámite de pago" id="g-67" inkscape:groupmode="layer">
+    <rect x="1018" y="249" width="374" height="563" fill="#ffffff" stroke="#cdcdcd" rx="7" id="rect-68"/>
+    <text x="1042" y="292" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="23" font-weight="650" fill="#202020" id="text-69">Trámite de pago</text>
+    <path d="M1042 311h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-70"/>
+    <text x="1042" y="352" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-71">Beneficiario</text>
+    <text x="1042" y="381" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-72">Ejido El Encinal</text>
+    <path d="M1042 395h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-73"/>
+    <text x="1042" y="436" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-74">Ministración</text>
+    <text x="1042" y="465" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-75">Primera de dos</text>
+    <path d="M1042 479h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-76"/>
+    <text x="1042" y="520" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-77">Estado del cobro</text>
+    <text x="1042" y="549" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-78">Pendiente</text>
+    <path d="M1042 563h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-79"/>
+    <text x="1042" y="604" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-80">Constancia</text>
+    <text x="1042" y="633" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-81">Pendiente de entrega</text>
+    <path d="M1042 647h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-82"/>
+    <g inkscape:label="Tramitar primera ministración" id="g-83">
+      <rect x="1042" y="738" width="326" height="44" fill="#202020" stroke="#202020" rx="5" id="rect-84"/>
+      <text x="1205.0" y="766" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="600" fill="#ffffff" text-anchor="middle" id="text-85">Tramitar primera ministración</text>
+    </g>
+  </g>
+</svg>

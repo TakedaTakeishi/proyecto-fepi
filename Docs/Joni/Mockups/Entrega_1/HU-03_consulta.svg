@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1440" height="900" viewBox="0 0 1440 900" id="svg-0">
+  <title id="title-1">Programas de apoyo forestal 2026</title>
+  <g inkscape:label="Fondo" id="g-2" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="900" fill="#ffffff" rx="0" id="rect-3"/>
+  </g>
+  <g inkscape:label="Cabecera" id="g-4" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="72" fill="#ffffff" rx="0" id="rect-5"/>
+    <path d="M0 71h1440" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-6"/>
+    <g transform="translate(32,20)" inkscape:label="Símbolo forestal" id="g-7">
+      <path d="M0 26l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-8"/>
+      <path d="M0 20l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-9"/>
+      <path d="M0 14l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-10"/>
+    </g>
+    <text x="66" y="47" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#202020" id="text-11">PROBOSQUE</text>
+    <path d="M240 21v30" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-12"/>
+    <text x="264" y="45" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="500" fill="#545454" id="text-13">Programas de apoyo</text>
+    <text x="1396" y="45" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="500" fill="#545454" text-anchor="end" id="text-14">Consulta pública</text>
+  </g>
+  <g inkscape:label="Identificación de la vista" id="g-15" inkscape:groupmode="layer">
+    <text x="72" y="113" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-16">Convocatorias</text>
+    <text x="72" y="174" font-family="Noto Serif, Georgia, serif" font-size="39" font-weight="500" fill="#202020" id="text-17">Programas de apoyo forestal 2026</text>
+    <text x="72" y="213" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="20" font-weight="400" fill="#545454" id="text-18">Consulta las bases y los documentos para participar.</text>
+    <rect x="1190" y="142" width="174" height="30" fill="#f3f3f3" rx="15" id="rect-19"/>
+    <circle cx="1205" cy="157" r="3.7" fill="#545454" id="circle-20"/>
+    <text x="1216" y="162" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="15" font-weight="600" fill="#202020" id="text-21">Recepción abierta</text>
+  </g>
+  <g inkscape:label="Pie de pantalla" id="g-22" inkscape:groupmode="layer">
+    <path d="M0 864h1440" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-23"/>
+    <text x="32" y="887" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#545454" id="text-24">Ejemplo de uso con datos ilustrativos</text>
+    <text x="1416" y="887" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="13" font-weight="600" fill="#545454" text-anchor="end" id="text-25">PROBOSQUE</text>
+  </g>
+  <g inkscape:label="Ficha pública" id="g-26" inkscape:groupmode="layer">
+    <rect x="72" y="254" width="822" height="514" fill="#f3f3f3" rx="7" id="rect-27"/>
+    <text x="110" y="314" font-family="Noto Serif, Georgia, serif" font-size="34" font-weight="500" fill="#202020" id="text-28">Pago por Servicios Ambientales</text>
+    <text x="110" y="359" font-family="Noto Serif, Georgia, serif" font-size="34" font-weight="500" fill="#202020" id="text-29">Hidrológicos</text>
+    <text x="110" y="423" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#202020" id="text-30">Apoyo a quienes conservan la cobertura forestal de sus predios</text>
+    <text x="110" y="455" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#202020" id="text-31">para proteger las áreas de recarga y almacenamiento de agua.</text>
+    <text x="110" y="533" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-32">Inicio de recepción</text>
+    <text x="110" y="562" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-33">28 de enero de 2026</text>
+    <path d="M110 576h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-34"/>
+    <text x="472" y="533" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-35">Último día de recepción</text>
+    <text x="472" y="562" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-36">27 de marzo de 2026</text>
+    <path d="M472 576h354" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-37"/>
+    <g inkscape:label="Consultar convocatoria" id="g-38">
+      <rect x="110" y="644" width="278" height="44" fill="#202020" stroke="#202020" rx="5" id="rect-39"/>
+      <text x="249.0" y="672" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="600" fill="#ffffff" text-anchor="middle" id="text-40">Consultar convocatoria</text>
+    </g>
+    <rect x="922" y="254" width="448" height="514" fill="#ffffff" stroke="#cdcdcd" rx="7" id="rect-41"/>
+    <text x="946" y="297" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="23" font-weight="650" fill="#202020" id="text-42">Documentos del programa</text>
+    <path d="M946 316h400" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-43"/>
+    <g inkscape:label="Convocatoria 2026" id="g-44">
+      <path d="M949 357h15l7 7v21h-22z M964 357v8h7 M954 373h12" fill="none" stroke="#545454" stroke-width="1.3" id="path-45"/>
+      <text x="985" y="378" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="20" font-weight="550" fill="#202020" id="text-46">Convocatoria 2026</text>
+      <text x="1342" y="378" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="450" fill="#545454" text-anchor="end" id="text-47">PDF</text>
+      <path d="M947 400h395" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-48"/>
+    </g>
+    <g inkscape:label="Reglas de operación" id="g-49">
+      <path d="M949 420h15l7 7v21h-22z M964 420v8h7 M954 436h12" fill="none" stroke="#545454" stroke-width="1.3" id="path-50"/>
+      <text x="985" y="441" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="20" font-weight="550" fill="#202020" id="text-51">Reglas de operación</text>
+      <text x="1342" y="441" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="450" fill="#545454" text-anchor="end" id="text-52">PDF</text>
+      <path d="M947 463h395" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-53"/>
+    </g>
+    <g inkscape:label="Solicitud Única" id="g-54">
+      <path d="M949 483h15l7 7v21h-22z M964 483v8h7 M954 499h12" fill="none" stroke="#545454" stroke-width="1.3" id="path-55"/>
+      <text x="985" y="504" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="20" font-weight="550" fill="#202020" id="text-56">Solicitud Única</text>
+      <text x="1342" y="504" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="450" fill="#545454" text-anchor="end" id="text-57">FO-PB-501 A</text>
+      <path d="M947 526h395" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-58"/>
+    </g>
+    <g inkscape:label="Registro de Información" id="g-59">
+      <path d="M949 546h15l7 7v21h-22z M964 546v8h7 M954 562h12" fill="none" stroke="#545454" stroke-width="1.3" id="path-60"/>
+      <text x="985" y="567" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="20" font-weight="550" fill="#202020" id="text-61">Registro de Información</text>
+      <text x="1342" y="567" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="450" fill="#545454" text-anchor="end" id="text-62">FO-PB-502</text>
+      <path d="M947 589h395" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-63"/>
+    </g>
+  </g>
+</svg>

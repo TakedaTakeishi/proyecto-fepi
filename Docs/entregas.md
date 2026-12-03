@@ -1,16 +1,16 @@
 # Entregas de historias de usuario
 
-Se proponen dos entregas para revisar el flujo de **Pago por Servicios Ambientales Hidrológicos (PSAH)** y **Capturando Carbono (CC)**. Cada lista indica las historias que se presentan ese día con sus IDs, títulos, servicios y módulos vigentes. [Historias de usuario](<historias de usuario.md>) · [Acuerdo de revisión con el profesor](Joni/Revisiones/REVISION_ARQUITECTURA_2026-11-30.md#pendientes-en-orden-de-trabajo)
+Se proponen dos entregas para revisar el flujo de **Pago por Servicios Ambientales Hidrológicos (PSAH)** y **Capturando Carbono (CC)**, y presentar el módulo **Mexbosque** en la primera entrega. Cada lista indica las historias que se presentan ese día con sus IDs, títulos, servicios y módulos vigentes. [Historias de usuario](<historias de usuario.md>) · [Acuerdo de revisión con el profesor](Joni/Revisiones/REVISION_ARQUITECTURA_2026-11-30.md#pendientes-en-orden-de-trabajo)
 
 ## Alcance mínimo propuesto
 
-**20 historias en total**. De ellas, 19 cubren el flujo que comparten ambos programas y una, HU-24, cubre el inventario de carbono. PSAH y CC comparten la recepción con acuse, el análisis cartográfico del predio, los dictámenes, la asignación, el contrato y la verificación con evidencia para el cierre. Se conservan las reglas de pago de cada programa. En PSAH se aplica el esquema 70/30. En CC se hace un pago único si la superficie aprobada es de hasta 5 ha, y dos ministraciones si la supera. [Funcionalidades por programa, §§2–3](<Joni/Programas de apoyo/FUNCIONALIDADES_por_programa.md#2-lo-que-hacen-todos-núcleo-común>) · [Tareas GIS, §3](Karina/Tareas_GIS_por_programa.md) · [Reglas de PSAH, p. 7](<Comun/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf#page=7>) · [Reglas de CC, p. 7](<Comun/Programas de apoyo/RO_2026_CapturandoCarbono.pdf#page=7>)
+**24 historias en total**. De ellas, 19 cubren el flujo que comparten ambos programas, una (HU-24) cubre el inventario de carbono y cuatro (HU-25 a HU-28) cubren Mexbosque. PSAH y CC comparten la recepción con acuse, el análisis cartográfico del predio, los dictámenes, la asignación, el contrato y la verificación con evidencia para el cierre. Se conservan las reglas de pago de cada programa. En PSAH se aplica el esquema 70/30. En CC se hace un pago único si la superficie aprobada es de hasta 5 ha, y dos ministraciones si la supera. [Funcionalidades por programa, §§2–3](<Joni/Programas de apoyo/FUNCIONALIDADES_por_programa.md#2-lo-que-hacen-todos-núcleo-común>) · [Tareas GIS, §3](Karina/Tareas_GIS_por_programa.md) · [Reglas de PSAH, p. 7](<Comun/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf#page=7>) · [Reglas de CC, p. 7](<Comun/Programas de apoyo/RO_2026_CapturandoCarbono.pdf#page=7>)
 
 Plantaciones Sustentables y Restauración Hidrológico-Forestal pueden aprovechar ese flujo en otra revisión. Su verificación de sobrevivencia y sus comprobantes de cierre requieren revisar las reglas de cada programa. La modalidad de Restauración Forestal Integral, Manejo Forestal Sustentable y Guardabosques también tienen servicios específicos. [Funcionalidades por programa, §§3–4](<Joni/Programas de apoyo/FUNCIONALIDADES_por_programa.md#3-qué-piden-igual-y-qué-piden-diferente>) · [Catálogo de módulos](modulos.md)
 
 ## Entrega 1 · Lunes 7 de diciembre de 2026
 
-**11 historias.** Recorrer un caso de PSAH desde la convocatoria hasta el registro del primer pago. La entrega incluye el expediente, el polígono, los dictámenes, la asignación y el contrato. Este recorrido sirve de base para Capturando Carbono en la segunda entrega.
+**15 historias.** Recorrer un caso de PSAH desde la convocatoria hasta el registro del primer pago. La entrega incluye el expediente, el polígono, los dictámenes, la asignación y el contrato. Este recorrido sirve de base para Capturando Carbono en la segunda entrega. También se presentan las cuatro historias de Mexbosque: consulta de tipos de vegetación, comparación entre periodos, cuantificación de cambios de superficie y consulta de sus causas documentadas.
 
 | ID de HU | Título                                      | Servicio     | Módulo |
 | -------- | -------------------------------------------- | ------------ | ------- |
@@ -25,6 +25,14 @@ Plantaciones Sustentables y Restauración Hidrológico-Forestal pueden aprovecha
 | HU-07    | Paquete de dictámenes y listas del programa | SC-17, SC-18 | MOD-03  |
 | HU-08    | Formalización del contrato                  | SC-19        | MOD-04  |
 | HU-09    | Ministraciones y registro de cobro           | SC-22, SC-23 | MOD-04  |
+| HU-25    | Consulta de tipos de vegetación              | SE-07        | MOD-14  |
+| HU-26    | Comparación de vegetación entre periodos     | SE-08        | MOD-14  |
+| HU-27    | Cuantificación de cambios de superficie      | SE-09        | MOD-14  |
+| HU-28    | Consulta de causas documentadas              | SE-10        | MOD-14  |
+
+### Pantallas para la primera entrega
+
+[Lista de pantallas y referencias](Joni/Mockups/ENTREGA_1_PANTALLAS.md).
 
 ## Entrega 2 · Jueves 10 de diciembre de 2026
 

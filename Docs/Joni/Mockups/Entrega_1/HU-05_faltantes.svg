@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1440" height="900" viewBox="0 0 1440 900" id="svg-0">
+  <title id="title-1">Revisión de la solicitud</title>
+  <g inkscape:label="Fondo" id="g-2" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="900" fill="#ffffff" rx="0" id="rect-3"/>
+  </g>
+  <g inkscape:label="Cabecera" id="g-4" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="72" fill="#ffffff" rx="0" id="rect-5"/>
+    <path d="M0 71h1440" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-6"/>
+    <g transform="translate(32,20)" inkscape:label="Símbolo forestal" id="g-7">
+      <path d="M0 26l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-8"/>
+      <path d="M0 20l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-9"/>
+      <path d="M0 14l12 -12 12 12" fill="none" stroke="#202020" stroke-width="2.8" stroke-linejoin="round" id="path-10"/>
+    </g>
+    <text x="66" y="47" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#202020" id="text-11">PROBOSQUE</text>
+    <path d="M240 21v30" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-12"/>
+    <text x="264" y="45" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="500" fill="#545454" id="text-13">Gestión documental</text>
+    <text x="1396" y="45" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="500" fill="#545454" text-anchor="end" id="text-14">Área de trabajo</text>
+  </g>
+  <g inkscape:label="Navegación del trámite" id="g-15" inkscape:groupmode="layer">
+    <rect x="0" y="73" width="232" height="790" fill="#f5f5f5" rx="0" id="rect-16"/>
+    <text x="26" y="119" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="650" fill="#202020" id="text-17">Programas de apoyo</text>
+    <text x="32" y="171" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-18">Convocatorias</text>
+    <rect x="12" y="195" width="206" height="42" fill="#e1e1e1" rx="5" id="rect-19"/>
+    <rect x="12" y="203" width="3" height="26" fill="#202020" rx="0" id="rect-20"/>
+    <text x="32" y="222" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="650" fill="#202020" id="text-21">Recepción</text>
+    <text x="32" y="273" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-22">Cartografía</text>
+    <text x="32" y="324" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-23">Dictámenes</text>
+    <text x="32" y="375" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-24">Asignación</text>
+    <text x="32" y="426" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-25">Contratos</text>
+    <text x="32" y="477" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="19" font-weight="450" fill="#202020" id="text-26">Ministraciones</text>
+    <path d="M25 556h178" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-27"/>
+    <text x="26" y="588" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-28">Ejercicio 2026</text>
+  </g>
+  <g inkscape:label="Identificación de la vista" id="g-29" inkscape:groupmode="layer">
+    <text x="274" y="113" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-30">Programas de apoyo   /   Recepción</text>
+    <text x="274" y="174" font-family="Noto Serif, Georgia, serif" font-size="39" font-weight="500" fill="#202020" id="text-31">Revisión de la solicitud</text>
+    <text x="274" y="213" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="20" font-weight="400" fill="#545454" id="text-32">Ejido El Encinal · PSAH 2026 · Delegación Valle de Bravo</text>
+    <rect x="1190" y="142" width="166" height="30" fill="#f3f3f3" rx="15" id="rect-33"/>
+    <circle cx="1205" cy="157" r="3.7" fill="#545454" id="circle-34"/>
+    <text x="1216" y="162" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="15" font-weight="600" fill="#202020" id="text-35">Por complementar</text>
+  </g>
+  <g inkscape:label="Pie de pantalla" id="g-36" inkscape:groupmode="layer">
+    <path d="M0 864h1440" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-37"/>
+    <text x="32" y="887" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#545454" id="text-38">Ejemplo de uso con datos ilustrativos</text>
+    <text x="1416" y="887" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="13" font-weight="600" fill="#545454" text-anchor="end" id="text-39">PROBOSQUE</text>
+  </g>
+  <g inkscape:label="Revisión documental" id="g-40" inkscape:groupmode="layer">
+    <rect x="274" y="249" width="720" height="563" fill="#ffffff" stroke="#cdcdcd" rx="7" id="rect-41"/>
+    <text x="298" y="292" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="23" font-weight="650" fill="#202020" id="text-42">Cotejo de documentos</text>
+    <path d="M298 311h672" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-43"/>
+    <g inkscape:label="Tabla · Documento / Resultado del cotejo" id="g-44">
+      <rect x="298" y="337" width="672" height="36" fill="#f3f3f3" rx="0" id="rect-45"/>
+      <text x="310" y="361" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="600" fill="#545454" id="text-46">Documento</text>
+      <text x="700" y="361" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="600" fill="#545454" id="text-47">Resultado del cotejo</text>
+      <g inkscape:label="Fila · Solicitud Única" id="g-48">
+        <text x="310" y="403.6" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="550" fill="#202020" id="text-49">Solicitud Única</text>
+        <text x="700" y="403.6" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="400" fill="#202020" id="text-50">Completa</text>
+        <path d="M298 419h672" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-51"/>
+      </g>
+      <g inkscape:label="Fila · Identificación y CURP" id="g-52">
+        <text x="310" y="449.6" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="550" fill="#202020" id="text-53">Identificación y CURP</text>
+        <text x="700" y="449.6" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="400" fill="#202020" id="text-54">Cotejadas</text>
+        <path d="M298 465h672" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-55"/>
+      </g>
+      <g inkscape:label="Fila · Registro de Información" id="g-56">
+        <text x="310" y="495.6" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="550" fill="#202020" id="text-57">Registro de Información</text>
+        <text x="700" y="495.6" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="400" fill="#202020" id="text-58">Completo</text>
+        <path d="M298 511h672" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-59"/>
+      </g>
+      <g inkscape:label="Fila · Acreditación del predio" id="g-60">
+        <text x="310" y="541.6" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="550" fill="#202020" id="text-61">Acreditación del predio</text>
+        <text x="700" y="541.6" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="400" fill="#202020" id="text-62">Cotejada</text>
+        <path d="M298 557h672" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-63"/>
+      </g>
+      <g inkscape:label="Fila · Acta de representación" id="g-64">
+        <text x="310" y="587.6" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="550" fill="#202020" id="text-65">Acta de representación</text>
+        <text x="700" y="587.6" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="400" fill="#202020" id="text-66">Falta acta vigente</text>
+        <path d="M298 603h672" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-67"/>
+      </g>
+    </g>
+    <g inkscape:label="Restricciones consultadas" id="g-68">
+      <rect x="298" y="642" width="672" height="82" fill="#f3f3f3" rx="5" id="rect-69"/>
+      <text x="314" y="668" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="18" font-weight="650" fill="#202020" id="text-70">Restricciones consultadas</text>
+      <text x="314" y="697" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#202020" id="text-71">Listado de personas incumplidas · Sin coincidencias en el ejemplo.</text>
+    </g>
+    <text x="298" y="775" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="550" fill="#202020" id="text-72">Clasificación del expediente</text>
+    <text x="687" y="775" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="600" fill="#202020" id="text-73">Revisar clasificación</text>
+  </g>
+  <g inkscape:label="Complementación" id="g-74" inkscape:groupmode="layer">
+    <rect x="1018" y="249" width="374" height="563" fill="#ffffff" stroke="#cdcdcd" rx="7" id="rect-75"/>
+    <text x="1042" y="292" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="23" font-weight="650" fill="#202020" id="text-76">Complementación</text>
+    <path d="M1042 311h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-77"/>
+    <text x="1042" y="352" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-78">Persona solicitante</text>
+    <text x="1042" y="381" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-79">Ejido El Encinal</text>
+    <path d="M1042 395h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-80"/>
+    <text x="1042" y="436" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-81">Documento pendiente</text>
+    <text x="1042" y="465" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-82">Acta de representación</text>
+    <path d="M1042 479h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-83"/>
+    <text x="1042" y="520" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-84">Fecha de recepción</text>
+    <text x="1042" y="549" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-85">12 feb 2026</text>
+    <path d="M1042 563h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-86"/>
+    <text x="1042" y="604" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="16" font-weight="500" fill="#545454" id="text-87">Plazo para complementar</text>
+    <text x="1042" y="633" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#202020" id="text-88">5 días hábiles¹</text>
+    <path d="M1042 647h326" fill="none" stroke="#cdcdcd" stroke-width="1" id="path-89"/>
+    <g inkscape:label="Notificar faltante" id="g-90">
+      <rect x="1042" y="738" width="326" height="44" fill="#202020" stroke="#202020" rx="5" id="rect-91"/>
+      <text x="1205.0" y="766" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="17" font-weight="600" fill="#ffffff" text-anchor="middle" id="text-92">Notificar faltante</text>
+    </g>
+  </g>
+  <text x="274" y="844" font-family="Source Sans 3, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#545454" id="text-93">¹ El plazo corre desde la recepción y vence a más tardar el último día de la convocatoria.</text>
+</svg>
