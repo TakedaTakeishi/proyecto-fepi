@@ -1,6 +1,6 @@
 # Pantallas para la primera entrega
 
-**25 vistas de referencia para 17 historias.** El recorrido de PSAH empieza en la portada de convocatorias, sigue con la publicación y termina con el cobro de la primera ministración. Mexbosque tiene un recorrido independiente de cuatro vistas. [Plan de entregas](../../entregas.md#entrega-1--lunes-7-de-diciembre-de-2026) · [Historias de usuario](<../../historias de usuario.md>)
+**25 vistas de referencia para 17 historias.** El recorrido de PSAH empieza en la portada de convocatorias, sigue con la publicación y termina con el cobro de la primera ministración. Mexbosque tiene un recorrido independiente de cuatro vistas. [Plan de entregas](../../entregas.md#sprint-1--martes-8-de-diciembre-de-2026) · [Historias de usuario](<../../historias de usuario.md>)
 
 Abre el **SVG en Inkscape** para editar. En el panel *Capas y objetos* puedes seleccionar la sección por nombre, mover una fila completa o desplegar el grupo del mapa. Usa la herramienta Texto para cambiar etiquetas y la herramienta Nodos para ajustar el contorno de un predio. Guarda el SVG y usa *Archivo → Exportar* para actualizar el **PNG** que presentarás. Las vistas de escritorio miden 1440 × 900 px y la de campo, 390 × 844 px. Se usaron las familias Noto Sans y Noto Serif.
 

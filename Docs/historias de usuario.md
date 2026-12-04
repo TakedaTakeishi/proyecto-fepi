@@ -15,6 +15,9 @@
 | HU-04 | SC-04 | Envío de solicitud y comprobante | Como público general, deseo enviar mi solicitud con sus documentos (datos del solicitante y segunda persona beneficiaria, municipio del predio y anexos) y recibir el comprobante al registrar el envío, con opción de recuperarlo posteriormente mediante folio y clave privada, a fin de iniciar mi trámite y acreditar la entrega. |
 | HU-05 | SC-05 | Revisión inicial en ventanilla | Como personal regional, deseo revisar en ventanilla las solicitudes recibidas (lista de verificación de documentos como identificación, CURP y actas, y coincidencia de datos) y turnarlas al área central, a fin de validar que la entrega inicial corresponda a lo solicitado. |
 | HU-06 | SC-05, SC-55 | Integración de expedientes y faltantes | Como personal central, deseo integrar o reclasificar expedientes con su historial, revisar la lista de aspirantes, verificar restricciones activas (Listado de Incumplidos y sanciones) y notificar documentos faltantes, a fin de turnar a evaluación solo los expedientes completos y ordenados. |
+| HU-32 | SC-07 | Entrega o corrección de documentos | Como solicitante o beneficiario, quiero agregar o corregir un documento solicitado para atender el requerimiento (por ejemplo, entregar una identificación faltante, reemplazar un acta ilegible o corregir un informe de actividades observado). |
+
+El documento queda asociado al requerimiento y vuelve a la revisión que lo pidió. [SC-07 · Complementación del expediente](Alan/Arquitectura_y_matriz_de_servicios.md#3-catálogo-general-de-servicios)
 
 ## MOD-03 · Evaluación y asignación
 
@@ -100,43 +103,44 @@ Las historias HU-28 a HU-31 corresponden, en ese orden, a las [necesidades C-01 
 
 ## Matriz de historias × servicios
 
-| Historia | SC-02 | SC-03 | SC-50 | SC-04 | SC-05 | SC-55 | SC-15 | SC-16 | SC-17 | SC-18 | SC-19 | SC-22 | SC-23 | SC-25 | SC-27 | SC-28 | SC-30 | SC-47 | SC-24 | SC-29 | SC-33 | SC-34 | SC-35 | SC-36 | SC-37 | SC-38 | SC-40 | SC-51 | SE-01 | SE-02 | SE-03 | SE-04 | SE-05 | SE-06 | SE-07 | SE-08 | SE-09 | SE-10 |
-| -------- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
-| HU-01 | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-02 | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-03 | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-04 | | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-05 | | | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-06 | | | | | X | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-07 | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-08 | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-09 | | | | | | | | | X | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-10 | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-11 | | | | | | | | | | | | X | X | | | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-12 | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-13 | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | | |
-| HU-14 | | | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | |
-| HU-15 | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | |
-| HU-16 | | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | |
-| HU-17 | | | | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | |
-| HU-18 | | | | | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | |
-| HU-19 | | | | | | | | | | | | | | | | | | | | | X | X | | | | | | | | | | | | | | | | |
-| HU-20 | | | | | | | | | | | | | | | | | | | | | | | X | | X | | | | | | | | | | | | | |
-| HU-21 | | | | | | | | | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | |
-| HU-22 | | | | | | | | | | | | | | | | | | | | | | | | | | X | X | | | | | | | | | | | |
-| HU-23 | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | | | | | | | | | | |
-| HU-24 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | | | | | | | | | |
-| HU-25 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | X | | | | | | | |
-| HU-26 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | X | | | | | |
-| HU-27 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | | | | |
-| HU-28 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | | | |
-| HU-29 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | | |
-| HU-30 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | |
-| HU-31 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X |
+| Historia | SC-02 | SC-03 | SC-50 | SC-04 | SC-05 | SC-55 | SC-07 | SC-15 | SC-16 | SC-17 | SC-18 | SC-19 | SC-22 | SC-23 | SC-25 | SC-27 | SC-28 | SC-30 | SC-47 | SC-24 | SC-29 | SC-33 | SC-34 | SC-35 | SC-36 | SC-37 | SC-38 | SC-40 | SC-51 | SE-01 | SE-02 | SE-03 | SE-04 | SE-05 | SE-06 | SE-07 | SE-08 | SE-09 | SE-10 |
+| -------- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
+| HU-01 | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-02 | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-03 | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-04 | | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-05 | | | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-06 | | | | | X | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-07 | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-08 | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-09 | | | | | | | | | | X | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-10 | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-11 | | | | | | | | | | | | | X | X | | | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-12 | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-13 | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | | |
+| HU-14 | | | | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | |
+| HU-15 | | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | |
+| HU-16 | | | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | | | |
+| HU-17 | | | | | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | | |
+| HU-18 | | | | | | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | | | | | |
+| HU-19 | | | | | | | | | | | | | | | | | | | | | | X | X | | | | | | | | | | | | | | | | |
+| HU-20 | | | | | | | | | | | | | | | | | | | | | | | | X | | X | | | | | | | | | | | | | |
+| HU-21 | | | | | | | | | | | | | | | | | | | | | | | | | X | | | | | | | | | | | | | | |
+| HU-22 | | | | | | | | | | | | | | | | | | | | | | | | | | | X | X | | | | | | | | | | | |
+| HU-23 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | | | | | | | | | | |
+| HU-24 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | | | | | | | | | |
+| HU-25 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | X | | | | | | | |
+| HU-26 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | X | | | | | |
+| HU-27 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | | | | |
+| HU-28 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | | | |
+| HU-29 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | | |
+| HU-30 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X | |
+| HU-31 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | X |
+| HU-32 | | | | | | | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
 
 ## Matriz de historias × roles
 
-**P** indica el rol principal. **C** indica acceso complementario o de consulta. **A** indica acceso técnico de administración. El personal regional atiende los trámites en las delegaciones; el personal central realiza la gestión institucional y de gabinete; el personal técnico (campo) efectúa los levantamientos y verificaciones en campo. En HU-07 y HU-08, el acceso principal corresponde a personal central con funciones de dictaminación jurídica y técnica, respectivamente.
+**P** indica el rol principal. **C** indica acceso complementario o de consulta. **A** indica acceso técnico de administración. El personal regional atiende los trámites en las delegaciones; el personal central realiza la gestión institucional y de gabinete; el personal técnico (campo) efectúa los levantamientos y verificaciones en campo. En HU-07 y HU-08, el acceso principal corresponde a personal central con funciones de dictaminación jurídica y técnica, respectivamente. En HU-32, el acceso de Público general corresponde a la persona solicitante para su propio trámite.
 
 | Historia | Administrador | Personal regional | Personal central | Personal técnico (campo) | Coordinador del programa | Beneficiario | Público general |
 | -------- | ------------- | ----------------- | ---------------- | ------------------------ | ------------------------ | ------------ | --------------- |
@@ -171,3 +175,4 @@ Las historias HU-28 a HU-31 corresponden, en ese orden, a las [necesidades C-01 
 | HU-29 | A | | C | | | | P |
 | HU-30 | A | | C | | | | P |
 | HU-31 | A | | C | | | | P |
+| HU-32 | A | | | | | P | P |
