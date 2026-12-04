@@ -1,151 +1,72 @@
 # Historias de usuario — Seguimiento, cierre, reportes y análisis geográfico
 
-**Responsable:** Karina · **Alcance:** MOD-05 (sin SC-47), MOD-06, MOD-07 y MOD-09 · **19 historias**
+**Responsable:** Karina · **Alcance:** MOD-05 (sin SC-47), MOD-06, MOD-07 y MOD-09 · **14 historias** (antes 19)
 
-**Formato** (ejemplo del profesor): «Como **[rol]**, deseo **[acción]**, considerando al menos **[elementos]**, a fin de **[para qué]**».
+**Base:** `Docs/modulos.md` en `main`, commit `c4e10c8` (1-dic-2026): tabla 2.3, roles y accesos, y matriz de necesidades × servicios.
 
-## Bases
+**Formato:** «Como [rol], deseo [acción], a fin de [finalidad]», con los datos esenciales dentro de la acción (revisión del 30-nov, `Docs/Joni/REVISION_ARQUITECTURA_2026-11-30.md`).
 
-Todas de la rama `main`, commit `cbf911f` (29-nov-2026):
+**Roles:** todas las historias usan el perfil *Personal operativo* de la tabla «Roles y accesos» de `Docs/modulos.md`, que tiene acceso a los 13 servicios de este bloque. Entre paréntesis va la función, y solo se usan funciones que `modulos.md` ya define dentro de ese perfil: personal de campo, personal técnico, Jurídico, personal SIG y área responsable. `modulos.md` asigna expresamente a Jurídico el reintegro (SC-24) y el Listado de Incumplidos (SC-30), al personal SIG los servicios SC-38 y SC-40, y al personal de campo la captura de la poligonal (SC-51). En SC-27, SC-28, SC-29 y SC-30 (registro del incumplimiento) se usa la función más cercana de esa lista. Para SC-33 a SC-37, `modulos.md` dice que «cada acción se limita al personal responsable de la información», así que la historia no agrega función.
 
-- **Servicios:** tabla 2.3 de `Docs/modulos.md`.
-- **Necesidades que atiende cada historia:** matriz §4 de `Docs/Alan/Arquitectura_y_matriz_de_servicios.md`, solo las marcas **G** (la necesidad generó el servicio). Cuando un servicio de la matriz se fusionó en otro de la tabla 2.3, se indica según `Docs/Joni/BITACORA_TABLA_2.3_2026-11-27.md` o según el texto de la tabla 2.3.
-- **Roles:** columna *Stakeholder* de `Docs/TABLA_NECESIDADES.md`. Se nombra el cargo o el área, no a la persona.
-- **Reglas por programa:** Reglas de Operación 2026 en `Docs/Comun/Programas de apoyo/`. Las páginas son las del PDF.
-
-Los ID **HU-K01 a HU-K20** son provisionales. Se renumeran al juntar las historias de todo el equipo.
+**IDs:** se conservan los IDs originales para no perder la relación con los mockups de `Docs/Joni/Mockups/`. Cuando una historia absorbió a otra, se indica entre paréntesis.
 
 ---
 
-## MOD-05 · Seguimiento y cumplimiento (M4)
+## MOD-05 · Seguimiento y cumplimiento
 
-### HU-K01 · Registrar la visita de verificación en campo
-**Servicio:** SC-27 · **Necesidad:** NG-008
+| ID de HU | Servicio asociado | Título breve | Historia |
+|---|---|---|---|
+| HU-K01 | SC-27 | Registrar la visita de verificación en campo | Como personal operativo (personal de campo), deseo registrar la visita de verificación de un predio con su fecha, asistentes, observaciones, fotografías georreferenciadas y la minuta o el formato firmado, a fin de dejar constancia en el expediente de lo que se verificó. |
+| HU-K02 (incluye K03) | SC-28 | Revisar la evidencia de las visitas y los cambios de cobertura | Como personal operativo (personal técnico), deseo consultar mis pendientes de revisión, revisar la evidencia de cada visita y los cambios de cobertura o de uso del suelo del predio durante el apoyo, y registrar el resultado de mi revisión, a fin de validar la verificación y detectar si se alteró la cobertura comprometida. |
+| HU-K04 | SC-30 | Registrar un incumplimiento y notificar sus motivos | Como personal operativo (personal técnico), deseo registrar un incumplimiento, suspensión o baja con su causal, evidencia y medida aplicada, y emitir el aviso con sus motivos a la persona beneficiaria, a fin de asentarlo en el expediente y que la persona conozca sus motivos. |
+| HU-K05 | SC-30 | Dar de alta o excluir a una persona del Listado de Incumplidos | Como personal operativo (Jurídico), deseo dar de alta en el Listado de Incumplidos a quien fue dado de baja por incumplimiento y excluir a quien compruebe que cumplió sus obligaciones, a fin de que no se otorguen recursos a quien figura en el listado. |
 
-> Como **técnico de campo comisionado por PROBOSQUE**, deseo **registrar la visita de verificación en campo de un predio**, considerando al menos **la fecha, las personas asistentes, las observaciones, las fotografías georreferenciadas y la minuta o el formato firmado**, a fin de **dejar constancia en el expediente de lo que se verificó en el predio**.
+## MOD-06 · Cierre y reintegros
 
-### HU-K02 · Revisar el resultado y la evidencia de las verificaciones
-**Servicio:** SC-28 · **Necesidades:** NG-018, NG-068
+| ID de HU | Servicio asociado | Título breve | Historia |
+|---|---|---|---|
+| HU-K06 (incluye K07) | SC-24 | Gestionar el reintegro de un apoyo | Como personal operativo (Jurídico), deseo registrar el requerimiento de reintegro con su motivo, monto o valor de la planta no establecida y la cuenta que indique Finanzas, emitir el aviso a la persona beneficiaria y adjuntar el comprobante cuando reintegre, a fin de dar por atendido el reintegro con su soporte. |
+| HU-K09 | SC-29 | Confirmar el cierre del apoyo | Como personal operativo (área responsable del programa), deseo registrar la fecha del aviso de término y el informe final o la minuta cuando el programa los pida, y confirmar el cierre del apoyo cuando se cumplieron los compromisos o el ajuste autorizado, a fin de dejar constancia del cierre para el refrendo y las convocatorias siguientes. |
 
-> Como **Coordinación de Delegaciones Regionales**, deseo **consultar mis pendientes de revisión y revisar la evidencia de cada visita de verificación**, considerando al menos **el predio, la fecha de la visita, el personal que la realizó, las fotografías, la minuta y el resultado de mi revisión**, a fin de **validar el resultado de la verificación antes de continuar con el trámite**.
+## MOD-07 · Reportes y evaluación
 
-### HU-K03 · Consultar los cambios de cobertura del predio durante el apoyo
-**Servicio:** SC-28 · **Necesidad:** NG-014 (de SC-42, fusionado en SC-28 según la bitácora)
+| ID de HU | Servicio asociado | Título breve | Historia |
+|---|---|---|---|
+| HU-K10 | SC-33 | Generar las cifras de ejecución del ejercicio | Como personal operativo, deseo generar las cifras de ejecución por ejercicio y programa con su fecha de corte, a fin de reunir cifras confiables para los informes. |
+| HU-K11 | SC-34 | Integrar los informes de resultados | Como personal operativo, deseo integrar y revisar los informes periódicos y de cierre de resultados a partir de los cortes de cifras, a fin de presentar los avances y resultados de los programas a la Dirección General. |
+| HU-K12 | SC-35 | Controlar las entregas de información | Como personal operativo, deseo registrar cada requerimiento de información de una instancia estatal o de fiscalización con su área responsable y fecha límite, y darle seguimiento hasta su constancia de entrega, a fin de controlar qué se entregó, a quién y cuándo. |
+| HU-K13 (incluye K14) | SC-36 | Integrar y consultar el padrón | Como personal operativo, deseo integrar y actualizar el padrón de personas beneficiarias de cada programa a partir de las asignaciones autorizadas, con sus bajas y sustituciones, y consultarlo junto con la lista de espera, a fin de integrar el padrón final y saber quién podría recibir recursos reasignados. |
+| HU-K15 | SC-37 | Dar seguimiento a una evaluación externa | Como personal operativo, deseo registrar cada evaluación externa con su instancia evaluadora, la información entregada y sus hallazgos, y dar seguimiento a su atención, a fin de atender los hallazgos de cada evaluación. |
 
-> Como **personal técnico de la Delegación Regional Forestal**, deseo **consultar los cambios de cobertura o de uso del suelo de un predio durante el apoyo**, considerando al menos **el polígono del predio, la comparación de sus mapas en dos fechas y la superficie que cambió, con su porcentaje respecto a la superficie beneficiada**, a fin de **detectar si se alteró la cobertura del predio comprometida en el contrato**.
+## MOD-09 · Análisis geográfico
 
-*Nota: en PSAH, una alteración de la cobertura arbolada o de la superficie mayor al 10 % de la superficie beneficiada, por cambio de uso del suelo, es causa de baja (RO-PSAH p. 17, §8.1.9.2 II). En CC es obligación no cambiar el uso del suelo ni la cobertura forestal durante el plazo del contrato (RO-CC p. 14, fr. VIII).*
-
-### HU-K04 · Registrar un incumplimiento y notificar sus motivos
-**Servicio:** SC-30 · **Necesidades:** NG-030, NG-R08
-
-> Como **personal de la Delegación Regional Forestal o de la Subdirección de Servicios Ambientales (SSA/MIF)**, deseo **registrar un incumplimiento, suspensión o baja de una persona beneficiaria y emitirle el aviso correspondiente**, considerando al menos **la causal según las reglas del programa, la evidencia, la medida aplicada y los motivos que se le notifican**, a fin de **asentar el incumplimiento en el expediente y que la persona conozca sus motivos**.
-
-*Nota: en PSAH, a la persona se le informan los motivos para que pueda subsanarlos antes de la baja (RO-PSAH p. 17). En PEG, el CASPEG aprueba la suspensión y la baja (RO-PEG p. 12, §9.4.3 c y d).*
-
-### HU-K05 · Dar de alta o excluir a una persona del Listado de Incumplidos
-**Servicio:** SC-30 · **Necesidades:** NG-R13, NG-031 (de SC-31 *Listado de incumplidos*, integrado en SC-30 en la tabla 2.3)
-
-> Como **Unidad Jurídica, de Igualdad de Género y Erradicación de la Violencia (UJIGEV)**, deseo **dar de alta en el Listado de Incumplidos a quien fue dado de baja por incumplimiento, y excluir a quien compruebe que cumplió sus obligaciones**, considerando al menos **la persona, el programa, la causa de la baja, la fecha de alta y, para la exclusión, la comprobación de cumplimiento presentada**, a fin de **que no se otorguen recursos a quien figura en el listado**.
-
-*Nota: el listado aparece en las reglas de PSAH, RHF, CC, PS y MFS; las de PEG no lo mencionan. En PSAH, la persona puede solicitar su exclusión si comprueba que cumplió las obligaciones de su año de asignación (RO-PSAH p. 17, fr. VI). La revisión del listado al recibir una solicitud está en SC-55, del bloque de Octavio.*
-
----
-
-## MOD-06 · Cierre y reintegros (M5; M4 para reintegros)
-
-### HU-K06 · Requerir el reintegro de un apoyo
-**Servicio:** SC-24 · **Necesidades:** NG-032, NG-R13
-
-> Como **Unidad Jurídica (UJIGEV)**, deseo **registrar el requerimiento de reintegro y emitir el aviso a la persona beneficiaria**, considerando al menos **el motivo, el monto de las ministraciones o, en su caso, el valor de la planta no establecida, y la cuenta bancaria que proporcione la Dirección de Administración, Finanzas y de Gestión Documental (DAFGD)**, a fin de **que la persona sepa qué debe reintegrar y a qué cuenta**.
-
-*Nota: los seis programas contemplan reintegros. El valor de la planta no establecida se reintegra en RHF (RO-RHF p. 14) y PS (RO-PS p. 16). En PEG, la DAFGD proporciona la cuenta y el depósito es inmediato a partir de la notificación (RO-PEG p. 11, §8.1.9.3). En PSAH, la regla nombra una cuenta en la p. 16 (fr. XIV) y otra, la del fideicomiso, en la p. 17 (§8.1.9.3); queda como vacío V-A03 de la arquitectura.*
-
-### HU-K07 · Adjuntar el comprobante del reintegro
-**Servicio:** SC-24 · **Necesidades:** NG-032, NG-R13
-
-> Como **Unidad Jurídica (UJIGEV)**, deseo **adjuntar al expediente el comprobante del reintegro**, considerando al menos **el requerimiento al que corresponde, el monto devuelto, la fecha del depósito y el archivo del comprobante**, a fin de **dar por atendido el reintegro y dejar el soporte que permite solicitar la exclusión del Listado de Incumplidos**.
-
-### HU-K09 · Confirmar el cierre del apoyo de una persona beneficiaria
-**Servicio:** SC-29 · **Necesidades:** NG-067 (de HU-K08, pendiente de actualizar en la tabla 2.3 y la matriz), NG-068
-
-> Como **personal de la Delegación Regional Forestal o del área responsable del programa**, deseo **confirmar el cierre del apoyo y, cuando corresponda, registrar la fecha de recepción del aviso de término y adjuntar al expediente el informe final de actividades o la minuta**, considerando al menos **el cumplimiento de todos los compromisos o del ajuste autorizado y los resultados de la visita de campo y la evaluación documental, cuando se realicen**, a fin de **dejar constancia del cierre para el refrendo y futuras convocatorias**.
-
-*Nota: la persona beneficiaria avisa a la Delegación en CC (correo, teléfono o en persona, RO-CC p. 8, fr. VII), RHF y PS (por cualquier medio, RO-RHF p. 17 y RO-PS p. 8). Registrar la fecha de recepción es una decisión de diseño. PSAH pide el informe final con la comprobación de gastos que corresponda, en el plazo del contrato o del Convenio de Concertación (RO-PSAH p. 16, fr. XVII). CC prevé el informe FO-PB-509-A firmado por la persona beneficiaria y el personal comisionado o, en su defecto, la minuta de verificación en campo (RO-CC pp. 7–8).*
-
-*Nota: las cinco reglas con predio tienen el apartado §8.2 «Graduación de las personas beneficiarias» (RO-PSAH p. 18, RO-RHF p. 15, RO-CC p. 16, RO-PS p. 16, RO-MFS p. 23). Los compromisos de varios años se cierran hasta que terminan. En PEG, el cierre del programa en el ejercicio lo acuerda el CASPEG (RO-PEG p. 11).*
+| ID de HU | Servicio asociado | Título breve | Historia |
+|---|---|---|---|
+| HU-K16 (incluye K17) | SC-38 | Registrar el polígono y la cartografía del predio | Como personal operativo (personal SIG), deseo registrar la ubicación, el polígono y la cartografía del predio en su expediente, comprobando formato, sistema de referencia y rangos de superficie del programa, y en los refrendos ver la comparación con el polígono del ejercicio anterior, a fin de que la geometría del predio sea un dato confiable del expediente. |
+| HU-K18 (incluye K19) | SC-40 | Revisar zonas, traslapes e incendios | Como personal operativo (personal SIG), deseo comparar el polígono del predio con los mapas de referencia de su programa para saber si está en zona elegible o prioritaria y, cuando el programa lo pida, si se traslapa con otros apoyos o con áreas afectadas por incendios, a fin de compulsar el polígono con la información geoespacial institucional. |
+| HU-K20 | SC-51 | Levantar la poligonal en campo | Como personal operativo (personal de campo), deseo capturar en campo los vértices del polígono con GPS, fotografías georreferenciadas y la superficie medida, a fin de contar con la superficie verificada en campo y georreferenciada como dato definitivo. |
 
 ---
 
-## MOD-07 · Reportes y evaluación (transversal)
+## Matriz servicios × historias (este bloque)
 
-### HU-K10 · Generar las cifras de ejecución del ejercicio
-**Servicio:** SC-33 · **Necesidades:** NG-034, NG-069
+El profesor pidió esta segunda matriz para ver qué historias implementan cada servicio. Cada servicio del bloque tiene al menos una historia y ninguna historia queda sin servicio.
 
-> Como **Unidad de Información, Planeación, Programación y Evaluación (UIPPE)**, deseo **consultar y generar las cifras estadísticas de ejecución del ejercicio con un corte fechado**, considerando al menos **el ejercicio, el programa, la fecha de corte y las cifras de personas beneficiarias, superficie y montos**, a fin de **reunir las cifras de ejecución de cada ejercicio para los informes**.
+| Servicio | Módulo | Historias | Total |
+|---|---|---|---|
+| SC-27 Registrar visitas | MOD-05 | HU-K01 | 1 |
+| SC-28 Revisar evidencias | MOD-05 | HU-K02 | 1 |
+| SC-30 Incumplimientos y Listado | MOD-05 | HU-K04, HU-K05 | 2 |
+| SC-24 Reintegros | MOD-06 | HU-K06 | 1 |
+| SC-29 Cierre | MOD-06 | HU-K09 | 1 |
+| SC-33 Cifras | MOD-07 | HU-K10 | 1 |
+| SC-34 Informes | MOD-07 | HU-K11 | 1 |
+| SC-35 Entregas de información | MOD-07 | HU-K12 | 1 |
+| SC-36 Padrón | MOD-07 | HU-K13 | 1 |
+| SC-37 Evaluaciones externas | MOD-07 | HU-K15 | 1 |
+| SC-38 Ubicación y polígono | MOD-09 | HU-K16 | 1 |
+| SC-40 Cruce con mapas | MOD-09 | HU-K18 | 1 |
+| SC-51 Levantamiento en campo | MOD-09 | HU-K20 | 1 |
+| **13 servicios** | | | **14 historias** |
 
-### HU-K11 · Integrar los informes de resultados
-**Servicio:** SC-34 · **Necesidades:** NG-037, NG-034
-
-> Como **Dirección de Restauración y Fomento Forestal (DRFF)**, deseo **integrar y revisar los informes periódicos y de cierre de resultados de los programas**, considerando al menos **el periodo que cubre, las cifras del corte correspondiente y la revisión antes de su entrega**, a fin de **presentar los avances y resultados de los programas a la Dirección General**.
-
-### HU-K12 · Controlar las entregas de información a instancias estatales o de fiscalización
-**Servicio:** SC-35 · **Necesidades:** NG-038, NG-036, NG-039
-
-> Como **Unidad de Información, Planeación, Programación y Evaluación (UIPPE)**, deseo **registrar cada requerimiento de información de una instancia estatal o de fiscalización y darle seguimiento hasta su entrega**, considerando al menos **la instancia que lo pide, qué se pidió, el área responsable, la fecha límite y la constancia de entrega**, a fin de **controlar qué se entregó, a quién y cuándo**.
-
-### HU-K13 · Integrar y actualizar el padrón de personas beneficiarias
-**Servicio:** SC-36 · **Necesidad:** NG-069
-
-> Como **Dirección de Restauración y Fomento Forestal (DRFF)**, deseo **integrar y actualizar el padrón de personas beneficiarias de cada programa a partir de las asignaciones autorizadas**, considerando al menos **el ejercicio, el programa, la persona beneficiaria, el apoyo asignado y los cambios por bajas o sustituciones**, a fin de **integrar el padrón final de personas beneficiarias de cada programa**.
-
-### HU-K14 · Consultar el padrón y la lista de espera
-**Servicio:** SC-36 · **Necesidad:** NG-069
-
-> Como **Dirección de Restauración y Fomento Forestal (DRFF)**, deseo **consultar el padrón de personas beneficiarias y la lista de espera de un programa**, considerando al menos **el ejercicio, el programa y si cada persona es beneficiaria o está en lista de espera**, a fin de **conocer a quién se apoya y quién podría recibir recursos reasignados**.
-
-*Nota: la lista de espera se forma y actualiza en SC-17 y la reasignación se aplica en SC-25, ambos del bloque de Leonardo.*
-
-### HU-K15 · Dar seguimiento a una evaluación externa
-**Servicio:** SC-37 · **Necesidad:** NG-036
-
-> Como **Unidad de Información, Planeación, Programación y Evaluación (UIPPE)**, deseo **registrar y dar seguimiento a cada evaluación externa**, considerando al menos **el ejercicio evaluado, la instancia evaluadora, la información entregada, los hallazgos y su atención**, a fin de **dar seguimiento a cada evaluación externa hasta atender sus hallazgos**.
-
----
-
-## MOD-09 · Análisis geográfico (transversal M1–M4)
-
-### HU-K16 · Registrar la ubicación y el polígono del predio
-**Servicio:** SC-38 · **Necesidad:** NG-011
-
-> Como **Especialista SIG**, deseo **registrar la ubicación, el polígono y la cartografía del predio en su expediente y comprobar que sean válidos**, considerando al menos **el formato del archivo o croquis recibido, su sistema de referencia y que la superficie esté dentro de los rangos del programa**, a fin de **que la geometría del polígono forme parte del expediente**.
-
-*Nota: el formato cambia por programa. PSAH y CC piden plano, croquis o captura de Google Earth con al menos una coordenada (RO-PSAH p. 11, RO-CC p. 10); MFS, polígono georreferenciado en shapefile (RO-MFS pp. 11–12); RFI, shapefile en EPSG 32614 que no difiera más de ±5 % de la superficie propuesta (Guía RFI p. 7). Ver tareas 1, 2 y 5 de `Tareas_GIS_por_programa.md`. La cartografía del Proyecto Técnico RFI está en SE-01, del bloque de Leonardo.*
-
-### HU-K17 · Comparar el polígono del refrendo con el del ejercicio anterior
-**Servicio:** SC-38 · **Necesidades:** NG-011, NG-014 (de SC-42, fusionado en SC-38 para refrendos según la bitácora)
-
-> Como **Especialista SIG**, deseo **comparar el polígono de un refrendo con el del ejercicio anterior**, considerando al menos **los dos polígonos, la diferencia de superficie y si el programa permite que el polígono cambie**, a fin de **confirmar que el refrendo cumple la regla de su programa**.
-
-*Nota: en PSAH, el refrendo es para predios que «mantienen el mismo polígono» (RO-PSAH p. 6); en CC, el polígono «puede variar de un año al siguiente» (RO-CC p. 5).*
-
-### HU-K18 · Revisar si el predio está en una zona elegible o prioritaria
-**Servicio:** SC-40 · **Necesidad:** NG-013
-
-> Como **Especialista SIG**, deseo **comparar el polígono del predio con los mapas de referencia de su programa**, considerando al menos **las capas que aplican al programa, la superficie del predio dentro de cada zona y el resultado de la revisión**, a fin de **compulsar el polígono levantado con la información geoespacial institucional**.
-
-*Nota: las capas cambian por programa; por ejemplo, Zonas de Recarga Hídrica en PSAH (RO-PSAH pp. 7–8) o partes altas de cuencas en CC (RO-CC p. 12). Ver tarea 9 de `Tareas_GIS_por_programa.md`.*
-
-### HU-K19 · Revisar traslapes y áreas afectadas por incendios
-**Servicio:** SC-40 · **Necesidades:** NG-013, NG-014 (de SC-42, fusionado en SC-40 para incendios según la bitácora)
-
-> Como **Especialista SIG**, deseo **revisar si el polígono del predio se traslapa con otros apoyos o con áreas afectadas por incendios, según lo pida su programa**, considerando al menos **los polígonos de otros apoyos, las áreas afectadas por incendios y la superficie traslapada**, a fin de **identificar la superficie que las reglas del programa no permiten apoyar**.
-
-*Nota: traslapes en CC (RO-CC p. 9), MFS (RO-MFS pp. 14–15) y RFI (Guía RFI p. 8); incendios en PSAH (RO-PSAH p. 9), CC (RO-CC p. 8) y PS (RO-PS p. 12). Ver tareas 10 y 11 de `Tareas_GIS_por_programa.md`.*
-
-### HU-K20 · Levantar la poligonal del predio en campo
-**Servicio:** SC-51 · **Necesidades:** NG-008, NG-011, NG-013
-
-> Como **técnico de campo comisionado por PROBOSQUE**, deseo **capturar en campo los vértices del polígono del predio**, considerando al menos **las coordenadas GPS de cada vértice, las fotografías georreferenciadas y la superficie medida**, a fin de **contar con la superficie verificada en campo y georreferenciada como dato definitivo**.
-
-*Nota: PSAH, RHF, CC y PS aceptan como dato definitivo la superficie «verificada en campo, georreferenciada» (tarea 4 de `Tareas_GIS_por_programa.md`). En MFS, para los Estudios Técnicos Forestales, el polígono lo levanta la persona solicitante con un técnico externo a PROBOSQUE (RO-MFS p. 21).*
+**Única historia complementaria:** SC-30 tiene dos historias porque las hacen dos funciones distintas. El registro del incumplimiento lo hace el personal técnico (HU-K04). Las altas y exclusiones del Listado las hace Jurídico, según la tabla de roles y accesos de `modulos.md` (HU-K05).

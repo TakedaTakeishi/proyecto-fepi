@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1440" height="900" viewBox="0 0 1440 900" id="svg-0">
+  <title id="title-1">Convocatoria de programas de apoyo</title>
+  <g inkscape:label="Fondo" id="g-2" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="900" fill="#f7faf8" rx="0" id="rect-3"/>
+  </g>
+  <g inkscape:label="Cabecera" id="g-4" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="72" fill="#ffffff" rx="0" id="rect-5"/>
+    <path d="M0 71h1440" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-6"/>
+    <g transform="translate(32,20)" inkscape:label="Símbolo forestal" id="g-7">
+      <path d="M0 26l12 -12 12 12" fill="none" stroke="#20362e" stroke-width="2.8" stroke-linejoin="round" id="path-8"/>
+      <path d="M0 20l12 -12 12 12" fill="none" stroke="#20362e" stroke-width="2.8" stroke-linejoin="round" id="path-9"/>
+      <path d="M0 14l12 -12 12 12" fill="none" stroke="#20362e" stroke-width="2.8" stroke-linejoin="round" id="path-10"/>
+    </g>
+    <text x="66" y="47" font-family="Noto Sans" font-size="27" font-weight="700" fill="#20362e" id="text-11">PROBOSQUE</text>
+    <path d="M240 21v30" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-12"/>
+    <text x="264" y="45" font-family="Noto Sans" font-size="19" font-weight="500" fill="#4c6358" id="text-13">Programas de apoyo</text>
+    <text x="1396" y="45" font-family="Noto Sans" font-size="17" font-weight="500" fill="#4c6358" text-anchor="end" id="text-14">Consulta pública</text>
+  </g>
+  <g inkscape:label="Identificación de la vista" id="g-15" inkscape:groupmode="layer">
+    <text x="72" y="174" font-family="Noto Serif" font-size="39" font-weight="500" fill="#20362e" id="text-17">Convocatoria de programas de apoyo</text>
+  </g>
+  <g inkscape:label="Pie de pantalla" id="g-22" inkscape:groupmode="layer">
+    <path d="M0 864h1440" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-23"/>
+    <text x="32" y="887" font-family="Noto Sans" font-size="13" font-weight="400" fill="#4c6358" id="text-24">Datos ilustrativos</text>
+  </g>
+  <g inkscape:label="Selector de programas" inkscape:groupmode="layer" id="selector-programas">
+    <rect x="72" y="217" width="344" height="510" rx="12" fill="#ffffff" stroke="#d1ddd5"/>
+    <text x="94" y="259" font-family="Noto Sans" font-size="22" font-weight="700" fill="#20362e" text-anchor="start">Elegir programa</text>
+    <g inkscape:label="Pago por Servicios Ambientales Hidrológicos"><rect x="91" y="282" width="306" height="68" fill="#d8ebdf" rx="7"/><rect x="91" y="291" width="4" height="50" fill="#205a43" rx="2"/><text x="107" y="309" font-family="Noto Sans" font-size="17" font-weight="650" fill="#20362e" text-anchor="start">Pago por Servicios</text><text x="107" y="331" font-family="Noto Sans" font-size="17" font-weight="650" fill="#20362e" text-anchor="start">Ambientales Hidrológicos</text></g>
+    <g inkscape:label="Restauración Hidrológico-Forestal"><rect x="91" y="364" width="306" height="68" rx="7" fill="#ffffff" stroke="#d1ddd5"/><text x="107" y="391" font-family="Noto Sans" font-size="16" font-weight="650" fill="#205a43" text-anchor="start">Restauración Hidrológico-Forestal</text><text x="107" y="413" font-family="Noto Sans" font-size="13" font-weight="500" fill="#4c6358" text-anchor="start">Incluye Restauración Forestal Integral</text><path transform="translate(376,393)" d="M0 0l5 5 -5 5" fill="none" stroke="#205a43" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g inkscape:label="Capturando Carbono"><rect x="91" y="446" width="306" height="68" rx="7" fill="#ffffff" stroke="#d1ddd5"/><text x="107" y="487" font-family="Noto Sans" font-size="17" font-weight="650" fill="#205a43" text-anchor="start">Capturando Carbono</text><path transform="translate(376,475)" d="M0 0l5 5 -5 5" fill="none" stroke="#205a43" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g inkscape:label="Plantaciones Sustentables"><rect x="91" y="528" width="306" height="68" rx="7" fill="#ffffff" stroke="#d1ddd5"/><text x="107" y="569" font-family="Noto Sans" font-size="17" font-weight="650" fill="#205a43" text-anchor="start">Plantaciones Sustentables</text><path transform="translate(376,557)" d="M0 0l5 5 -5 5" fill="none" stroke="#205a43" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g inkscape:label="Manejo Forestal Sustentable"><rect x="91" y="610" width="306" height="68" rx="7" fill="#ffffff" stroke="#d1ddd5"/><text x="107" y="651" font-family="Noto Sans" font-size="17" font-weight="650" fill="#205a43" text-anchor="start">Manejo Forestal Sustentable</text><path transform="translate(376,639)" d="M0 0l5 5 -5 5" fill="none" stroke="#205a43" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g inkscape:label="Ficha del programa seleccionado" inkscape:groupmode="layer" id="ficha-programa">
+    <rect x="436" y="217" width="540" height="510" rx="12" fill="#edf5ef" stroke="#d1ddd5"/>
+    <text x="462" y="280" font-family="Noto Serif" font-size="31" font-weight="500" fill="#20362e">Pago por Servicios</text>
+    <text x="462" y="319" font-family="Noto Serif" font-size="31" font-weight="500" fill="#20362e">Ambientales Hidrológicos</text>
+    <text x="462" y="371" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" text-anchor="start">Apoyo a quienes conservan la cobertura forestal</text>
+    <text x="462" y="398" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" text-anchor="start">de sus predios para proteger las áreas de recarga</text>
+    <text x="462" y="425" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" text-anchor="start">y almacenamiento de agua.</text>
+    <text x="477" y="491" font-family="Noto Sans" font-size="16" font-weight="650" fill="#205a43" text-anchor="start">Recepción abierta</text>
+    <circle cx="467" cy="485" r="3" fill="#205a43"/>
+    <text x="462" y="539" font-family="Noto Sans" font-size="15" font-weight="500" fill="#4c6358" text-anchor="start">Inicio de recepción</text>
+    <text x="462" y="567" font-family="Noto Sans" font-size="19" font-weight="650" fill="#20362e" text-anchor="start">28 de enero de 2026</text>
+    <text x="705" y="539" font-family="Noto Sans" font-size="15" font-weight="500" fill="#4c6358" text-anchor="start">Último día de recepción</text>
+    <text x="705" y="567" font-family="Noto Sans" font-size="19" font-weight="650" fill="#20362e" text-anchor="start">27 de marzo de 2026</text>
+    <path d="M462 595h488" fill="none" stroke="#c5d8cc"/>
+    <g inkscape:label="Iniciar solicitud de PSAH"><rect x="462" y="622" width="273" height="46" rx="7" fill="#205a43" stroke="#205a43"/><text x="598.5" y="651" font-family="Noto Sans" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">Iniciar solicitud de PSAH</text></g>
+  </g>
+  <g inkscape:label="Documentos del programa seleccionado" inkscape:groupmode="layer" id="documentos-programa">
+    <rect x="996" y="217" width="372" height="510" rx="12" fill="#ffffff" stroke="#d1ddd5"/>
+    <text x="1018" y="259" font-family="Noto Sans" font-size="22" font-weight="700" fill="#20362e" text-anchor="start">Documentos del programa</text>
+    <g inkscape:label="Convocatoria conjunta"><path transform="translate(1018,299)" d="M0 0h11l6 6v15H0z M11 0v6h6 M4 11h9 M4 15h9" fill="none" stroke="#205a43" stroke-width="1.25"/><text x="1047" y="316" font-family="Noto Sans" font-size="17" font-weight="650" fill="#205a43" text-decoration="underline" text-anchor="start">Convocatoria conjunta</text><text x="1047" y="340" font-family="Noto Sans" font-size="14" font-weight="500" fill="#4c6358" text-anchor="start">PDF</text><path d="M1018 358h328" fill="none" stroke="#d1ddd5"/></g>
+    <g inkscape:label="Reglas de operación de PSAH"><path transform="translate(1018,390)" d="M0 0h11l6 6v15H0z M11 0v6h6 M4 11h9 M4 15h9" fill="none" stroke="#205a43" stroke-width="1.25"/><text x="1047" y="407" font-family="Noto Sans" font-size="17" font-weight="650" fill="#205a43" text-decoration="underline" text-anchor="start">Reglas de operación de PSAH</text><text x="1047" y="431" font-family="Noto Sans" font-size="14" font-weight="500" fill="#4c6358" text-anchor="start">PDF</text><path d="M1018 449h328" fill="none" stroke="#d1ddd5"/></g>
+    <g inkscape:label="Solicitud Única"><path transform="translate(1018,481)" d="M0 0h11l6 6v15H0z M11 0v6h6 M4 11h9 M4 15h9" fill="none" stroke="#205a43" stroke-width="1.25"/><text x="1047" y="498" font-family="Noto Sans" font-size="17" font-weight="650" fill="#205a43" text-decoration="underline" text-anchor="start">Solicitud Única</text><text x="1047" y="522" font-family="Noto Sans" font-size="14" font-weight="500" fill="#4c6358" text-anchor="start">DOCX · FO-PB-501 A</text><path d="M1018 540h328" fill="none" stroke="#d1ddd5"/></g>
+    <g inkscape:label="Registro de Información"><path transform="translate(1018,572)" d="M0 0h11l6 6v15H0z M11 0v6h6 M4 11h9 M4 15h9" fill="none" stroke="#205a43" stroke-width="1.25"/><text x="1047" y="589" font-family="Noto Sans" font-size="17" font-weight="650" fill="#205a43" text-decoration="underline" text-anchor="start">Registro de Información</text><text x="1047" y="613" font-family="Noto Sans" font-size="14" font-weight="500" fill="#4c6358" text-anchor="start">DOCX · FO-PB-502</text><path d="M1018 631h328" fill="none" stroke="#d1ddd5"/></g>
+  </g>
+</svg>
