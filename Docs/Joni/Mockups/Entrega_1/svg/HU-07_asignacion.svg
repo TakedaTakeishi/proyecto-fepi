@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1440" height="900" viewBox="0 0 1440 900" id="svg-0">
+  <title id="title-1">Asignación de apoyos</title>
+  <g inkscape:label="Fondo" id="g-2" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="900" fill="#f7faf8" rx="0" id="rect-3"/>
+  </g>
+  <g inkscape:label="Cabecera" id="g-4" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="72" fill="#ffffff" rx="0" id="rect-5"/>
+    <path d="M0 71h1440" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-6"/>
+    <g transform="translate(32,20)" inkscape:label="Símbolo forestal" id="g-7">
+      <path d="M0 26l12 -12 12 12" fill="none" stroke="#20362e" stroke-width="2.8" stroke-linejoin="round" id="path-8"/>
+      <path d="M0 20l12 -12 12 12" fill="none" stroke="#20362e" stroke-width="2.8" stroke-linejoin="round" id="path-9"/>
+      <path d="M0 14l12 -12 12 12" fill="none" stroke="#20362e" stroke-width="2.8" stroke-linejoin="round" id="path-10"/>
+    </g>
+    <text x="66" y="47" font-family="Noto Sans" font-size="27" font-weight="700" fill="#20362e" id="text-11">PROBOSQUE</text>
+    <path d="M240 21v30" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-12"/>
+    <text x="264" y="45" font-family="Noto Sans" font-size="19" font-weight="500" fill="#4c6358" id="text-13">Gestión documental</text>
+    <text x="1396" y="45" font-family="Noto Sans" font-size="17" font-weight="500" fill="#4c6358" text-anchor="end" id="text-14">Área de trabajo</text>
+  </g>
+  <g inkscape:label="Navegación del trámite" id="g-15" inkscape:groupmode="layer">
+    <rect x="0" y="73" width="232" height="790" fill="#eef4ef" rx="0" id="rect-16"/>
+    <text x="26" y="119" font-family="Noto Sans" font-size="19" font-weight="650" fill="#20362e" id="text-17">Programas de apoyo</text>
+    <text x="32" y="171" font-family="Noto Sans" font-size="19" font-weight="450" fill="#20362e" id="text-18">Convocatorias</text>
+    <text x="32" y="222" font-family="Noto Sans" font-size="19" font-weight="450" fill="#20362e" id="text-19">Recepción</text>
+    <text x="32" y="273" font-family="Noto Sans" font-size="19" font-weight="450" fill="#20362e" id="text-20">Cartografía</text>
+    <text x="32" y="324" font-family="Noto Sans" font-size="19" font-weight="450" fill="#20362e" id="text-21">Dictámenes</text>
+    <rect x="12" y="348" width="206" height="42" fill="#d8ebdf" rx="5" id="rect-22"/>
+    <rect x="12" y="356" width="3" height="26" fill="#20362e" rx="0" id="rect-23"/>
+    <text x="32" y="375" font-family="Noto Sans" font-size="19" font-weight="650" fill="#20362e" id="text-24">Asignación</text>
+    <text x="32" y="426" font-family="Noto Sans" font-size="19" font-weight="450" fill="#20362e" id="text-25">Contratos</text>
+    <text x="32" y="477" font-family="Noto Sans" font-size="19" font-weight="450" fill="#20362e" id="text-26">Ministraciones</text>
+  </g>
+  <g inkscape:label="Identificación de la vista" id="g-29" inkscape:groupmode="layer">
+    <text x="274" y="113" font-family="Noto Sans" font-size="16" font-weight="500" fill="#4c6358" id="text-30">Programas de apoyo   /   Asignación</text>
+    <text x="274" y="174" font-family="Noto Serif" font-size="39" font-weight="500" fill="#20362e" id="text-31">Asignación de apoyos</text>
+    <text x="274" y="213" font-family="Noto Sans" font-size="20" font-weight="400" fill="#4c6358" id="text-32">PSAH · Solicitudes factibles y presupuesto</text>
+  </g>
+  <g inkscape:label="Pie de pantalla" id="g-33" inkscape:groupmode="layer">
+    <path d="M0 864h1440" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-34"/>
+    <text x="32" y="887" font-family="Noto Sans" font-size="13" font-weight="400" fill="#4c6358" id="text-35">Datos ilustrativos</text>
+  </g>
+  <g inkscape:label="Lista de asignación" id="g-37" inkscape:groupmode="layer">
+    <rect x="274" y="249" width="720" height="563" fill="#ffffff" stroke="#d1ddd5" rx="7" id="rect-38"/>
+    <text x="298" y="292" font-family="Noto Sans" font-size="23" font-weight="650" fill="#20362e" id="text-39">Solicitudes factibles por orden de recepción</text>
+    <path d="M298 311h672" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-40"/>
+    <text x="307" y="353" font-family="Noto Sans" font-size="17" font-weight="650" fill="#20362e" id="text-41">Asignación</text>
+    <rect x="298" y="364" width="197" height="3" fill="#20362e" rx="0" id="rect-42"/>
+    <text x="504" y="353" font-family="Noto Sans" font-size="17" font-weight="400" fill="#4c6358" id="text-43">Lista de espera</text>
+    <rect x="495" y="364" width="197" height="1" fill="#d1ddd5" rx="0" id="rect-44"/>
+    <g inkscape:label="Tabla · Orden / Folio / Predio / Resultado" id="g-45">
+      <rect x="298" y="398" width="672" height="36" fill="#f3f3f3" rx="0" id="rect-46"/>
+      <text x="310" y="422" font-family="Noto Sans" font-size="16" font-weight="600" fill="#4c6358" id="text-47">Orden</text>
+      <text x="380" y="422" font-family="Noto Sans" font-size="16" font-weight="600" fill="#4c6358" id="text-48">Folio</text>
+      <text x="518" y="422" font-family="Noto Sans" font-size="16" font-weight="600" fill="#4c6358" id="text-49">Predio</text>
+      <text x="718" y="422" font-family="Noto Sans" font-size="16" font-weight="600" fill="#4c6358" id="text-50">Resultado</text>
+      <g inkscape:label="Fila · 1" id="g-51">
+        <rect x="298" y="438" width="672" height="55" rx="5" fill="#edf5ef"/><rect x="298" y="438" width="4" height="55" rx="2" fill="#205a43"/>
+        <text x="310" y="474.2" font-family="Noto Sans" font-size="18" font-weight="550" fill="#20362e" id="text-52">1</text>
+        <text x="380" y="474.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#205a43" text-decoration="underline" id="text-53">PSAH-026</text>
+        <text x="518" y="474.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-54">El Encinal</text>
+        <text x="718" y="474.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-55">Con asignación</text>
+        <path d="M298 496h672" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-56"/>
+      </g>
+      <g inkscape:label="Fila · 2" id="g-57">
+        <text x="310" y="536.2" font-family="Noto Sans" font-size="18" font-weight="550" fill="#20362e" id="text-58">2</text>
+        <text x="380" y="536.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#205a43" text-decoration="underline" id="text-59">PSAH-031</text>
+        <text x="518" y="536.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-60">La Cumbre</text>
+        <text x="718" y="536.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-61">Con asignación</text>
+        <path d="M298 558h672" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-62"/>
+      </g>
+      <g inkscape:label="Fila · 3" id="g-63">
+        <text x="310" y="598.2" font-family="Noto Sans" font-size="18" font-weight="550" fill="#20362e" id="text-64">3</text>
+        <text x="380" y="598.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#205a43" text-decoration="underline" id="text-65">PSAH-042</text>
+        <text x="518" y="598.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-66">El Mirador</text>
+        <text x="718" y="598.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-67">En espera</text>
+        <path d="M298 620h672" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-68"/>
+      </g>
+    </g>
+    <g inkscape:label="Acuerdo del Comité" id="g-69">
+      <rect x="298" y="674" width="672" height="82" fill="#f3f3f3" rx="5" id="rect-70"/>
+      <text x="314" y="700" font-family="Noto Sans" font-size="18" font-weight="650" fill="#20362e" id="text-71">Acuerdo del Comité</text>
+      <text x="314" y="729" font-family="Noto Sans" font-size="17" font-weight="400" fill="#20362e" id="text-72">Presupuesto: $154,000.00 · Disponible: $0.00.</text>
+    </g>
+  </g>
+  <g inkscape:label="Paquete de dictámenes" id="g-73" inkscape:groupmode="layer">
+    <rect x="1018" y="249" width="374" height="563" fill="#ffffff" stroke="#d1ddd5" rx="7" id="rect-74"/>
+    <text x="1042" y="292" font-family="Noto Sans" font-size="23" font-weight="650" fill="#20362e" id="text-75">Paquete de dictámenes</text>
+    <path d="M1042 311h326" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-76"/>
+    <text x="1042" y="352" font-family="Noto Sans" font-size="16" font-weight="500" fill="#4c6358" id="text-77">Folio seleccionado</text>
+    <text x="1042" y="381" font-family="Noto Sans" font-size="21" font-weight="600" fill="#20362e" id="text-78">PSAH-026</text>
+    <path d="M1042 395h326" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-79"/>
+    <text x="1042" y="436" font-family="Noto Sans" font-size="16" font-weight="500" fill="#4c6358" id="text-80">Dictamen jurídico</text>
+    <text x="1042" y="465" font-family="Noto Sans" font-size="21" font-weight="600" fill="#205a43" text-decoration="underline" id="text-81">Consultar documento</text>
+    <path d="M1042 479h326" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-82"/>
+    <text x="1042" y="520" font-family="Noto Sans" font-size="16" font-weight="500" fill="#4c6358" id="text-83">Dictamen técnico</text>
+    <text x="1042" y="549" font-family="Noto Sans" font-size="21" font-weight="600" fill="#205a43" text-decoration="underline" id="text-84">Consultar documento</text>
+    <path d="M1042 563h326" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-85"/>
+    <text x="1042" y="604" font-family="Noto Sans" font-size="16" font-weight="500" fill="#4c6358" id="text-86">Apoyo asignado</text>
+    <text x="1042" y="633" font-family="Noto Sans" font-size="21" font-weight="600" fill="#20362e" id="text-87">$84,000.00</text>
+    <path d="M1042 647h326" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-88"/>
+    <g inkscape:label="Generar listas" id="g-89">
+      <rect x="1042" y="738" width="326" height="44" fill="#205a43" stroke="#205a43" rx="7" id="rect-90"/>
+      <text x="1205.0" y="766" font-family="Noto Sans" font-size="17" font-weight="600" fill="#ffffff" text-anchor="middle" id="text-91">Generar listas</text>
+    </g>
+  </g>
+</svg>

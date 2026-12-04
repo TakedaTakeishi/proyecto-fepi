@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1440" height="900" viewBox="0 0 1440 900" id="svg-0">
+  <title id="title-1">Cambios de superficie</title>
+  <g inkscape:label="Fondo" id="g-2" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="900" fill="#f7faf8" rx="0" id="rect-3"/>
+  </g>
+  <g inkscape:label="Cabecera" id="g-4" inkscape:groupmode="layer">
+    <rect x="0" y="0" width="1440" height="72" fill="#ffffff" rx="0" id="rect-5"/>
+    <path d="M0 71h1440" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-6"/>
+    <g transform="translate(32,20)" inkscape:label="Símbolo forestal" id="g-7">
+      <path d="M0 26l12 -12 12 12" fill="none" stroke="#20362e" stroke-width="2.8" stroke-linejoin="round" id="path-8"/>
+      <path d="M0 20l12 -12 12 12" fill="none" stroke="#20362e" stroke-width="2.8" stroke-linejoin="round" id="path-9"/>
+      <path d="M0 14l12 -12 12 12" fill="none" stroke="#20362e" stroke-width="2.8" stroke-linejoin="round" id="path-10"/>
+    </g>
+    <text x="66" y="47" font-family="Noto Sans" font-size="27" font-weight="700" fill="#20362e" id="text-11">Mexbosque</text>
+    <path d="M240 21v30" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-12"/>
+    <text x="264" y="45" font-family="Noto Sans" font-size="19" font-weight="500" fill="#4c6358" id="text-13">Consulta territorial</text>
+    <text x="1396" y="45" font-family="Noto Sans" font-size="17" font-weight="500" fill="#4c6358" text-anchor="end" id="text-14">Consulta pública</text>
+  </g>
+  <g inkscape:label="Territorio de consulta" id="g-15" inkscape:groupmode="layer">
+    <text x="64" y="113" font-family="Noto Sans" font-size="17" font-weight="500" fill="#4c6358" id="text-16">Estado de México   /   Valle de Bravo</text>
+    <text x="64" y="173" font-family="Noto Serif" font-size="41" font-weight="500" fill="#20362e" id="text-17">Cambios de superficie</text>
+    <text x="64" y="213" font-family="Noto Sans" font-size="21" font-weight="400" fill="#20362e" id="text-18">Sector El Encinal · Área de estudio de 1,000 ha</text>
+    <g inkscape:label="Cambiar periodos"><rect x="1133" y="184" width="242" height="42" rx="7" fill="#ffffff" stroke="#99b4a8"/><text x="1254" y="211" font-family="Noto Sans" font-size="17" font-weight="650" fill="#205a43" text-anchor="middle">Cambiar periodos</text></g>
+  </g>
+  <g inkscape:label="Navegación de Mexbosque" id="g-19" inkscape:groupmode="layer">
+    <text x="73" y="261" font-family="Noto Sans" font-size="17" font-weight="400" fill="#4c6358" id="text-20">Vegetación</text>
+    <rect x="64" y="272" width="238" height="1" fill="#d1ddd5" rx="0" id="rect-21"/>
+    <text x="311" y="261" font-family="Noto Sans" font-size="17" font-weight="400" fill="#4c6358" id="text-22">Comparación</text>
+    <rect x="302" y="272" width="238" height="1" fill="#d1ddd5" rx="0" id="rect-23"/>
+    <text x="549" y="261" font-family="Noto Sans" font-size="17" font-weight="650" fill="#20362e" id="text-24">Superficies</text>
+    <rect x="540" y="272" width="238" height="3" fill="#20362e" rx="0" id="rect-25"/>
+    <text x="787" y="261" font-family="Noto Sans" font-size="17" font-weight="400" fill="#4c6358" id="text-26">Causas documentadas</text>
+    <rect x="778" y="272" width="238" height="1" fill="#d1ddd5" rx="0" id="rect-27"/>
+  </g>
+  <g inkscape:label="Pie de pantalla" id="g-28" inkscape:groupmode="layer">
+    <path d="M0 864h1440" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-29"/>
+    <text x="32" y="887" font-family="Noto Sans" font-size="13" font-weight="400" fill="#4c6358" id="text-30">Datos ilustrativos</text>
+  </g>
+  <g inkscape:label="Superficie por clase y periodo" id="g-32" inkscape:groupmode="layer">
+    <rect x="64" y="305" width="833" height="477" fill="#ffffff" stroke="#d1ddd5" rx="7" id="rect-33"/>
+    <text x="88" y="348" font-family="Noto Sans" font-size="23" font-weight="650" fill="#20362e" id="text-34">Superficie por cobertura</text>
+    <path d="M88 367h785" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-35"/>
+    <text x="88" y="414" font-family="Noto Sans" font-size="18" font-weight="500" fill="#4c6358" id="text-36">Hectáreas por periodo</text>
+    <g inkscape:label="Tabla · Cobertura / 2020 / 2026 / Cambio neto" id="g-37">
+      <rect x="88" y="449" width="785" height="36" fill="#f3f3f3" rx="0" id="rect-38"/>
+      <text x="100" y="473" font-family="Noto Sans" font-size="16" font-weight="600" fill="#4c6358" id="text-39">Cobertura</text>
+      <text x="352" y="473" font-family="Noto Sans" font-size="16" font-weight="600" fill="#4c6358" id="text-40">2020</text>
+      <text x="514" y="473" font-family="Noto Sans" font-size="16" font-weight="600" fill="#4c6358" id="text-41">2026</text>
+      <text x="676" y="473" font-family="Noto Sans" font-size="16" font-weight="600" fill="#4c6358" id="text-42">Cambio neto</text>
+      <g inkscape:label="Fila · Bosque" id="g-43">
+        <text x="100" y="522.2" font-family="Noto Sans" font-size="18" font-weight="550" fill="#20362e" id="text-44">Bosque</text>
+        <text x="352" y="522.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-45">239 ha</text>
+        <text x="514" y="522.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-46">210 ha</text>
+        <text x="676" y="522.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-47">-29 ha</text>
+        <path d="M88 542h785" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-48"/>
+      </g>
+      <g inkscape:label="Fila · Pastizal" id="g-49">
+        <text x="100" y="579.2" font-family="Noto Sans" font-size="18" font-weight="550" fill="#20362e" id="text-50">Pastizal</text>
+        <text x="352" y="579.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-51">415 ha</text>
+        <text x="514" y="579.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-52">418 ha</text>
+        <text x="676" y="579.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-53">+3 ha</text>
+        <path d="M88 599h785" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-54"/>
+      </g>
+      <g inkscape:label="Fila · Cultivo" id="g-55">
+        <text x="100" y="636.2" font-family="Noto Sans" font-size="18" font-weight="550" fill="#20362e" id="text-56">Cultivo</text>
+        <text x="352" y="636.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-57">346 ha</text>
+        <text x="514" y="636.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-58">372 ha</text>
+        <text x="676" y="636.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-59">+26 ha</text>
+        <path d="M88 656h785" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-60"/>
+      </g>
+      <g inkscape:label="Fila · Total del sector" id="g-61">
+        <text x="100" y="693.2" font-family="Noto Sans" font-size="18" font-weight="550" fill="#20362e" id="text-62">Total del sector</text>
+        <text x="352" y="693.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-63">1,000 ha</text>
+        <text x="514" y="693.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-64">1,000 ha</text>
+        <text x="676" y="693.2" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-65">0 ha</text>
+        <path d="M88 713h785" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-66"/>
+      </g>
+    </g>
+  </g>
+  <g inkscape:label="Comparación de superficies" id="g-67" inkscape:groupmode="layer">
+    <rect x="921" y="305" width="455" height="477" fill="#ffffff" stroke="#d1ddd5" rx="7" id="rect-68"/>
+    <text x="945" y="348" font-family="Noto Sans" font-size="23" font-weight="650" fill="#20362e" id="text-69">Distribución del sector</text>
+    <path d="M945 367h407" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-70"/>
+    <text x="945" y="413" font-family="Noto Sans" font-size="18" font-weight="600" fill="#20362e" id="text-71">2020</text>
+    <rect x="945" y="425" width="95.60000000000001" height="32" fill="#adadad" stroke="#4c6358" rx="0" id="rect-72"/>
+    <rect x="1040.6" y="425" width="166.0" height="32" fill="#dddddd" stroke="#4c6358" rx="0" id="rect-73"/>
+    <rect x="1206.6" y="425" width="138.4" height="32" fill="#f3f3f3" stroke="#4c6358" rx="0" id="rect-74"/>
+    <path d="M1215.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-75"/>
+    <path d="M1222.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-76"/>
+    <path d="M1229.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-77"/>
+    <path d="M1236.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-78"/>
+    <path d="M1243.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-79"/>
+    <path d="M1250.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-80"/>
+    <path d="M1257.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-81"/>
+    <path d="M1264.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-82"/>
+    <path d="M1271.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-83"/>
+    <path d="M1278.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-84"/>
+    <path d="M1285.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-85"/>
+    <path d="M1292.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-86"/>
+    <path d="M1299.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-87"/>
+    <path d="M1306.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-88"/>
+    <path d="M1313.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-89"/>
+    <path d="M1320.6 456l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-90"/>
+    <text x="945" y="504" font-family="Noto Sans" font-size="18" font-weight="600" fill="#20362e" id="text-91">2026</text>
+    <rect x="945" y="516" width="84.0" height="32" fill="#adadad" stroke="#4c6358" rx="0" id="rect-92"/>
+    <rect x="1029.0" y="516" width="167.20000000000002" height="32" fill="#dddddd" stroke="#4c6358" rx="0" id="rect-93"/>
+    <rect x="1196.2" y="516" width="148.8" height="32" fill="#f3f3f3" stroke="#4c6358" rx="0" id="rect-94"/>
+    <path d="M1205.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-95"/>
+    <path d="M1212.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-96"/>
+    <path d="M1219.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-97"/>
+    <path d="M1226.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-98"/>
+    <path d="M1233.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-99"/>
+    <path d="M1240.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-100"/>
+    <path d="M1247.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-101"/>
+    <path d="M1254.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-102"/>
+    <path d="M1261.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-103"/>
+    <path d="M1268.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-104"/>
+    <path d="M1275.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-105"/>
+    <path d="M1282.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-106"/>
+    <path d="M1289.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-107"/>
+    <path d="M1296.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-108"/>
+    <path d="M1303.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-109"/>
+    <path d="M1310.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-110"/>
+    <path d="M1317.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-111"/>
+    <path d="M1324.2 547l17 -30" fill="none" stroke="#4c6358" stroke-width="0.7" id="path-112"/>
+    <rect x="945" y="603" width="23" height="17" fill="#adadad" stroke="#4c6358" rx="0" id="rect-113"/>
+    <text x="980" y="618" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-114">Bosque</text>
+    <rect x="945" y="641" width="23" height="17" fill="#dddddd" stroke="#4c6358" rx="0" id="rect-115"/>
+    <text x="980" y="656" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-116">Pastizal</text>
+    <rect x="945" y="679" width="23" height="17" fill="#f3f3f3" stroke="#4c6358" rx="0" id="rect-117"/>
+    <path d="M947 694l7 -12" fill="none" stroke="#4c6358" stroke-width="0.8" id="path-118"/>
+    <path d="M953 694l7 -12" fill="none" stroke="#4c6358" stroke-width="0.8" id="path-119"/>
+    <path d="M959 694l7 -12" fill="none" stroke="#4c6358" stroke-width="0.8" id="path-120"/>
+    <text x="980" y="694" font-family="Noto Sans" font-size="18" font-weight="400" fill="#20362e" id="text-121">Cultivo</text>
+    <g inkscape:label="Consultar causas documentadas" id="g-122">
+      <rect x="945" y="716" width="405" height="44" fill="#ffffff" stroke="#d1ddd5" rx="5" id="rect-123"/>
+      <text x="1147.5" y="744" font-family="Noto Sans" font-size="17" font-weight="600" fill="#20362e" text-anchor="middle" id="text-124">Consultar causas documentadas</text>
+    </g>
+  </g>
+</svg>

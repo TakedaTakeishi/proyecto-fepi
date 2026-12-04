@@ -26,11 +26,11 @@ Historias y matrices de Leonardo y Octavio. [PDF consolidado](<../historias/Hist
 
 ## MOD-04 · Contratos y apoyos
 
-| ID de HU | Servicio asociado | Título breve                      | Historia                                                                                                                                                                                                          |
-| -------- | ----------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| HU-08    | SC-19             | Formalización del contrato        | Como personal operativo, deseo formalizar los contratos de adhesión, registrar la validación jurídica, firmas, datos bancarios y cambios autorizados, a fin de respaldar legalmente el otorgamiento del apoyo. |
-| HU-09    | SC-22, SC-23      | Ministraciones y registro de cobro | Como personal operativo, deseo verificar requisitos, tramitar las ministraciones con su aviso y registrar su cobro, a fin de entregar el recurso conforme a las reglas y comprobar su recepción.                 |
-| HU-10    | SC-25             | Reasignación de recursos          | Como coordinador del programa, deseo registrar el acuerdo del comité y aplicar las reasignaciones a la lista de espera, a fin de aprovechar los recursos no ejercidos en el mismo ejercicio.                     |
+| ID de HU | Servicio asociado | Título breve                      | Historia                                                                                                                                                                                                   |
+| -------- | ----------------- | ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| HU-08    | SC-19             | Registro del contrato              | Como personal operativo, deseo registrar los contratos de adhesión con la validación jurídica, firmas, datos bancarios y cambios autorizados, a fin de respaldar legalmente el otorgamiento del apoyo. |
+| HU-09    | SC-22, SC-23      | Ministraciones y registro de cobro | Como personal operativo, deseo verificar requisitos, tramitar las ministraciones con su aviso y registrar su cobro, a fin de entregar el recurso conforme a las reglas y comprobar su recepción.          |
+| HU-10    | SC-25             | Reasignación de recursos          | Como coordinador del programa, deseo registrar el acuerdo del comité y aplicar las reasignaciones a la lista de espera, a fin de aprovechar los recursos no ejercidos en el mismo ejercicio.              |
 
 ## MOD-05 · Seguimiento y cumplimiento
 
@@ -132,35 +132,35 @@ Las historias HU-25 a HU-28 corresponden, en ese orden, a las [necesidades C-01 
 
 ## Matriz de historias × roles
 
-**P** indica el rol principal. **C** indica acceso complementario o de consulta. **A** indica acceso técnico de administración.
+**P** indica el rol principal. **C** indica acceso complementario o de consulta. **A** indica acceso técnico de administración. El personal regional atiende los trámites en las delegaciones; el personal central realiza la gestión institucional y de gabinete; el personal técnico efectúa los levantamientos y verificaciones en campo.
 
-| Historia | Administrador | Personal operativo | Coordinador del programa | Beneficiario | Público general |
-| -------- | ------------- | ------------------ | ------------------------ | ------------ | ---------------- |
-| HU-01    | A             |                    | P                        |              |                  |
-| HU-02    | A             | P                  |                          |              |                  |
-| HU-03    | A             |                    |                          | P            |                  |
-| HU-04    | A             |                    |                          | P            |                  |
-| HU-05    | A             | P                  |                          | C            |                  |
-| HU-06    | A             | P                  |                          |              |                  |
-| HU-07    | A             | C                  | P                        |              |                  |
-| HU-08    | A             | P                  |                          |              |                  |
-| HU-09    | A             | P                  |                          | C            |                  |
-| HU-10    | A             |                    | P                        |              |                  |
-| HU-11    | A             | P                  |                          |              |                  |
-| HU-12    | A             | P                  | C                        |              |                  |
-| HU-13    | A             | P                  |                          | C            |                  |
-| HU-14    | A             | P                  |                          | C            |                  |
-| HU-15    | A             | P                  |                          |              |                  |
-| HU-16    | A             | P                  | C                        |              |                  |
-| HU-17    | A             | P                  |                          |              |                  |
-| HU-18    | A             | P                  | C                        |              |                  |
-| HU-19    | A             | P                  |                          |              |                  |
-| HU-20    | A             | P                  |                          |              |                  |
-| HU-21    | A             | P                  |                          |              |                  |
-| HU-22    | A             | P                  |                          |              |                  |
-| HU-23    | A             | P                  |                          |              |                  |
-| HU-24    | A             | P                  |                          |              |                  |
-| HU-25    | A             |                    |                          |              | P                |
-| HU-26    | A             | P                  |                          |              | P                |
-| HU-27    | A             | P                  |                          |              | P                |
-| HU-28    | A             | P                  |                          |              | P                |
+| Historia | Administrador | Personal regional | Personal central | Personal técnico (campo) | Coordinador del programa | Beneficiario | Público general |
+| -------- | ------------- | ----------------- | ---------------- | ------------------------ | ------------------------ | ------------ | ---------------- |
+| HU-01    | A             |                   |                  |                          | P                        |              |                  |
+| HU-02    | A             |                   | P                |                          |                          |              |                  |
+| HU-03    | A             |                   |                  |                          |                          | P            |                  |
+| HU-04    | A             |                   |                  |                          |                          | P            |                  |
+| HU-05    | A             | P                 |                  |                          |                          | C            |                  |
+| HU-06    | A             |                   | P                |                          |                          |              |                  |
+| HU-07    | A             |                   | C                |                          | P                        |              |                  |
+| HU-08    | A             |                   | P                |                          |                          |              |                  |
+| HU-09    | A             |                   | P                |                          |                          | C            |                  |
+| HU-10    | A             |                   |                  |                          | P                        |              |                  |
+| HU-11    | A             |                   |                  | P                        |                          |              |                  |
+| HU-12    | A             |                   | P                |                          | C                        |              |                  |
+| HU-13    | A             |                   | P                |                          |                          | C            |                  |
+| HU-14    | A             |                   | P                |                          |                          | C            |                  |
+| HU-15    | A             |                   | P                |                          |                          |              |                  |
+| HU-16    | A             |                   | P                |                          | C                        |              |                  |
+| HU-17    | A             |                   | P                |                          |                          |              |                  |
+| HU-18    | A             |                   | P                |                          | C                        |              |                  |
+| HU-19    | A             |                   | P                |                          |                          |              |                  |
+| HU-20    | A             |                   |                  | P                        |                          |              |                  |
+| HU-21    | A             | P                 |                  |                          |                          |              |                  |
+| HU-22    | A             |                   | P                |                          |                          |              |                  |
+| HU-23    | A             | P                 |                  |                          |                          |              |                  |
+| HU-24    | A             |                   |                  | P                        |                          |              |                  |
+| HU-25    | A             |                   |                  |                          |                          |              | P                |
+| HU-26    | A             |                   | P                |                          |                          |              | P                |
+| HU-27    | A             |                   | P                |                          |                          |              | P                |
+| HU-28    | A             |                   | P                |                          |                          |              | P                |
