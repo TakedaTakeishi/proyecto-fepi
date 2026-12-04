@@ -20,7 +20,7 @@
   <g inkscape:label="Identificación de la vista" id="g-15" inkscape:groupmode="layer">
     <text x="72" y="113" font-family="Noto Sans" font-size="16" font-weight="500" fill="#4c6358" id="text-16">2. Consulta del comprobante</text>
     <text x="72" y="174" font-family="Noto Serif" font-size="39" font-weight="500" fill="#20362e" id="text-17">Comprobante de recepción</text>
-    <text x="72" y="213" font-family="Noto Sans" font-size="18" font-weight="400" fill="#4c6358" text-anchor="start">Disponible después de que la delegación confirma que la documentación está completa.</text>
+    <text x="72" y="213" font-family="Noto Sans" font-size="18" font-weight="400" fill="#4c6358" text-anchor="start">Se emite al registrar el envío de la solicitud.</text>
   </g>
   <g inkscape:label="Pie de pantalla" id="g-22" inkscape:groupmode="layer">
     <path d="M0 864h1440" fill="none" stroke="#d1ddd5" stroke-width="1" id="path-23"/>
@@ -42,7 +42,7 @@
       <text x="144" y="565" font-family="Noto Sans" font-size="17" font-weight="400" fill="#20362e" id="text-39">Delegación receptora     Valle de Bravo</text>
       <text x="144" y="595" font-family="Noto Sans" font-size="17" font-weight="400" fill="#20362e" id="text-40">Fecha de entrega     12 feb 2026</text>
       <text x="144" y="625" font-family="Noto Sans" font-size="17" font-weight="400" fill="#20362e" id="text-41">Folio de solicitud     PSAH-026</text>
-      <text x="144" y="655" font-family="Noto Sans" font-size="17" font-weight="400" fill="#20362e" id="text-42">Documentación completa     17 feb 2026</text>
+      <text x="144" y="655" font-family="Noto Sans" font-size="17" font-weight="400" fill="#20362e" id="text-42">Estado al emitir     Pendiente de revisión</text>
     </g>
     <rect x="920" y="249" width="450" height="563" fill="#ffffff" stroke="#d1ddd5" rx="7" id="rect-43"/>
     <text x="944" y="292" font-family="Noto Sans" font-size="23" font-weight="650" fill="#20362e" id="text-44">Recuperar comprobante</text>
@@ -52,16 +52,21 @@
       <rect x="946" y="364" width="398" height="43" fill="#ffffff" stroke="#9fb4aa" rx="4" id="rect-48"/>
       <text x="958" y="392" font-family="Noto Sans" font-size="19" font-weight="400" fill="#20362e" id="text-49">PSAH-026</text>
     </g>
+    <g inkscape:label="Clave privada" id="clave-privada">
+      <text x="946" y="426" font-family="Noto Sans" font-size="15" font-weight="600" fill="#20362e">Clave privada</text>
+      <rect x="946" y="433" width="398" height="28" fill="#ffffff" stroke="#9fb4aa" rx="4"/>
+      <text x="958" y="453" font-family="Noto Sans" font-size="16" fill="#20362e">••••••••</text>
+    </g>
     <g inkscape:label="Consultar comprobante" id="g-50">
-      <rect x="946" y="435" width="398" height="44" fill="#ffffff" stroke="#d1ddd5" rx="5" id="rect-51"/>
-      <text x="1145.0" y="463" font-family="Noto Sans" font-size="17" font-weight="600" fill="#20362e" text-anchor="middle" id="text-52">Consultar comprobante</text>
+      <rect x="946" y="468" width="398" height="38" fill="#ffffff" stroke="#d1ddd5" rx="5" id="rect-51"/>
+      <text x="1145.0" y="492" font-family="Noto Sans" font-size="17" font-weight="600" fill="#20362e" text-anchor="middle" id="text-52">Consultar comprobante</text>
     </g>
     <g inkscape:label="Resultado de la consulta" id="resultado-consulta">
       <rect x="946" y="518" width="398" height="120" rx="7" fill="#edf5ef" stroke="#d1ddd5"/>
       <circle cx="973" cy="552" r="10" fill="#205a43"/>
       <path d="M968 552l3 3 6-6" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="993" y="559" font-family="Noto Sans" font-size="18" font-weight="700" fill="#205a43" text-anchor="start">Comprobante disponible</text>
-      <text x="966" y="593" font-family="Noto Sans" font-size="16" font-weight="500" fill="#20362e" text-anchor="start">Documentación completa el 17 feb 2026.</text>
+      <text x="966" y="593" font-family="Noto Sans" font-size="16" font-weight="500" fill="#20362e" text-anchor="start">Envío registrado el 12 feb 2026.</text>
     </g>
     <g inkscape:label="Descargar comprobante" id="g-58">
       <rect x="946" y="666" width="398" height="44" fill="#205a43" stroke="#205a43" rx="7" id="rect-59"/>

@@ -12,7 +12,7 @@
 
 | ID de HU | Servicio asociado | Título breve | Historia |
 | -------- | ----------------- | ------------ | -------- |
-| HU-04 | SC-04 | Envío de solicitud y comprobante | Como público general, deseo enviar mi solicitud con sus documentos (datos del solicitante y segunda persona beneficiaria, municipio del predio y anexos) y recuperar mi comprobante mediante el folio, a fin de iniciar mi trámite y acreditar la entrega. |
+| HU-04 | SC-04 | Envío de solicitud y comprobante | Como público general, deseo enviar mi solicitud con sus documentos (datos del solicitante y segunda persona beneficiaria, municipio del predio y anexos) y recibir el comprobante al registrar el envío, con opción de recuperarlo posteriormente mediante folio y clave privada, a fin de iniciar mi trámite y acreditar la entrega. |
 | HU-05 | SC-05 | Revisión inicial en ventanilla | Como personal regional, deseo revisar en ventanilla las solicitudes recibidas (lista de verificación de documentos como identificación, CURP y actas, y coincidencia de datos) y turnarlas al área central, a fin de validar que la entrega inicial corresponda a lo solicitado. |
 | HU-06 | SC-05, SC-55 | Integración de expedientes y faltantes | Como personal central, deseo integrar o reclasificar expedientes con su historial, revisar la lista de aspirantes, verificar restricciones activas (Listado de Incumplidos y sanciones) y notificar documentos faltantes, a fin de turnar a evaluación solo los expedientes completos y ordenados. |
 
@@ -20,8 +20,8 @@
 
 | ID de HU | Servicio asociado | Título breve | Historia |
 | -------- | ----------------- | ------------ | -------- |
-| HU-07 | SC-15 | Dictaminación jurídica | Como personal central, deseo registrar el dictamen jurídico de cada solicitud (documentación de propiedad o posesión, representación legal, resultado de procedencia, fundamentos y motivos), a fin de determinar si cumple los requisitos legales del programa. |
-| HU-08 | SC-16 | Dictaminación técnica | Como personal central, deseo registrar el dictamen técnico de cada solicitud (criterios de elegibilidad, evidencias de campo y gabinete, puntaje normativo cuando aplique y resultado de procedencia), a fin de respaldar la clasificación preliminar del predio como factible o no factible. |
+| HU-07 | SC-15 | Dictaminación jurídica | Como personal central con función jurídica, deseo registrar el dictamen jurídico de cada solicitud (documentación de propiedad o posesión, representación legal, resultado de procedencia, fundamentos y motivos), a fin de determinar si cumple los requisitos legales del programa. |
+| HU-08 | SC-16 | Dictaminación técnica | Como personal central con función técnica, deseo registrar el dictamen técnico de cada solicitud (criterios de elegibilidad, evidencias de campo y gabinete, puntaje normativo cuando aplique y resultado de procedencia), a fin de respaldar la clasificación preliminar del predio como factible o no factible. |
 | HU-09 | SC-17, SC-18 | Paquete de dictámenes y listas del programa | Como coordinador del programa, deseo revisar el paquete de dictámenes e informes y ordenar las solicitudes para generar las listas de beneficiarios, de espera y de solicitudes rechazadas, a fin de respaldar la asignación del apoyo conforme al presupuesto disponible. |
 
 ## MOD-04 · Contratos y apoyos
@@ -136,7 +136,7 @@ Las historias HU-28 a HU-31 corresponden, en ese orden, a las [necesidades C-01 
 
 ## Matriz de historias × roles
 
-**P** indica el rol principal. **C** indica acceso complementario o de consulta. **A** indica acceso técnico de administración. El personal regional atiende los trámites en las delegaciones; el personal central realiza la gestión institucional y de gabinete; el personal técnico (campo) efectúa los levantamientos y verificaciones en campo.
+**P** indica el rol principal. **C** indica acceso complementario o de consulta. **A** indica acceso técnico de administración. El personal regional atiende los trámites en las delegaciones; el personal central realiza la gestión institucional y de gabinete; el personal técnico (campo) efectúa los levantamientos y verificaciones en campo. En HU-07 y HU-08, el acceso principal corresponde a personal central con funciones de dictaminación jurídica y técnica, respectivamente.
 
 | Historia | Administrador | Personal regional | Personal central | Personal técnico (campo) | Coordinador del programa | Beneficiario | Público general |
 | -------- | ------------- | ----------------- | ---------------- | ------------------------ | ------------------------ | ------------ | --------------- |
