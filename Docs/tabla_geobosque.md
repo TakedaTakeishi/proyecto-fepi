@@ -32,9 +32,9 @@ Las páginas son las del **archivo PDF**, no la numeración de la Gaceta impresa
 
 | Clave | Fuente | Contenido verificado y uso |
 | --- | --- | --- |
-| **[RLGDFS]** | [Reglamento de la Ley General de Desarrollo Forestal Sustentable](<Comun/Masa forestal/Reg_LGDFS.pdf>) | **P. 8, art. 13.IV, V y IX:** recursos por vegetación, afectaciones y dinámica de cambio. **P. 9, art. 14.IV.b–c:** escala, resolución, fecha y clases de interpretación, incluidos bosques, selvas, arbustos, matorrales y usos no forestales. **P. 9, art. 14.VI:** compilación y cálculo de resultados. **P. 10, art. 15.I y V:** superficies, cambios en el tiempo con su periodo y afectaciones. |
-| **[MGO25]** | [Manual General de Organización de PROBOSQUE](<Comun/Manual Jurídico/dic161d.pdf>) | **P. 25, función 6 de la Dirección de Restauración y Fomento Forestal:** promover y gestionar la actualización del Inventario Estatal con CONAFOR. **P. 28, función 12 de la Subdirección de Servicios Ambientales y Manejo Integral Forestal:** gestionar, supervisar y validar su información técnica. |
-| **[RO-PSAH]** | [Reglas 2026 del Pago por Servicios Ambientales Hidrológicos](<Comun/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf>) | **P. 8, §8.1.1.1:** superficie factible mediante análisis cartográfico y campo; formaciones, cobertura, tala y plagas. **P. 12, §8.1.2:** incidencia de cambio de uso del suelo, verificación y cartografía; presión de forestal a urbano o agrícola. Sustenta el uso de información territorial en este programa, no una aprobación automática mediante GeoBosque. |
+| **[RLGDFS]** | [Reglamento de la Ley General de Desarrollo Forestal Sustentable](<Fuentes/Masa forestal/Reg_LGDFS.pdf>) | **P. 8, art. 13.IV, V y IX:** recursos por vegetación, afectaciones y dinámica de cambio. **P. 9, art. 14.IV.b–c:** escala, resolución, fecha y clases de interpretación, incluidos bosques, selvas, arbustos, matorrales y usos no forestales. **P. 9, art. 14.VI:** compilación y cálculo de resultados. **P. 10, art. 15.I y V:** superficies, cambios en el tiempo con su periodo y afectaciones. |
+| **[MGO25]** | [Manual General de Organización de PROBOSQUE](<Fuentes/Manual Jurídico/dic161d.pdf>) | **P. 25, función 6 de la Dirección de Restauración y Fomento Forestal:** promover y gestionar la actualización del Inventario Estatal con CONAFOR. **P. 28, función 12 de la Subdirección de Servicios Ambientales y Manejo Integral Forestal:** gestionar, supervisar y validar su información técnica. |
+| **[RO-PSAH]** | [Reglas 2026 del Pago por Servicios Ambientales Hidrológicos](<Fuentes/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf>) | **P. 8, §8.1.1.1:** superficie factible mediante análisis cartográfico y campo; formaciones, cobertura, tala y plagas. **P. 12, §8.1.2:** incidencia de cambio de uso del suelo, verificación y cartografía; presión de forestal a urbano o agrícola. Sustenta el uso de información territorial en este programa, no una aprobación automática mediante GeoBosque. |
 | **[TAB-NG]** | [Tabla de necesidades general](TABLA_NECESIDADES.md) | **NG-012:** cobertura y superficie; **NG-013:** consulta de información geoespacial; **NG-014:** cambios de cobertura; **V-T07:** metodología satelital pendiente. Es antecedente del análisis, no fuente normativa independiente. |
 | **[INEGI-VI]** | [INEGI, Uso del Suelo y Vegetación, Serie VI](https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463598459) | Conjunto nacional a escala 1:250 000. La fecha de referencia de la Serie VI es 2014, según la guía de interpretación (§3). |
 | **[GEO-README]** | Descripción técnica del proyecto GeoBosque citado como antecedente | El análisis original documentó un cruce de series VI y VII y estadísticas municipales con geometrías simplificadas. Está pendiente conseguir una copia compartida del documento y de los insumos que permitan reproducir ese procesamiento. [V-CMF-06](#V-CMF-06). |
@@ -147,9 +147,9 @@ CMF-006 respalda la procedencia de los resultados de los cuatro servicios. [Nece
 
 **Alcance de la revisión:** se contrastaron las citas centrales con el texto de los PDF originales del acervo y con los metadatos locales indicados. Los análisis del equipo se usaron como antecedentes. Los archivos escaneados sin texto no se utilizaron para afirmar ausencia de requisitos. No se modificó la tabla general de PROBOSQUE.
 
-[RLGDFS]: <Comun/Masa forestal/Reg_LGDFS.pdf>
-[MGO25]: <Comun/Manual Jurídico/dic161d.pdf>
-[RO-PSAH]: <Comun/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf>
+[RLGDFS]: <Fuentes/Masa forestal/Reg_LGDFS.pdf>
+[MGO25]: <Fuentes/Manual Jurídico/dic161d.pdf>
+[RO-PSAH]: <Fuentes/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf>
 [TAB-NG]: <TABLA_NECESIDADES.md>
 [INEGI-VI]: https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463598459
 [GEO-README]: #V-CMF-06

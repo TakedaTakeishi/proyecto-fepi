@@ -85,16 +85,16 @@ La [matriz de historias × roles](<historias de usuario.md#matriz-de-historias--
 
 ## Decisiones pendientes
 
-Los IDs V-A conservan la referencia del análisis de Alan. Las personas o áreas de la tabla indican a quién corresponde validar el dato o la decisión antes de dar por cubierta la función. Las pruebas se siguen en el [checklist de implementación](Joni/Revisiones/CHECKLIST_IMPLEMENTACION.md).
+Los IDs V-A conservan la referencia del análisis de Alan. Las personas o áreas de la tabla indican a quién corresponde validar el dato o la decisión antes de dar por cubierta la función. Las pruebas se siguen en el [checklist de implementación](CHECKLIST_IMPLEMENTACION.md).
 
 | ID o referencia | Decisión y evidencia para cerrarla | Validación | Entrega afectada |
 | --- | --- | --- | --- |
 | V-A01 · SC-04, SC-05 | Cotejar el acuse web con el comprobante de la convocatoria. Confirmar firma y sello, momento de apertura del expediente y asiento de una solicitud devuelta. | Equipo de implementación con ventanilla regional y área ejecutora. | Sprint 1 |
 | V-A02 · SC-07 | Confirmar plazo y evento de cómputo por etapa y programa. Distinguir el plazo para notificar del plazo para complementar, en particular en la segunda revisión y en Guardabosques. [V-T19](TABLA_NECESIDADES.md#V-T19). | Área ejecutora de cada programa. | Sprints 1 y 2 |
 | V-A03 · SC-24 | Confirmar la cuenta de reintegro de PSAH para el caso concreto antes de emitir o registrar el requerimiento. [V-T14](TABLA_NECESIDADES.md#V-T14). | Finanzas y Jurídico. | Sprints 1 y 3 |
-| V-A04 · SC-29, NG-067 | Identificar la evidencia de conclusión, quién recibe el aviso y quién confirma la graduación por programa. En FSC, verificar por separado el documento del segundo pago y la evidencia de cierre. [Mapa de formatos](<Joni/Programas de apoyo/X-03_REVISIONES_Y_FORMATOS.md>). | Área responsable del programa y delegación. | Sprints 1 y 2 |
+| V-A04 · SC-29, NG-067 | Identificar la evidencia de conclusión, quién recibe el aviso y quién confirma la graduación por programa. En FSC, verificar por separado el documento del segundo pago y la evidencia de cierre. [Mapa de formatos](<X-03_REVISIONES_Y_FORMATOS.md>). | Área responsable del programa y delegación. | Sprints 1 y 2 |
 | V-A05 · SE-06 | Acordar si el inventario de CC se captura por variables y sitios de muestreo o se adjunta como reporte. | Área técnica de Capturando Carbono. | Sprint 1 |
-| V-A06 y V-A09 · MOD-09 | Confirmar capas autorizadas, formatos, responsable de actualización y mecanismo de consulta o intercambio. Verificar el acceso al expediente durante una visita. [Tareas GIS](Karina/Tareas_GIS_por_programa.md). | Personal SIG y personal de campo. | Sprints 1 y 2 |
+| V-A06 y V-A09 · MOD-09 | Confirmar capas autorizadas, formatos, responsable de actualización y mecanismo de consulta o intercambio. Verificar el acceso al expediente durante una visita. [Tareas GIS](Tareas_GIS_por_programa.md). | Personal SIG y personal de campo. | Sprints 1 y 2 |
 | V-A07 · SC-04, SC-05 | Acordar la relación entre folio de solicitud, expediente, programa y ejercicio. Verificar la correspondencia municipio–delegación de la convocatoria. [Pendiente sobre folio](TABLA_NECESIDADES.md#pend6). | Equipo de implementación con ventanilla y archivo. | Sprint 1 |
 | V-A08 · Planta y SE-05 | Confirmar qué documentos registran la entrega o reposición de planta y la sustitución de Guardabosques en las variantes del segundo sprint. | Áreas responsables de RHF, Plantaciones y Guardabosques. | Sprint 2 |
 | V-A10 · SC-18 | Confirmar quién integra y entrega los documentos a la instancia decisora, cuándo y qué acta o acuerdo se devuelve al expediente. | Secretaría técnica de la instancia correspondiente. | Sprints 1 y 2 |

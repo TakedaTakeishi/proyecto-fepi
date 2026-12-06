@@ -97,7 +97,7 @@ El cruce toma las 34 necesidades seleccionadas en el análisis de Alan y las cua
 
 ### Cobertura de los servicios
 
-Estas notas precisan qué falta por cubrir. Las decisiones sobre cómo resolverlo están en el [checklist de implementación](Joni/Revisiones/CHECKLIST_IMPLEMENTACION.md).
+Estas notas precisan qué falta por cubrir. Las decisiones sobre cómo resolverlo están en el [checklist de implementación](CHECKLIST_IMPLEMENTACION.md).
 
 - **NG-005 · Expedientes históricos.** Falta confirmar si el personal de archivo podrá localizar los expedientes históricos por clasificación y ubicación física, y consultar sus documentos íntegros y legibles.
 - **NG-039 · Auditoría del recurso.** La marca de SC-35 cubre el seguimiento de las entregas a fiscalización. La consulta de ministraciones y reintegros por expediente hasta el informe publicado queda fuera de la cobertura documentada.
