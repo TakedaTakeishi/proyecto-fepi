@@ -115,7 +115,7 @@ Se reutilizan IDs ya definidos (PA-01, E-02): donde el rol es deliberativo se co
 
 ## 8. Diagramas de actividad
 
-Generados por `Docs/Operación de PROBOSQUE/Diagramas/MF13/gen-diagramas.mjs` (editar el script, no los `.svg`).
+Generados por `Docs/Pedidos por el profesor/Operación de PROBOSQUE/Diagramas/MF13/gen-diagramas.mjs` (editar el script, no los `.svg`).
 
 ![MF13·A](../Diagramas/MF13/MF13-A-rescision.svg)
 

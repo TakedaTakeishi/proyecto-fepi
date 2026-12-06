@@ -1,5 +1,5 @@
 // Generador de los diagramas SVG de T-01 (Gestión documental y calidad ISO 9001)
-// Mismo motor/estilo que Docs/Operación de PROBOSQUE/Diagramas/PA01/gen-diagramas.mjs (plantilla canónica)
+// Mismo motor/estilo que Docs/Pedidos por el profesor/Operación de PROBOSQUE/Diagramas/PA01/gen-diagramas.mjs (plantilla canónica)
 // Uso: node gen-diagramas.mjs <dir-de-salida>
 import { writeFileSync } from 'fs';
 

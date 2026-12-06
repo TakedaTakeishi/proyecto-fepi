@@ -26,7 +26,7 @@
 | [MIR-2022] | [ANEXOS23 pdf p. 2 narrativa] | Estrategias/líneas del Plan de Desarrollo a las que responden los 6 proyectos (la MIR 2026 vigente no está en el repo → V-04) |
 | [DICT-MPUIPPE] | `Manual Jurídico/Normateca/DICTAMEN_SAIR_MP_UIPPE_2020.pdf` — capturado hoy | **No es el manual**: es el **dictamen de exención SAIR de CEMER** para el MP de UIPPE (27-jul-2020; aprobado por el Comité Interno de MR el 30-jun-2020; oficio DGI 20706006L-0757/2020; Enlace 2020: **Edgar Tinoco González**; Resolución firmada por **José Miguel Remis Durán**, DG CEMER) — cadena de aprobación del manual, pero **el manual en sí no está en el sitio** (V-01) |
 | [FIN-AYS] | `Finanzas y adquisiciones/FINANZAS_AyudasYSubsidios_2026T2.pdf` | Formato trimestral "Montos pagados por ayudas y subsidios" (escaneado; T2-2026 "NO APLICA" — verificado visualmente 2026-09-19) |
-| [T02] | `Docs/Operación de PROBOSQUE/Transversales/T02_MARCO_JURIDICO_INSTITUCIONAL.md` | Circuito institucional donde llegan los productos (Gaceta, sitios); R26 = el operador del sitio |
+| [T02] | `Docs/Pedidos por el profesor/Operación de PROBOSQUE/Transversales/T02_MARCO_JURIDICO_INSTITUCIONAL.md` | Circuito institucional donde llegan los productos (Gaceta, sitios); R26 = el operador del sitio |
 
 ## 3. Glosario de siglas
 
@@ -99,7 +99,7 @@
 
 ## 8. Diagramas de actividad
 
-Generados por `Docs/Operación de PROBOSQUE/Diagramas/E04/gen-diagramas.mjs`.
+Generados por `Docs/Pedidos por el profesor/Operación de PROBOSQUE/Diagramas/E04/gen-diagramas.mjs`.
 
 ![E4](../Diagramas/E04/E4-ciclo-institucional.svg)
 

@@ -139,7 +139,7 @@ Se reutilizan IDs de procesos previos cuando la unidad ya estaba definida (R13 O
 
 ## 8. Diagramas de actividad
 
-Generados por `Docs/Operación de PROBOSQUE/Diagramas/PA01/gen-diagramas.mjs` (editar el script, no los `.svg`).
+Generados por `Docs/Pedidos por el profesor/Operación de PROBOSQUE/Diagramas/PA01/gen-diagramas.mjs` (editar el script, no los `.svg`).
 
 ![PA1·A](../Diagramas/PA01/PA1-A-solicitud.svg)
 

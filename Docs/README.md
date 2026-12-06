@@ -15,12 +15,14 @@ Para empezar, localiza en el plan las historias de tu entrega y usa el checklist
 3. **Historias de usuario.** Revisa qué debe poder hacer cada perfil y su correspondencia con los servicios. [Historias de usuario](<Pedidos por el profesor/03-Historias-de-usuario.md>).
 4. **Plan de sprints.** Revisa qué se entrega en cada fecha y qué recorridos se deben demostrar. [Plan de sprints](<Pedidos por el profesor/04-Plan-de-sprints.md>).
 
+En [Operación de PROBOSQUE](<Pedidos por el profesor/Operación de PROBOSQUE/>) están los pasos, responsables, entradas, salidas y diagramas de los procedimientos.
+
 ## Diseño
 
 - **Arquitectura propuesta.** Capas, flujo de datos y decisiones por validar. Los perfiles y las acciones permitidas por historia y servicio se consultan en esta sección. [Arquitectura propuesta](<Diseño/01-Arquitectura-propuesta.md>) · [Roles y permisos](<Diseño/01-Arquitectura-propuesta.md#roles-y-permisos>).
 - **Checklist.** Comprobaciones para cada sprint y pendientes del equipo. [Checklist de implementación](<Diseño/02-Checklist-de-implementacion.md>).
 - **Análisis de apoyo.** Reglas según el programa, requisitos geográficos, formatos y criterios de cálculo de Mexbosque. [Variantes por programa](<Diseño/Análisis de apoyo/Variantes-por-programa.md>) · [Tareas geográficas](<Diseño/Análisis de apoyo/Tareas-geograficas-por-programa.md>) · [Revisiones y formatos](<Diseño/Análisis de apoyo/Revisiones-y-formatos.md>) · [Análisis de Mexbosque](<Diseño/Análisis de apoyo/Analisis-de-Mexbosque.md>).
 
-## Operación de PROBOSQUE y fuentes
+## Fuentes
 
-En [Operación de PROBOSQUE](<Operación de PROBOSQUE/>) están los pasos, responsables, entradas, salidas y diagramas de los procedimientos. Los PDF, formatos editables y capturas institucionales están en [Fuentes](Fuentes/).
+Los PDF, formatos editables y capturas institucionales están en [Fuentes](Fuentes/).
