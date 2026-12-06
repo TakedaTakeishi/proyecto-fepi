@@ -2,11 +2,11 @@
 
 ## MOD-01 · Convocatorias
 
-| ID de HU | Servicio asociado | Título breve                       | Historia                                                                                                                                                                                                                      |
-| -------- | ----------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| HU-01    | SC-02             | Borrador de convocatoria           | Como coordinador del programa, deseo crear y editar el borrador de una convocatoria (título, programa, fechas de inicio y fin, archivo de la convocatoria y documentos adjuntos), a fin de preparar la apertura del programa. |
-| HU-02    | SC-50             | Publicación de convocatoria        | Como personal central, deseo publicar la convocatoria autorizada (archivo de la convocatoria, reglas de operación, formatos descargables y fecha de publicación), a fin de ponerla oficialmente a disposición del público.    |
-| HU-03    | SC-03             | Consulta de convocatorias vigentes | Como público general, deseo consultar las convocatorias vigentes (sinopsis, fechas de inicio, fin de vigencia y documentos descargables), a fin de conocer los requisitos para participar.                                    |
+| ID de HU | Servicio asociado | Título breve | Historia |
+| -------- | ----------------- | ------------ | -------- |
+| HU-01 | SC-02 | Preparación de la publicación | Como coordinador del programa, deseo preparar el borrador de la publicación (título, imagen de portada, descripción, programas incluidos, fechas, documento oficial, reglas de operación y formatos descargables) y poder previsualizarlo, editarlo o eliminarlo, a fin de dejar todo listo para publicarla. |
+| HU-02 | SC-50 | Publicación de convocatoria | Como coordinador del programa, deseo publicar en el portal la convocatoria autorizada y sus documentos, a fin de difundirla en un solo lugar para todos los programas que abarca. |
+| HU-03 | SC-03 | Consulta de convocatorias vigentes | Como público general, deseo abrir las convocatorias vigentes desde el portal (imagen de portada, descripción, programas, fechas y documentos descargables), a fin de conocer los requisitos para participar. |
 
 ## MOD-02 · Recepción e integración
 
@@ -31,9 +31,11 @@ El documento queda asociado al requerimiento y vuelve a la revisión que lo pidi
 
 | ID de HU | Servicio asociado | Título breve | Historia |
 | -------- | ----------------- | ------------ | -------- |
-| HU-10 | SC-19 | Registro del contrato | Como personal central, deseo registrar y formalizar los contratos de adhesión (superficie aprobada, validación jurídica, firmas, datos bancarios y cambios o adendos autorizados), a fin de respaldar legalmente el otorgamiento del apoyo. |
-| HU-11 | SC-22, SC-23 | Ministraciones y registro de cobro | Como personal central, deseo verificar requisitos previos, calcular y tramitar cada ministración con su aviso y registrar su cobro (fecha, monto y acuse o póliza), a fin de entregar el recurso conforme a las reglas y comprobar su recepción. |
+| HU-10 | SC-19 | Preparación y registro del contrato | Como personal central, deseo usar los datos del expediente y la superficie aprobada para preparar el contrato de adhesión o convenio de concertación y registrar el documento firmado (validación jurídica, datos bancarios y cambios o adendos autorizados), a fin de conservar el respaldo del otorgamiento del apoyo en el expediente. |
+| HU-11 | SC-22, SC-23 | Ministraciones y registro de cobro | Como personal central, deseo verificar requisitos previos, calcular y tramitar cada ministración con su aviso y registrar la confirmación de cobro (fecha, monto y comprobante revisado de que la persona beneficiaria recibió el depósito o hizo efectivo el cheque, según corresponda), a fin de distinguir qué ministraciones ya se cobraron y cuáles siguen pendientes de confirmar. |
 | HU-12 | SC-25 | Reasignación de recursos | Como coordinador del programa, deseo registrar el acuerdo del comité y aplicar las reasignaciones (monto no ejercido y solicitudes factibles de la lista de espera), a fin de aprovechar los recursos disponibles dentro del mismo ejercicio. |
+
+Para acreditar el cobro mediante SC-23, la persona beneficiaria puede adjuntar a la ministración de su propio apoyo el comprobante que tenga disponible, por ejemplo un PDF. El personal autorizado también puede incorporar la constancia disponible y registra el cobro confirmado al revisar la evidencia que corresponde al programa.
 
 ## MOD-05 · Seguimiento y cumplimiento
 

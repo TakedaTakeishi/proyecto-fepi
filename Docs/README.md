@@ -20,6 +20,7 @@ En [Operación de PROBOSQUE](<Pedidos por el profesor/Operación de PROBOSQUE/>)
 ## Diseño
 
 - **Arquitectura propuesta.** Capas, flujo de datos y decisiones por validar. Los perfiles y las acciones permitidas por historia y servicio se consultan en esta sección. [Arquitectura propuesta](<Diseño/01-Arquitectura-propuesta.md>) · [Roles y permisos](<Diseño/01-Arquitectura-propuesta.md#roles-y-permisos>).
+- **Integración de módulos.** Qué información pasa de un módulo al siguiente y cómo se consulta a lo largo del trámite. [Integración de módulos](<Diseño/04-Integracion-de-modulos.md>).
 - **Decisiones de implementación.** Opciones que puede elegir el equipo, con sus condiciones. [Listado de decisiones](<Diseño/03-Decisiones-de-implementacion.md>).
 - **Checklist.** Comprobaciones para cada sprint. [Checklist de implementación](<Diseño/02-Checklist-de-implementacion.md>).
 - **Análisis de apoyo.** Reglas según el programa, requisitos geográficos, formatos y criterios de cálculo de Mexbosque. [Variantes por programa](<Diseño/Análisis de apoyo/Variantes-por-programa.md>) · [Tareas geográficas](<Diseño/Análisis de apoyo/Tareas-geograficas-por-programa.md>) · [Revisiones y formatos](<Diseño/Análisis de apoyo/Revisiones-y-formatos.md>) · [Análisis de Mexbosque](<Diseño/Análisis de apoyo/Analisis-de-Mexbosque.md>).

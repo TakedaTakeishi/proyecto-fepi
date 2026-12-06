@@ -4,13 +4,13 @@ Propuesta de implementación derivada de los documentos de Alan y alineada con e
 
 ## Capas y módulos
 
-El SGD es una aplicación web con un servidor monolítico modular. Los módulos comparten los datos y documentos del trámite, incluida la cartografía de los expedientes que utiliza MOD-09. Mexbosque opera en una aplicación pública independiente con sus propias capas y evidencias. Las cuentas, los expedientes y las interfaces de los programas pertenecen al SGD.
+El SGD y Mexbosque siguen el mismo esquema de tres capas. El SGD usa un servidor monolítico modular y sus módulos comparten los datos y documentos de los expedientes, incluida la cartografía que usa MOD-09. Mexbosque es una aplicación pública independiente, con su propia interfaz, lógica de consulta y almacenamiento de capas y evidencias.
 
-| Capa | Responsabilidad | Herramientas propuestas por Alan |
-| --- | --- | --- |
-| Presentación | Mostrar convocatorias, solicitud y seguimiento, trámites internos y apoyos de la persona beneficiaria. | React |
-| Lógica de negocio | Comprobar permisos, aplicar reglas por programa, modalidad y ejercicio, coordinar el trámite y resolver consultas geográficas. | Node.js y Express |
-| Persistencia | Conservar personas, solicitudes, expedientes, apoyos, pagos, resultados, datos geográficos y referencias a sus documentos. | PostgreSQL y almacenamiento privado de archivos. [Selección del almacenamiento privado](03-Decisiones-de-implementacion.md#d-07). |
+| Capa | SGD PROBOSQUE | Mexbosque | Herramientas del SGD propuestas por Alan |
+| --- | --- | --- | --- |
+| Presentación | Mostrar convocatorias, solicitud y seguimiento, trámites internos y apoyos de la persona beneficiaria. | Mostrar el mapa y los resultados de la consulta territorial pública. | React |
+| Lógica de negocio | Comprobar permisos, aplicar reglas por programa, modalidad y ejercicio, coordinar el trámite y resolver consultas geográficas. | Consultar y comparar la vegetación, calcular cambios de superficie y recuperar la evidencia de las causas documentadas. | Node.js y Express |
+| Persistencia | Conservar personas, solicitudes, expedientes, apoyos, pagos, resultados, datos geográficos y referencias a sus documentos. | Conservar las capas, los periodos y las evidencias de la consulta territorial. | PostgreSQL y almacenamiento privado de archivos. [Selección del almacenamiento privado](03-Decisiones-de-implementacion.md#d-07). |
 
 ```mermaid
 flowchart TB
@@ -19,46 +19,28 @@ flowchart TB
     BEN["Persona beneficiaria"]
     INT["Personal interno"]
 
-    subgraph APP["SGD PROBOSQUE · Monolito modular"]
-        subgraph PRE["1. Presentación"]
-            PORTAL["Convocatorias y seguimiento"]
-            CUENTA["Portal de apoyos"]
-            BANDEJA["Portal interno"]
-        end
-
-        subgraph LOG["2. Lógica de negocio"]
-            ACCESO["Acceso y permisos<br/>Trámite propio o función asignada"]
-            CONV["MOD-01 · Convocatorias"]
-            CICLO["MOD-02 a MOD-06<br/>Recepción, evaluación, formalización, seguimiento y cierre"]
-            TRANS["MOD-07 · Reportes y evaluación<br/>MOD-09 · Análisis geográfico del predio"]
-            VAR["MOD-10 a MOD-13<br/>RFI, estudios y certificación, Guardabosques y carbono"]
-        end
-
-        subgraph DAT["3. Persistencia"]
-            BD[("Datos de los programas")]
-            DOC[("Archivos de los expedientes")]
-        end
+    subgraph PRE["1. Presentación"]
+        direction LR
+        SGD_WEB["SGD PROBOSQUE<br/>Convocatorias y seguimiento · Apoyos · Portal interno"]
+        MEX_WEB["Mexbosque<br/>Mapa y consulta territorial pública"]
     end
 
-    subgraph MEXAPP["Mexbosque · aplicación independiente"]
-        MEX["Consulta territorial pública · MOD-14<br/>Vegetación, comparación, superficies y evidencia"]
-        CAPAS[("Capas y evidencias de Mexbosque")]
-        MEX --> CAPAS
+    subgraph LOG["2. Lógica de negocio"]
+        direction LR
+        SGD_LOG["SGD PROBOSQUE · Monolito modular<br/>Permisos y módulos de los programas"]
+        MEX_LOG["Mexbosque · MOD-14<br/>Vegetación, comparación, superficies y causas"]
     end
 
-    PUBLICO --> PORTAL & MEX
-    SOL --> PORTAL
-    BEN --> CUENTA
-    INT --> BANDEJA
-    PORTAL -->|Convocatorias vigentes| CONV
-    PORTAL -->|Envío y seguimiento propio| ACCESO
-    CUENTA & BANDEJA --> ACCESO
-    ACCESO --> CONV & CICLO & TRANS & VAR
-    CONV --> CICLO
-    CICLO <--> TRANS
-    CICLO <--> VAR
-    CONV & CICLO & TRANS & VAR --> BD
-    CICLO & TRANS & VAR --> DOC
+    subgraph DAT["3. Persistencia"]
+        direction LR
+        SGD_DAT[("SGD PROBOSQUE<br/>Datos de los programas y archivos de expedientes")]
+        MEX_DAT[("Mexbosque<br/>Capas y evidencias de la consulta territorial")]
+    end
+
+    SOL & BEN & INT --> SGD_WEB
+    PUBLICO --> SGD_WEB & MEX_WEB
+    SGD_WEB --> SGD_LOG --> SGD_DAT
+    MEX_WEB --> MEX_LOG --> MEX_DAT
 ```
 
 ## Roles y permisos
@@ -73,17 +55,19 @@ Esta sección define los perfiles y los permisos del SGD. Las consultas pública
 | Personal regional | Personal de la Delegación Regional Forestal que atiende los trámites de su región. El cotejo inicial se hace en ventanilla. |
 | Personal central | Personal del área central que interviene según su función asignada, por ejemplo Jurídico, dictaminación técnica, archivo o el área responsable del programa. |
 | Personal técnico de campo | Personal comisionado para levantamientos y verificaciones en los predios asignados. |
-| Coordinador del programa | Personal que prepara la convocatoria y coordina, registra o consulta resultados dentro del programa a su cargo. |
+| Coordinador del programa | Personal que prepara y publica convocatorias en el portal. También coordina, registra o consulta resultados dentro del programa a su cargo. |
 | Administrador | Personal que gestiona cuentas, permisos y configuración técnica. Para intervenir en un trámite se requiere la función operativa correspondiente. |
 
 La convocatoria y las reglas usan «persona solicitante» para el trámite. El término incluye también los núcleos agrarios y las personas jurídico colectivas en los casos previstos por el programa. [Convocatoria, pp. 4 y 11](<../Fuentes/Programas de apoyo/CONVOCATORIA_2026_Programas_Apoyo.pdf#page=4>) · [Reglas de Manejo Forestal Sustentable, p. 6](<../Fuentes/Programas de apoyo/RO_2026_ManejoForestalSustentable.pdf#page=6>).
+
+El perfil **Coordinador del programa** tiene el permiso de preparar el borrador y publicar en el portal la convocatoria autorizada. Para la convocatoria conjunta se prepara una sola publicación para todos los programas que abarca. Las reglas atribuyen a PROBOSQUE la emisión oficial. El permiso de publicar en el SGD es una decisión del equipo. [Reglas de PSAH, §13.2](<../Fuentes/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf#page=20>) · [Publicación y recepción](04-Integracion-de-modulos.md#publicación-y-recepción).
 
 ### Permisos por historia y servicio
 
 | Historia y servicio | Perfil y función | Acción y ámbito |
 | --- | --- | --- |
-| HU-01 · SC-02 | Coordinador del programa | Crear y editar el borrador de la convocatoria de su programa. |
-| HU-02 · SC-50 | Personal central · publicación | Publicar la convocatoria autorizada de los programas asignados. |
+| HU-01 · SC-02 | Coordinador del programa | Crear, editar, previsualizar o eliminar el borrador de la publicación. |
+| HU-02 · SC-50 | Coordinador del programa | Publicar en el portal la convocatoria autorizada y sus documentos para todos los programas que abarca. |
 | HU-03 · SC-03 | Público general | Consultar convocatorias vigentes y descargar documentos públicos. |
 | HU-04 · SC-04 | Persona solicitante | Presentar su solicitud. Al registrar el envío, el SGD genera el folio de envío y emite el comprobante de recepción. La persona solicitante puede recuperarlo con ese folio y la clave privada. |
 | HU-04 · SC-04 | Personal regional · ventanilla | Capturar y registrar una solicitud recibida en su delegación. |
@@ -95,9 +79,9 @@ La convocatoria y las reglas usan «persona solicitante» para el trámite. El t
 | HU-08 · SC-16 | Personal central · función técnica | Registrar la evaluación y el dictamen técnico de la solicitud asignada. |
 | HU-09 · SC-17, SC-18 | Coordinador del programa | Consultar los dictámenes e informes y preparar las listas de su programa conforme al resultado autorizado. |
 | HU-09 · SC-18 | Personal central | Consultar dictámenes e informes de los expedientes a su cargo. La responsabilidad de integrar y entregar el paquete a la instancia correspondiente queda por confirmar en V-A10. |
-| HU-10 · SC-19 | Personal central · formalización | Registrar el contrato, su formalización y los cambios autorizados del apoyo asignado. |
-| HU-11 · SC-22, SC-23 | Personal central · trámite de ministración | Verificar requisitos, calcular y tramitar la ministración, emitir su aviso y registrar el cobro con su comprobante. Consultar las [verificaciones institucionales](#verificaciones-institucionales) sobre la autorización y ejecución de la dispersión. |
-| HU-11 · SC-22 | Persona beneficiaria | Consultar el aviso de ministración de su propio apoyo. |
+| HU-10 · SC-19 | Personal central · contratos y apoyos | Usar los datos del expediente para preparar el contrato o convenio y registrar el documento firmado y los cambios autorizados del apoyo asignado. |
+| HU-11 · SC-22, SC-23 | Personal central · trámite de ministración | Verificar requisitos, calcular y tramitar la ministración y emitir su aviso. Adjuntar o revisar el comprobante y registrar la confirmación de cobro en el expediente (fecha, monto y evidencia del depósito recibido o del cheque hecho efectivo). Consultar las [verificaciones institucionales](#verificaciones-institucionales) sobre la dispersión y la confirmación de cobro. |
+| HU-11 · SC-22, SC-23 | Persona beneficiaria | Consultar el aviso de su propio apoyo y adjuntar el comprobante de cobro a la ministración correspondiente desde su cuenta. |
 | HU-12 · SC-25 | Coordinador del programa | Registrar el acuerdo y aplicar la reasignación autorizada en la lista de espera del programa y ejercicio correspondientes. |
 | HU-13 · SC-27 | Personal técnico de campo | Registrar la visita de verificación y su evidencia en el predio asignado. |
 | HU-14 · SC-47 | Personal técnico de campo | Registrar la evaluación de sobrevivencia y sus evidencias en el predio asignado. |
@@ -130,12 +114,14 @@ La convocatoria y las reglas usan «persona solicitante» para el trámite. El t
 
 ## Flujo de datos y documentos
 
+Consulta las [conexiones entre módulos](04-Integracion-de-modulos.md) para ver qué registro se comparte en cada paso y cómo se consulta desde las pantallas del trámite.
+
 | Momento | Entrada y resultado que deben quedar vinculados |
 | --- | --- |
 | Convocatoria y recepción | La convocatoria autorizada aporta programa, fechas y formatos. SC-04 registra la solicitud y sus anexos. Al registrar el envío, genera el folio de envío del SGD y emite el comprobante de recepción con ese folio, aunque el cotejo esté pendiente. El mismo comprobante se puede recuperar con el folio de envío y la clave privada. El turno parte del municipio del predio y de la relación con la delegación prevista en la convocatoria. |
 | Cotejo e integración | En los programas de la convocatoria conjunta, la delegación integra requisitos para abrir el expediente y lo entrega a oficinas centrales. En Guardabosques, la delegación recibe e integra la documentación y la Instancia Ejecutora integra y valida el expediente. SC-07 vincula los documentos corregidos al requerimiento y los devuelve a la revisión de origen. [Apertura e integración del expediente](<../Pedidos por el profesor/02-Modulos-y-servicios.md#apertura-e-integración-del-expediente>). |
 | Dictámenes y asignación | Jurídico registra su dictamen y el personal técnico registra el suyo cuando aplica. El coordinador reúne los insumos y organiza las listas de beneficiarios, espera y solicitudes rechazadas conforme al resultado autorizado. El expediente conserva el acuerdo o resultado recibido de la instancia que decide. |
-| Formalización y ministración | Se parte de un resultado autorizado y comunicado. Se vinculan el contrato firmado, los datos bancarios, los requisitos de la ministración, el aviso y el acuse o póliza de cobro. El trámite conserva la evidencia de la autorización o ejecución emitida por quien tenga esa atribución. |
+| Formalización y ministración | Se parte de un resultado autorizado y comunicado. El área responsable prepara el contrato con los datos del expediente. El área jurídica interviene en la validación del proyecto y las partes firman. En el SGD se vinculan el documento firmado, los datos bancarios, los requisitos de la ministración y el aviso. La persona beneficiaria o el personal autorizado pueden adjuntar el comprobante a la ministración. El cobro sigue pendiente de confirmar hasta que el personal revise la evidencia y registre la fecha y el monto del depósito recibido o del cheque hecho efectivo. |
 | Seguimiento y cierre | La visita inicial, la visita de verificación, los informes y la evidencia de cumplimiento se registran en el momento que les corresponde. Se aplica el documento de cierre exigible por programa y se conservan los acuerdos, avisos y comprobantes de reintegro cuando procede. Los reportes del ejercicio se obtienen de esos movimientos. |
 | Reportes y evaluación | Para generar cifras y cortes, SC-33 usa los registros disponibles de M1 a M5, como las solicitudes recibidas, los expedientes integrados, los resultados autorizados, las ministraciones y los cierres. Cada cifra usa el estado y la fecha que corresponden al corte. Los cortes alimentan los informes de M6. [Momentos del trámite](<../Pedidos por el profesor/02-Modulos-y-servicios.md#momentos-del-trámite>). |
 
@@ -158,5 +144,6 @@ Las reglas y decisiones de alcance se aplican en el momento correspondiente. Est
 | V-A08 · SE-05 | Confirmar los documentos con que se registra la sustitución autorizada de una persona de Guardabosques. | Área responsable de Guardabosques. | Sprint 2 |
 | V-A10 · SC-18 | Confirmar quién integra y entrega los documentos a la instancia decisora, cuándo y qué acta o acuerdo se devuelve al expediente. | Secretaría técnica de la instancia correspondiente. | Sprints 1 y 2 |
 | SC-22, NG-031 y NG-066 | Confirmar quién comprueba los requisitos y restricciones antes de la ministración, quién autoriza o ejecuta el pago y qué constancia queda en el SGD. | Finanzas y área ejecutora. | Sprint 1 |
+| SC-23, NG-R06 | Confirmar qué evidencia acredita el cobro y quién la entrega en los casos abiertos de [V-T20(d)](<../Pedidos por el profesor/01-Tabla-de-necesidades.md#V-T20>). En Guardabosques, la delegación recaba el acuse firmado de recibo del depósito. [Reglas de Guardabosques, §10.1 XV](<../Fuentes/Programas de apoyo/RO_2026_ProgramaEstatalGuardabosques.pdf#page=13>). | Finanzas y delegaciones regionales. | Sprint 1 para los programas de la entrega |
 | NG-065 | La entrega usa el resultado autorizado que ya se comunicó por los canales institucionales. Queda pendiente cubrir en el SGD la notificación de la resolución final y sus motivos. | Área ejecutora y coordinación. | Sprint 1 |
 | V-CMF-03, V-CMF-05 y V-CMF-06 · Mexbosque | Confirmar el acceso a metadatos de las capas, periodos disponibles y evidencias de las causas. [Fuentes de Mexbosque](<Análisis de apoyo/Analisis-de-Mexbosque.md#7-vacíos-y-siguientes-pasos>). | Equipo responsable de Mexbosque. | Sprint 1 |
