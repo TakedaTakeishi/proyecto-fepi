@@ -112,6 +112,42 @@ Este listado reúne las opciones que el equipo puede elegir al construir el proy
 
 **Entrega.** Sprint 1.
 
+<a id="d-10"></a>
+
+### D-10 · Seguimiento de requerimientos de información y evaluaciones externas
+
+*En M6, el personal central atiende los requerimientos que recibe de instancias estatales o de fiscalización y guarda constancia de la información entregada (SC-35). Cuando se realiza una evaluación externa, el personal conserva el informe de la instancia evaluadora y da seguimiento a sus hallazgos y compromisos (SC-37).* [Ciclo estatal de evaluación, E-02](<../Pedidos por el profesor/Operación de PROBOSQUE/Estadística/E-02_ESTADISTICA_EVALUACION_TEMPORADA.md#proceso-b--ciclo-estatal-de-evaluación-pp-03020201>).
+
+**Decisión.** Elegir si se usa una sola bandeja con un filtro por tipo de registro o dos vistas, una para requerimientos de información y otra para evaluaciones externas. Definir cómo se turna cada caso al personal responsable y cómo se consultan las entregas, los plazos y los compromisos pendientes.
+
+**Restricciones.** Cada requerimiento debe quedar vinculado a la instancia que lo formuló, al programa y ejercicio correspondientes, a la fecha límite cuando esté indicada y a la información entregada con su constancia. En una evaluación externa, conservar el informe, los hallazgos y el respaldo de las acciones de atención. Vincular el convenio para la mejora del desempeño y el acta de cumplimiento de hallazgos cuando existan. Usar los cortes y los informes del ejercicio que corresponda a cada caso. [Reglas de Capturando Carbono, §§16–17](<../Fuentes/Programas de apoyo/RO_2026_CapturandoCarbono.pdf#page=19>) · [Ejemplo de evaluación de desempeño](<../Fuentes/Masa forestal/2023-CONAC-Desarrollo-forestal-PROBOSQUE.pdf#page=1>).
+
+**Entrega.** El Sprint 3 prevé verificar los requerimientos de HU-20. El alcance del seguimiento de evaluaciones externas en esa entrega queda por acordar. [Plan de sprints](<../Pedidos por el profesor/04-Plan-de-sprints.md#sprint-3--jueves-17-de-diciembre-de-2026>).
+
+<a id="d-11"></a>
+
+### D-11 · Registro y seguimiento del Proyecto Técnico de Restauración Forestal Integral
+
+*El personal de la Delegación Regional Forestal registra en SE-01 el Proyecto Técnico de Restauración Forestal Integral (PTRFI) presentado para un predio. El proyecto contiene la cartografía y el cronograma de actividades. Durante el seguimiento, la delegación necesita consultar qué etapa corresponde al ejercicio y qué avances o modificaciones quedaron registrados.* [Guía del PTRFI](<../Fuentes/Programas de apoyo/GUÍA_ProyectoTécnico_RestauraciónForestalIntegral_2026.pdf>).
+
+**Decisión.** Elegir qué parte del PTRFI se captura en el SGD. Una opción es adjuntar el documento y registrar la modalidad, las etapas anuales, sus avances y las modificaciones autorizadas. Otra es capturar también el cronograma y las actividades de cada etapa para poder consultarlos directamente. Definir cómo se vincula la cartografía del predio que ya está disponible en MOD-09.
+
+**Restricciones.** En la modalidad uno, el PTRFI cubre cinco años y se divide en etapas anuales. En la modalidad dos, se presenta el PTRFI actualizado cuando la superficie beneficiada el año inmediato anterior difiere de la establecida en el proyecto o cambian las actividades respecto del proyecto del año anterior. Vincular cada etapa con el predio, el ejercicio y la versión del proyecto que le corresponde. El apoyo de cada etapa depende de la convocatoria del ejercicio y de la disponibilidad presupuestal. [Reglas de Restauración Hidrológico-Forestal, §8.1.1.2, inciso i)](<../Fuentes/Programas de apoyo/RO_2026_Restauración_Hidrológico-Forestal.pdf#page=9>).
+
+**Entrega.** Sprint 2. [Plan de sprints](<../Pedidos por el profesor/04-Plan-de-sprints.md#sprint-2--lunes-14-de-diciembre-de-2026>).
+
+<a id="d-12"></a>
+
+### D-12 · Consulta del seguimiento del Programa Estatal de Guardabosques
+
+*Las Delegaciones Regionales Forestales reciben los reportes mensuales de actividades. La Dirección de Protección Forestal realiza la evaluación interna y la Instancia Ejecutora solicita el recurso después de esa evaluación. El personal central necesita consultar los reportes, sus evaluaciones y los acuerdos de baja o sustitución que correspondan a los casos a su cargo (HU-26).* [Evaluación interna, p. 5](<../Fuentes/Programas de apoyo/RO_2026_ProgramaEstatalGuardabosques.pdf#page=5>).
+
+**Decisión.** Elegir si el personal central consulta el historial mensual dentro de cada expediente o si entra por una vista mensual por delegación con acceso a los expedientes. Definir cómo identificar los meses con reporte pendiente o recibido y consultar la evaluación interna y el historial de bajas o sustituciones.
+
+**Restricciones.** Relacionar cada reporte con la persona beneficiaria y el mes correspondiente. Incluir el Reporte de Integridad Territorial (Anexo Técnico) cuando las reglas lo exijan. Vincular la evaluación interna con la ministración correspondiente. Su consulta se rige por los permisos de SC-22 y SC-23. En una baja o sustitución, conservar el historial de la persona saliente, el acuerdo del CASPEG y la fecha de incorporación de la nueva persona cuando proceda. Los documentos para registrar la sustitución se verifican en V-A08. [Obligaciones de las personas beneficiarias](<../Fuentes/Programas de apoyo/RO_2026_ProgramaEstatalGuardabosques.pdf#page=10>) · [Ministraciones, bajas y sustituciones, §§10.1–10.2](<../Fuentes/Programas de apoyo/RO_2026_ProgramaEstatalGuardabosques.pdf#page=13>).
+
+**Entrega.** Sprint 2. [Plan de sprints](<../Pedidos por el profesor/04-Plan-de-sprints.md#sprint-2--lunes-14-de-diciembre-de-2026>).
+
 ## Acuerdos que ya orientan la implementación
 
 - El SGD emite el comprobante de recepción con el folio de envío al registrar el envío, aunque el cotejo siga pendiente. La apertura institucional del expediente se registra en el paso que indica cada regla. [Apertura e integración](<../Pedidos por el profesor/02-Modulos-y-servicios.md#apertura-e-integración-del-expediente>).

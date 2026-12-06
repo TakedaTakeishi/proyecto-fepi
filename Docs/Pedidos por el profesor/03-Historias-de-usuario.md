@@ -17,7 +17,7 @@
 | HU-06 | SC-05, SC-55 | Integración de expedientes y faltantes | Como personal central, deseo revisar e integrar la documentación en el expediente según la etapa que establece el programa y reclasificarlo cuando tenga asignada la función de archivo, revisar la lista de aspirantes, verificar restricciones activas (Listado de Incumplidos y sanciones) y notificar documentos faltantes, a fin de turnar a evaluación solo los expedientes completos y ordenados. |
 | HU-32 | SC-07 | Entrega o corrección de documentos | Como persona solicitante o persona beneficiaria, quiero agregar o corregir un documento solicitado para atender el requerimiento (por ejemplo, entregar una identificación faltante, reemplazar un acta ilegible o corregir un informe de actividades observado). |
 
-El documento queda asociado al requerimiento y vuelve a la revisión que lo pidió. [SC-07 · Entrega o corrección de documentos](02-Modulos-y-servicios.md#sc-07)
+El SGD vincula el documento al requerimiento, registra cuándo lo recibió y lo envía al área que lo solicitó. La persona beneficiaria también puede usar esta vía para enviar un comprobante de reintegro o documentos que acrediten una subsanación, si el aviso se los pide. [SC-07 · Entrega o corrección de documentos](02-Modulos-y-servicios.md#sc-07).
 
 ## MOD-03 · Evaluación y asignación
 
@@ -35,7 +35,7 @@ El documento queda asociado al requerimiento y vuelve a la revisión que lo pidi
 | HU-11 | SC-22, SC-23 | Ministraciones y registro de cobro | Como personal central, deseo verificar requisitos previos, calcular y tramitar cada ministración con su aviso y registrar la confirmación de cobro (fecha, monto y comprobante revisado de que la persona beneficiaria recibió el depósito o hizo efectivo el cheque, según corresponda), a fin de distinguir qué ministraciones ya se cobraron y cuáles siguen pendientes de confirmar. |
 | HU-12 | SC-25 | Reasignación de recursos | Como coordinador del programa, deseo registrar el acuerdo del comité y aplicar las reasignaciones (monto no ejercido y solicitudes factibles de la lista de espera), a fin de aprovechar los recursos disponibles dentro del mismo ejercicio. |
 
-Para acreditar el cobro mediante SC-23, la persona beneficiaria puede adjuntar a la ministración de su propio apoyo el comprobante que tenga disponible, por ejemplo un PDF. El personal autorizado también puede incorporar la constancia disponible y registra el cobro confirmado al revisar la evidencia que corresponde al programa.
+La persona beneficiaria puede adjuntar un comprobante de cobro, por ejemplo un PDF, a la ministración correspondiente. El personal autorizado también puede incorporar la constancia cuando la recibe por otra vía. El cobro se confirma después de verificar la evidencia que exige el programa.
 
 ## MOD-05 · Seguimiento y cumplimiento
 
@@ -46,12 +46,18 @@ Para acreditar el cobro mediante SC-23, la persona beneficiaria puede adjuntar a
 | HU-15 | SC-28 | Revisión de evidencias y cobertura | Como personal central, deseo revisar las evidencias de las visitas (polígono, fotografías y minutas) y los cambios de cobertura o uso de suelo al comparar mapas del predio, a fin de verificar el cumplimiento de los compromisos durante el apoyo. |
 | HU-16 | SC-30 | Incumplimientos y listado | Como personal central, deseo registrar incumplimientos, suspensiones o bajas (causal, evidencia y aviso con motivos a la persona beneficiaria) y, si tengo asignada la función jurídica, registrar las altas o exclusiones autorizadas del Listado de Incumplidos, a fin de sancionar omisiones y evitar nuevos apoyos a personas incumplidas. |
 
+Si el aviso permite corregir el incumplimiento y solicita documentos, la persona beneficiaria los entrega mediante HU-32. El personal de seguimiento registra la decisión autorizada y la persona puede consultarla en el portal una vez que se le comunica.
+
 ## MOD-06 · Cierre y reintegros
 
 | ID de HU | Servicio asociado | Título breve | Historia |
 | -------- | ----------------- | ------------ | -------- |
-| HU-17 | SC-24 | Gestión de reintegros | Como personal central con función jurídica, deseo registrar el requerimiento de reintegro (acuerdo del comité, motivo, monto o valor de planta y cuenta bancaria de devolución), emitir el aviso y adjuntar el comprobante del depósito, a fin de dar seguimiento a la recuperación de los recursos. |
-| HU-18 | SC-29 | Graduación (cierre del apoyo) | Como personal central con la función de cierre asignada, deseo confirmar la graduación de la persona beneficiaria tras verificar los compromisos cumplidos (actividades realizadas, informes finales o minutas, visitas y pagos concluidos), a fin de dar por concluido formalmente el apoyo. |
+| HU-17 | SC-24 | Gestión de reintegros | Como personal central con función jurídica, deseo registrar el requerimiento de reintegro (acuerdo del comité, motivo, monto o valor de planta y cuenta bancaria de devolución), emitir el aviso y dejar registrado el comprobante y el resultado de su revisión, a fin de dar seguimiento a la recuperación de los recursos. |
+| HU-18 | SC-29 | Graduación de la persona beneficiaria | Como personal central con la función de graduación asignada, deseo verificar que la persona beneficiaria recibió el apoyo y cumplió las actividades comprometidas, y registrar su graduación con la documentación exigida por el programa, a fin de dejar constancia de la conclusión del apoyo. |
+
+Después de devolver el recurso, la persona beneficiaria adjunta el comprobante al requerimiento mediante HU-32. El SGD muestra «Comprobante recibido» y la fecha de entrega. Cuando se verifica la devolución, el personal registra «Reintegro confirmado» y la persona puede consultarlo.
+
+Cuando el programa admite el portal, la persona beneficiaria puede enviar el aviso de conclusión de actividades y adjuntar el informe final de actividades, si corresponde. El personal registra lo que recibe por los demás medios previstos. La persona beneficiaria puede consultar si se recibieron los documentos. El área responsable los revisa para determinar si procede la graduación.
 
 ## MOD-07 · Reportes y evaluación
 
