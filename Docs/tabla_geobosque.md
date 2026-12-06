@@ -1,12 +1,12 @@
-# Tabla de necesidades — Calculadora de masa forestal GeoBosque
+# Tabla de necesidades — Mexbosque
 
 > Fecha de elaboración y verificación documental: **2026-11-18**.
 > Alcance solicitado: consulta de tipos de bosques, matorrales y árboles; navegación entre años; comparación de mapas; estadísticas de cambios; transiciones de uso del suelo; causas documentadas; presentación relacionada de tablas y mapas.
-> Estructura de referencia: [Tabla de necesidades general de PROBOSQUE](<C:/Users/ROG/Documents/fepi/proyecto-fepi/Docs/TABLA_NECESIDADES.md>). Los IDs `CMF-###` pertenecen a este documento y no sustituyen los `NG-###` de aquella tabla.
+> Estructura de referencia: [Tabla de necesidades general de PROBOSQUE](TABLA_NECESIDADES.md). Los IDs `CMF-###` pertenecen a este documento y no sustituyen los `NG-###` de aquella tabla.
 
 ## 1. Objeto y alcance
 
-Sustentar las necesidades que atenderá la calculadora de masa forestal de GeoBosque. En este documento, el nombre **calculadora de masa forestal** se refiere a consultar, comparar y cuantificar la **superficie y los cambios de cobertura y uso del suelo**. No se presupone que las hectáreas permitan calcular directamente toneladas de biomasa, carbono, volumen de madera o número de árboles.
+Sustentar las necesidades que atenderá Mexbosque, la calculadora de masa forestal. En este documento, el nombre **calculadora de masa forestal** se refiere a consultar, comparar y cuantificar la **superficie y los cambios de cobertura y uso del suelo**. No se presupone que las hectáreas permitan calcular directamente toneladas de biomasa, carbono, volumen de madera o número de árboles.
 
 La unidad de consulta será el territorio seleccionado, los periodos disponibles y las categorías de vegetación de la fuente. La identificación de árboles se ofrecerá al nivel respaldado por los datos: tipo de bosque, grupo o especie registrada. La cartografía de tipos de vegetación no acredita por sí sola la identificación de cada árbol.
 
@@ -32,13 +32,19 @@ Las páginas son las del **archivo PDF**, no la numeración de la Gaceta impresa
 
 | Clave | Fuente | Contenido verificado y uso |
 | --- | --- | --- |
-| **[RLGDFS]** | [Reglamento de la Ley General de Desarrollo Forestal Sustentable](<C:/Users/ROG/Documents/fepi/proyecto-fepi/Docs/Comun/Masa forestal/Reg_LGDFS.pdf>) | **P. 8, art. 13.IV, V y IX:** recursos por vegetación, afectaciones y dinámica de cambio. **P. 9, art. 14.IV.b–c:** escala, resolución, fecha y clases de interpretación, incluidos bosques, selvas, arbustos, matorrales y usos no forestales. **P. 9, art. 14.VI:** compilación y cálculo de resultados. **P. 10, art. 15.I y V:** superficies, cambios en el tiempo con su periodo y afectaciones. |
-| **[MGO25]** | [Manual General de Organización de PROBOSQUE](<C:/Users/ROG/Documents/fepi/proyecto-fepi/Docs/Comun/Manual Jurídico/dic161d.pdf>) | **P. 25, función 6 de la Dirección de Restauración y Fomento Forestal:** promover y gestionar la actualización del Inventario Estatal con CONAFOR. **P. 28, función 12 de la Subdirección de Servicios Ambientales y Manejo Integral Forestal:** gestionar, supervisar y validar su información técnica. |
-| **[RO-PSAH]** | [Reglas 2026 del Pago por Servicios Ambientales Hidrológicos](<C:/Users/ROG/Documents/fepi/proyecto-fepi/Docs/Comun/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf>) | **P. 8, §8.1.1.1:** superficie factible mediante análisis cartográfico y campo; formaciones, cobertura, tala y plagas. **P. 12, §8.1.2:** incidencia de cambio de uso del suelo, verificación y cartografía; presión de forestal a urbano o agrícola. Sustenta el uso de información territorial en este programa, no una aprobación automática mediante GeoBosque. |
-| **[TAB-NG]** | [Tabla de necesidades general](<C:/Users/ROG/Documents/fepi/proyecto-fepi/Docs/TABLA_NECESIDADES.md>) | **NG-012:** cobertura y superficie; **NG-013:** consulta de información geoespacial; **NG-014:** cambios de cobertura; **V-T07:** metodología satelital pendiente. Es antecedente del análisis, no fuente normativa independiente. |
-| **[INEGI-VI]** | [Ficha técnica local de Uso del Suelo y Vegetación, Serie VI](<C:/Users/ROG/Documents/geobosque/metadatos/FICHA_TECNICA CONJUNTO DE DATOS VECTORIALES DE USO DEL SUELO Y VEGETACIÓN ESCALA 1250 000 SERIE VI (Conjunto Nacional).txt>) | Escala **1:250 000**, clasificación de cubierta vegetal, fases sucesionales y usos agrícolas. Declara generación **2015–2017** con imágenes Landsat de **2014**. El año de imagen no debe confundirse con el de elaboración o publicación. |
-| **[GEO-README]** | [Descripción técnica de GeoBosque](<C:/Users/ROG/Documents/geobosque/README.md>) | Documenta el cruce de series VI y VII, estadísticas municipales, cartografía simplificada y carácter estimado de las áreas dibujadas. Describe insumos y procesamiento actuales; no prueba necesidades institucionales. |
+| **[RLGDFS]** | [Reglamento de la Ley General de Desarrollo Forestal Sustentable](<Comun/Masa forestal/Reg_LGDFS.pdf>) | **P. 8, art. 13.IV, V y IX:** recursos por vegetación, afectaciones y dinámica de cambio. **P. 9, art. 14.IV.b–c:** escala, resolución, fecha y clases de interpretación, incluidos bosques, selvas, arbustos, matorrales y usos no forestales. **P. 9, art. 14.VI:** compilación y cálculo de resultados. **P. 10, art. 15.I y V:** superficies, cambios en el tiempo con su periodo y afectaciones. |
+| **[MGO25]** | [Manual General de Organización de PROBOSQUE](<Comun/Manual Jurídico/dic161d.pdf>) | **P. 25, función 6 de la Dirección de Restauración y Fomento Forestal:** promover y gestionar la actualización del Inventario Estatal con CONAFOR. **P. 28, función 12 de la Subdirección de Servicios Ambientales y Manejo Integral Forestal:** gestionar, supervisar y validar su información técnica. |
+| **[RO-PSAH]** | [Reglas 2026 del Pago por Servicios Ambientales Hidrológicos](<Comun/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf>) | **P. 8, §8.1.1.1:** superficie factible mediante análisis cartográfico y campo; formaciones, cobertura, tala y plagas. **P. 12, §8.1.2:** incidencia de cambio de uso del suelo, verificación y cartografía; presión de forestal a urbano o agrícola. Sustenta el uso de información territorial en este programa, no una aprobación automática mediante GeoBosque. |
+| **[TAB-NG]** | [Tabla de necesidades general](TABLA_NECESIDADES.md) | **NG-012:** cobertura y superficie; **NG-013:** consulta de información geoespacial; **NG-014:** cambios de cobertura; **V-T07:** metodología satelital pendiente. Es antecedente del análisis, no fuente normativa independiente. |
+| **[INEGI-VI]** | [INEGI, Uso del Suelo y Vegetación, Serie VI](https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463598459) | Conjunto nacional a escala 1:250 000. La fecha de referencia de la Serie VI es 2014, según la guía de interpretación (§3). |
+| **[GEO-README]** | Descripción técnica del proyecto GeoBosque citado como antecedente | El análisis original documentó un cruce de series VI y VII y estadísticas municipales con geometrías simplificadas. Está pendiente conseguir una copia compartida del documento y de los insumos que permitan reproducir ese procesamiento. [V-CMF-06](#V-CMF-06). |
 | **[USUARIO]** | Solicitud de esta conversación, incorporada al alcance de §1 | Requiere tipos de vegetación y árboles, comparación entre años, estadísticas, razón del cambio de suelo y separación visual entre tabla y diferencias del mapa. |
+
+### Acceso compartido a los datos
+
+- **Clasificación de vegetación.** El portal de INEGI concentra las descargas de Uso del Suelo y Vegetación. La guía registra fechas de referencia de 2014 para la Serie VI y 2018 para la VII en §3. Descargar las capas y comprobar sus metadatos y la equivalencia de clases antes de adoptarlas para la comparación. [Descargas de INEGI](https://www.inegi.org.mx/temas/usosuelo/) · [Guía de interpretación, p. 13 del PDF](https://www.inegi.org.mx/contenidos/inegi/spc/doc/bibliografia/GICUSV.pdf#page=13).
+- **Pérdida de cobertura arbórea.** El catálogo y la descarga pública ofrecen las bandas de Hansen de la versión publicada. El equipo SIG debe confirmar la versión, el recorte y el uso del producto en Mexbosque. La banda de año de pérdida permite localizar eventos de pérdida arbórea. La clasificación del nuevo uso y la causa requieren fuentes adicionales. [Catálogo del producto](https://developers.google.com/earth-engine/datasets/catalog/UMD_hansen_global_forest_change_2025_v1_13) · [Descarga de los datos](https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/download.html).
+- **Evidencia de causa.** El insumo pendiente es un registro accesible de informes, inspecciones o afectaciones con lugar, fecha y responsable de validación. Mientras falte respaldo para un cambio, mostrar «causa no determinada». [V-CMF-05](#V-CMF-05).
 
 ## 4. Secuencia de consulta propuesta
 
@@ -115,7 +121,7 @@ Los siguientes criterios son **decisiones técnicas pendientes de validación** 
 | <a id="V-CMF-03"></a>**V-CMF-03** | Periodos comparables y frecuencia temporal por producto. | [RLGDFS] pide identificar el periodo, sin fijar una serie anual para GeoBosque. [INEGI-VI] distingue la elaboración 2015–2017 de las imágenes 2014; [GEO-README] utiliza series VI/VII y datos Hansen. | Registrar metadatos de cada producto y verificar fechas, leyendas y cobertura espacial. No atribuir una clasificación anual completa a una capa que solo registra pérdida arbórea. | CMF-003 y CMF-006 |
 | <a id="V-CMF-04"></a>**V-CMF-04** | Método definitivo de superficies, homologación, denominadores y tolerancias. | [RLGDFS] respalda cálculos; no prescribe las fórmulas ni la implementación de GeoBosque. [GEO-README] declara geometrías simplificadas para áreas dibujadas. | Documentar proyección, fuente de geometría, precisión, área común sin datos faltantes, tratamiento de permanencias y reglas de porcentaje. Verificar consistencia entre tabla y mapa. | CMF-004 |
 | <a id="V-CMF-05"></a>**V-CMF-05** | Evidencias causales, acceso a ellas y persona que valida la atribución. | [RLGDFS] clasifica afectaciones y [RO-PSAH] exige análisis y verificación; no se ha acreditado una base vinculada a cada transición de GeoBosque. | Solicitar registros de incendios, inspección, sanidad u otros informes pertinentes; definir asociación espacial y temporal y responsable de validación. Mantener «no determinada» mientras falte respaldo. | CMF-005 |
-| <a id="V-CMF-06"></a>**V-CMF-06** | Metadatos completos y explicación del alcance para cada capa. | Se verificaron la ficha Serie VI y el README; eso no acredita por sí solo todos los metadatos de Serie VII ni del producto Hansen utilizado. | Completar fichas por producto, con versión, observación, publicación, escala o resolución, clasificación, procesamiento y limitaciones. | CMF-006 |
+| <a id="V-CMF-06"></a>**V-CMF-06** | Metadatos completos y explicación del alcance para cada capa. | Se verificaron la ficha Serie VI y el README; eso no acredita por sí solo todos los metadatos de Serie VII ni del producto Hansen utilizado. | Conseguir una liga compartida al antecedente original y completar las fichas de las capas elegidas con versión, observación, publicación, escala o resolución, clasificación, procesamiento y limitaciones. | CMF-006 |
 
 ## 8. Relación con la tabla general y resultado del análisis
 
@@ -126,6 +132,17 @@ Los siguientes criterios son **decisiones técnicas pendientes de validación** 
 | NG-014 — cambios de cobertura | CMF-003, CMF-004 y CMF-005 | Se separan comparación, cuantificación y causa para no atribuir a la cartografía una explicación que no contiene. |
 | V-T07 — metodología satelital pendiente | V-CMF-03 y V-CMF-04 | La navegación temporal y el cálculo requieren verificar comparabilidad y método. El art. 15.I.b de [RLGDFS] sustenta el contenido temporal, pero no resuelve esos detalles técnicos. |
 
+### Relación con las historias vigentes
+
+| Necesidad de producto | Servicio e historia | Sustento de este análisis |
+| --- | --- | --- |
+| C-01 · Tipos de vegetación | SE-07 · HU-28 | CMF-001 y CMF-002 |
+| C-02 · Comparación de periodos | SE-08 · HU-29 | CMF-003 |
+| C-03 · Cuantificación de cambios | SE-09 · HU-30 | CMF-004 |
+| C-04 · Causa documentada | SE-10 · HU-31 | CMF-005 |
+
+CMF-006 respalda la procedencia de los resultados de los cuatro servicios. [Necesidades vigentes en módulos](modulos.md#necesidades-del-módulo-mexbosque) · [Historias de Mexbosque](<historias de usuario.md#mod-14--mexbosque>).
+
 **Resultado:** existe fundamento para atender la consulta por tipos de vegetación y la cuantificación de cambios entre periodos. La interacción anual, la distribución de mapas y tablas, sus líneas divisorias y la selección relacionada son soluciones solicitadas para atender esa necesidad. La identificación de especies y la explicación causal dependen del detalle y evidencia disponibles. La tabla conserva **seis necesidades distintas por finalidad** y reúne los elementos visuales como condiciones de las necesidades correspondientes, sin multiplicar filas por cada control de pantalla.
 
 **Alcance de la revisión:** se contrastaron las citas centrales con el texto de los PDF originales del acervo y con los metadatos locales indicados. Los análisis del equipo se usaron como antecedentes. Los archivos escaneados sin texto no se utilizaron para afirmar ausencia de requisitos. No se modificó la tabla general de PROBOSQUE.
@@ -134,5 +151,5 @@ Los siguientes criterios son **decisiones técnicas pendientes de validación** 
 [MGO25]: <Comun/Manual Jurídico/dic161d.pdf>
 [RO-PSAH]: <Comun/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf>
 [TAB-NG]: <TABLA_NECESIDADES.md>
-[INEGI-VI]: <C:/Users/ROG/Documents/geobosque/metadatos/FICHA_TECNICA CONJUNTO DE DATOS VECTORIALES DE USO DEL SUELO Y VEGETACIÓN ESCALA 1250 000 SERIE VI (Conjunto Nacional).txt>
-[GEO-README]: <C:/Users/ROG/Documents/geobosque/README.md>
+[INEGI-VI]: https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463598459
+[GEO-README]: #V-CMF-06

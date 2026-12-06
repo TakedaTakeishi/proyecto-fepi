@@ -17,7 +17,7 @@
 | HU-06 | SC-05, SC-55 | Integración de expedientes y faltantes | Como personal central, deseo integrar o reclasificar expedientes con su historial, revisar la lista de aspirantes, verificar restricciones activas (Listado de Incumplidos y sanciones) y notificar documentos faltantes, a fin de turnar a evaluación solo los expedientes completos y ordenados. |
 | HU-32 | SC-07 | Entrega o corrección de documentos | Como solicitante o beneficiario, quiero agregar o corregir un documento solicitado para atender el requerimiento (por ejemplo, entregar una identificación faltante, reemplazar un acta ilegible o corregir un informe de actividades observado). |
 
-El documento queda asociado al requerimiento y vuelve a la revisión que lo pidió. [SC-07 · Complementación del expediente](Alan/Arquitectura_y_matriz_de_servicios.md#3-catálogo-general-de-servicios)
+El documento queda asociado al requerimiento y vuelve a la revisión que lo pidió. [SC-07 · Entrega o corrección de documentos](modulos.md#sc-07)
 
 ## MOD-03 · Evaluación y asignación
 

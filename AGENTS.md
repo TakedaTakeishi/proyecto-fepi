@@ -1,23 +1,12 @@
 # AGENTS.md — Proyecto SGD PROBOSQUE (FEPI)
 
-## Qué es y en qué fase estamos
+## Rama de implementación
 
-Sistema de Gestión Documental (SGD) para PROBOSQUE (organismo forestal del Estado de México). **Alcance vigente (desde 2026-09-22): dos dominios** —
+Paquete de trabajo para el Sistema de Gestión Documental de PROBOSQUE. El alcance comprende los seis programas de apoyo, con Restauración Forestal Integral como modalidad de Restauración Hidrológico-Forestal, y la consulta independiente de masa forestal de Mexbosque. El banco de germoplasma sigue fuera del alcance.
 
-1. **Control de masa forestal** (imágenes de satélite)
-2. **6 programas de apoyo** (los 6 `RO_2026_*.pdf`: PSAH, Restauración Hidrológico-Forestal, Capturando Carbono, Plantaciones Sustentables, Manejo Forestal Sustentable, Restauración Forestal Integral)
-
-**El banco de germoplasma quedó FUERA del alcance** (decisión del profesor, 2026-09-22): todo el trabajo previo está archivado en `Docs/Comun/germoplasma-archivo/` y no se cita desde los procesos vigentes.
-
-**Fase actual: sprint de 2 días (2026-09-22) para cerrar MF + PA** con cinco énfasis pedidos por el profesor: (1) documentos/datos de entrada y salida por paso (sección 12 de la plantilla, y retro-ajustar los 9 procesos 🟢), (2) requisitos de masa forestal — qué se clasifica y busca en los mapas satelitales (doc X-01), (3) objetivos de los 6 programas (X-02), (4) revisiones de los programas y sus formatos (X-03), (5) fiscalización y estadística (E-02/03/04 + MF-13 rescisión/reintegro + T-03). Reparto en el README raíz. El repo NO tiene código — solo fuentes (PDF/HTML/xlsx/docx) y documentos de análisis en Markdown. No generar andamiaje de software ni asumir stack tecnológico salvo que se pida explícitamente.
-
-## Estructura (reorganizada 2026-09-14; equipo reorganizado 2026-09-19)
-
-**Equipo:** documentan solo 4 investigadores — **Joni (`Docs/Joni/`), Leonardo (`Docs/Leo/`), Octavio (`Docs/Octavio/`) y Patatuchi (`Docs/Valeria/`)** (reparto 2026-09-22 en el README raíz). **Alan, Karina y Xareni son programadores** (no documentan; sus informes en `Reportes por reclamar/` son fuente de E-02). Estadística: **E-02/E-03/E-04** (E-01 se eliminó con germoplasma); MF-08 (reporte de resultados) absorbida por E-03; **MF-04/05/06 absorbidas al ciclo de los PA** (2026-09-22); **MF-13 = rescisión y reintegro** (en el README de Valeria figuraba como MF-08).
-
-- `Docs/Comun/` — **fuentes primarias compartidas**, por dominio: `Manual Jurídico/`, `Sitio web/` (copia offline de 39 páginas), `Programas de apoyo/` (con `Reportes por reclamar/`, `FIPASAHEM/`, `Comites/`), `Masa forestal/`, `Finanzas y adquisiciones/`, `Gestión documental y calidad/`, `Pendientes de revisión/`, `germoplasma-archivo/` (❌ fuera de alcance). Ver `Docs/Comun/README.md`.
-- Carpetas personales — **solo trabajo propio** (análisis, diagramas, reportes), con **análisis de procesos prefijados por ID** (p. ej. `Docs/Valeria/Masa_Forestal/MF-02_...md`, `Docs/Joni/Programas de apoyo/PA-01_...md`, donde el ID coincide con el del README): `Docs/Joni/` (PA-01, E-02, E-04, T-02 + `Diagramas/` con SVG generados por script), `Docs/Valeria/` (MF-01/02/03/07, E-03), `Docs/Leo/` y `Docs/Octavio/` (en construcción). `Docs/Alan/`, `Docs/Xareni/`, `Docs/Karina/` quedan como archivo/para código.
-- Regla: un documento fuente NO se duplica en carpetas personales; si alguien necesita una copia de trabajo, la mueve desde `Comun/` a su carpeta y lo anota.
+- La lista vigente de módulos y servicios se mantiene en `Docs/modulos.md`. Para historias, roles, arquitectura y sprints, consulta los enlaces del `README.md`.
+- En `Docs/Comun/` están las fuentes citadas y los formatos. Las carpetas personales conservan los análisis, diagramas de procedimiento y matrices usados como referencia. Una fuente se conserva en una sola ruta.
+- Vincula cualquier cambio funcional con su necesidad, su servicio, la historia y la entrega. Atiende los vacíos recogidos en el checklist y conserva los IDs de trazabilidad.
 
 ## Formato estándar para análisis de procedimientos (aplica a los 2 dominios)
 
@@ -58,5 +47,5 @@ Al revisar, corregir o consolidar una necesidad de `Docs/TABLA_NECESIDADES.md` o
 
 ## Git
 
-- Cada integrante trabaja en su carpeta (`Docs/Joni|Leo|Octavio|Valeria/`) y sube a su rama (`joni-rama`, `alan_rama`, `rama-karina`); el merge a `main` se hace al condensar avance, con mensaje `Merge: cambios de <nombre>`. **Jon es quien hace los merges**; commits estructurales/consolidación (p. ej. reorganizar el repo) van directo en `main`. No force-push sin pedirlo.
-- Idioma de documentos, commits y conversación: español.
+- Esta rama parte de `main` y concentra la documentación para el equipo que implementa. El trabajo de investigación y sus archivos históricos se consultan en `main` y en las ramas de los integrantes.
+- No hacer force-push sin permiso. Usar español en documentos y commits.
