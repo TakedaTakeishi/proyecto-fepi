@@ -1,12 +1,12 @@
 # Plan de entregas
 
-El primer sprint entrega **Capturando Carbono, PSAH y Manejo Forestal Sustentable**, junto con **Mexbosque** como recorrido independiente de masa forestal. El segundo incorpora **Plantaciones Sustentables, Restauración Hidrológico-Forestal y Guardabosques**. El tercero integra y verifica los seis programas.
+El primer sprint entrega **Capturando Carbono, PSAH y Manejo Forestal Sustentable**, junto con **Mexbosque**, aplicación pública independiente para consultar la masa forestal. El segundo incorpora **Plantaciones Sustentables, Restauración Hidrológico-Forestal y Guardabosques**. El tercero integra y verifica los seis programas.
 
 [Historias de usuario](<03-Historias-de-usuario.md>) · [Checklist de implementación](../Diseño/02-Checklist-de-implementacion.md) · [Reglas y variantes por programa](<../Diseño/Análisis de apoyo/Variantes-por-programa.md>)
 
 ## Sprint 1 · Martes 8 de diciembre de 2026
 
-**Entregar los tres programas de punta a punta.** El recorrido compartido incluye convocatoria, recepción con comprobante, cotejo, corrección de documentos cuando se solicite, evaluación, formalización, operación y cierre. Para formalizar se parte del resultado autorizado que ya comunicó PROBOSQUE por sus canales. El levantamiento y el dictamen técnico se aplican donde corresponda.
+**Entregar los tres programas de punta a punta.** El recorrido compartido incluye convocatoria, recepción con comprobante, cotejo, corrección de documentos cuando se solicite, evaluación, formalización, operación y cierre. Para formalizar se parte del resultado autorizado que ya comunicó PROBOSQUE por sus canales. El levantamiento y el dictamen técnico se aplican donde corresponda. El análisis geográfico del predio se trabaja en MOD-09 del SGD según las reglas de cada programa y el alcance viable de la entrega. [Alcance inicial del SIG de programas](<../Diseño/03-Decisiones-de-implementacion.md#d-02>).
 
 | Recorrido | Historias principales | Qué demostrar |
 | --- | --- | --- |

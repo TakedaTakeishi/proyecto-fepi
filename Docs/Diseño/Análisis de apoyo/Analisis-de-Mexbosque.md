@@ -6,6 +6,8 @@
 
 ## 1. Objeto y alcance
 
+Mexbosque es una aplicación pública independiente. Sus consultas se obtienen de sus propias capas y evidencias. La cartografía de los expedientes de programas se trabaja en MOD-09 del SGD. [Arquitectura](../01-Arquitectura-propuesta.md#capas-y-módulos).
+
 Sustentar las necesidades que atenderá Mexbosque, la calculadora de masa forestal. En este documento, el nombre **calculadora de masa forestal** se refiere a consultar, comparar y cuantificar la **superficie y los cambios de cobertura y uso del suelo**. No se presupone que las hectáreas permitan calcular directamente toneladas de biomasa, carbono, volumen de madera o número de árboles.
 
 La unidad de consulta será el territorio seleccionado, los periodos disponibles y las categorías de vegetación de la fuente. La identificación de árboles se ofrecerá al nivel respaldado por los datos: tipo de bosque, grupo o especie registrada. La cartografía de tipos de vegetación no acredita por sí sola la identificación de cada árbol.

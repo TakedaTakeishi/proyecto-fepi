@@ -13,8 +13,8 @@
 | ID de HU | Servicio asociado | Título breve | Historia |
 | -------- | ----------------- | ------------ | -------- |
 | HU-04 | SC-04 | Envío de solicitud y comprobante | Como persona solicitante, deseo enviar mi solicitud con sus documentos (datos de la persona solicitante y de la segunda persona beneficiaria, municipio del predio y anexos) y recibir el comprobante de recepción con el folio de envío que genera el SGD al registrar el envío, con opción de recuperarlo después con ese folio y mi clave privada, a fin de iniciar mi trámite y acreditar la entrega. |
-| HU-05 | SC-05 | Revisión inicial en ventanilla | Como personal regional, deseo revisar en ventanilla las solicitudes recibidas (lista de verificación de documentos como identificación, CURP y actas, y coincidencia de datos) y turnarlas al área central, a fin de validar que la entrega inicial corresponda a lo solicitado. |
-| HU-06 | SC-05, SC-55 | Integración de expedientes y faltantes | Como personal central, deseo integrar expedientes con su historial y reclasificarlos cuando tenga asignada la función de archivo, revisar la lista de aspirantes, verificar restricciones activas (Listado de Incumplidos y sanciones) y notificar documentos faltantes, a fin de turnar a evaluación solo los expedientes completos y ordenados. |
+| HU-05 | SC-05 | Revisión inicial en ventanilla | Como personal regional, deseo revisar en ventanilla las solicitudes recibidas (lista de verificación de documentos como identificación, CURP y actas, y coincidencia de datos) e integrar los requisitos para abrir y turnar el expediente cuando corresponda a mi delegación según las reglas del programa, a fin de dejar constancia del cotejo inicial. |
+| HU-06 | SC-05, SC-55 | Integración de expedientes y faltantes | Como personal central, deseo revisar e integrar la documentación en el expediente según la etapa que establece el programa y reclasificarlo cuando tenga asignada la función de archivo, revisar la lista de aspirantes, verificar restricciones activas (Listado de Incumplidos y sanciones) y notificar documentos faltantes, a fin de turnar a evaluación solo los expedientes completos y ordenados. |
 | HU-32 | SC-07 | Entrega o corrección de documentos | Como persona solicitante o persona beneficiaria, quiero agregar o corregir un documento solicitado para atender el requerimiento (por ejemplo, entregar una identificación faltante, reemplazar un acta ilegible o corregir un informe de actividades observado). |
 
 El documento queda asociado al requerimiento y vuelve a la revisión que lo pidió. [SC-07 · Entrega o corrección de documentos](02-Modulos-y-servicios.md#sc-07)
@@ -91,6 +91,8 @@ El documento queda asociado al requerimiento y vuelve a la revisión que lo pidi
 | HU-27 | SE-06 | Inventario de carbono del predio | Como personal técnico de campo, deseo registrar y consultar el inventario de carbono del predio (sitios de muestreo y variables o reporte correspondiente), a fin de contar con el respaldo técnico requerido por el programa. |
 
 ## MOD-14 · Mexbosque
+
+Estas historias corresponden a la aplicación pública independiente de Mexbosque. El análisis de los predios de los programas se consulta en MOD-09.
 
 | ID de HU | Servicio asociado | Título breve | Historia |
 | -------- | ----------------- | ------------ | -------- |

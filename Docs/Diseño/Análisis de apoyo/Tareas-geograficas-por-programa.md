@@ -83,6 +83,8 @@ Estas tareas aparecen en **4 o 5 de los 5 programas con predio** (PSAH, RHF, CC,
 
 ## 4. Qué implica para la arquitectura
 
+Estas tareas corresponden al análisis geográfico de los predios de programas dentro del SGD (MOD-09). El equipo define las comprobaciones viables de la entrega según las capas y evidencias disponibles y aplica los criterios que indica cada programa. Mexbosque ofrece la consulta territorial desde su propia aplicación pública. [Alcance inicial del SIG de programas](../03-Decisiones-de-implementacion.md#d-02).
+
 **Un solo componente GIS para todos**, con lo que varía guardado como **parámetros por programa**, no como código distinto por programa:
 
 | Común (se construye una vez) | Configurable por programa |
