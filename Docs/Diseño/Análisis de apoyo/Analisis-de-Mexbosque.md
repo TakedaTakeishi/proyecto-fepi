@@ -2,7 +2,7 @@
 
 > Fecha de elaboración y verificación documental: **2026-11-18**.
 > Alcance solicitado: consulta de tipos de bosques, matorrales y árboles; navegación entre años; comparación de mapas; estadísticas de cambios; transiciones de uso del suelo; causas documentadas; presentación relacionada de tablas y mapas.
-> Estructura de referencia: [Tabla de necesidades general de PROBOSQUE](TABLA_NECESIDADES.md). Los IDs `CMF-###` pertenecen a este documento y no sustituyen los `NG-###` de aquella tabla.
+> Estructura de referencia: [Tabla de necesidades general de PROBOSQUE](<../../Pedidos por el profesor/01-Tabla-de-necesidades.md>). Los IDs `CMF-###` pertenecen a este documento y no sustituyen los `NG-###` de aquella tabla.
 
 ## 1. Objeto y alcance
 
@@ -32,10 +32,10 @@ Las páginas son las del **archivo PDF**, no la numeración de la Gaceta impresa
 
 | Clave | Fuente | Contenido verificado y uso |
 | --- | --- | --- |
-| **[RLGDFS]** | [Reglamento de la Ley General de Desarrollo Forestal Sustentable](<Fuentes/Masa forestal/Reg_LGDFS.pdf>) | **P. 8, art. 13.IV, V y IX:** recursos por vegetación, afectaciones y dinámica de cambio. **P. 9, art. 14.IV.b–c:** escala, resolución, fecha y clases de interpretación, incluidos bosques, selvas, arbustos, matorrales y usos no forestales. **P. 9, art. 14.VI:** compilación y cálculo de resultados. **P. 10, art. 15.I y V:** superficies, cambios en el tiempo con su periodo y afectaciones. |
-| **[MGO25]** | [Manual General de Organización de PROBOSQUE](<Fuentes/Manual Jurídico/dic161d.pdf>) | **P. 25, función 6 de la Dirección de Restauración y Fomento Forestal:** promover y gestionar la actualización del Inventario Estatal con CONAFOR. **P. 28, función 12 de la Subdirección de Servicios Ambientales y Manejo Integral Forestal:** gestionar, supervisar y validar su información técnica. |
-| **[RO-PSAH]** | [Reglas 2026 del Pago por Servicios Ambientales Hidrológicos](<Fuentes/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf>) | **P. 8, §8.1.1.1:** superficie factible mediante análisis cartográfico y campo; formaciones, cobertura, tala y plagas. **P. 12, §8.1.2:** incidencia de cambio de uso del suelo, verificación y cartografía; presión de forestal a urbano o agrícola. Sustenta el uso de información territorial en este programa, no una aprobación automática mediante GeoBosque. |
-| **[TAB-NG]** | [Tabla de necesidades general](TABLA_NECESIDADES.md) | **NG-012:** cobertura y superficie; **NG-013:** consulta de información geoespacial; **NG-014:** cambios de cobertura; **V-T07:** metodología satelital pendiente. Es antecedente del análisis, no fuente normativa independiente. |
+| **[RLGDFS]** | [Reglamento de la Ley General de Desarrollo Forestal Sustentable](<../../Fuentes/Masa forestal/Reg_LGDFS.pdf>) | **P. 8, art. 13.IV, V y IX:** recursos por vegetación, afectaciones y dinámica de cambio. **P. 9, art. 14.IV.b–c:** escala, resolución, fecha y clases de interpretación, incluidos bosques, selvas, arbustos, matorrales y usos no forestales. **P. 9, art. 14.VI:** compilación y cálculo de resultados. **P. 10, art. 15.I y V:** superficies, cambios en el tiempo con su periodo y afectaciones. |
+| **[MGO25]** | [Manual General de Organización de PROBOSQUE](<../../Fuentes/Manual Jurídico/dic161d.pdf>) | **P. 25, función 6 de la Dirección de Restauración y Fomento Forestal:** promover y gestionar la actualización del Inventario Estatal con CONAFOR. **P. 28, función 12 de la Subdirección de Servicios Ambientales y Manejo Integral Forestal:** gestionar, supervisar y validar su información técnica. |
+| **[RO-PSAH]** | [Reglas 2026 del Pago por Servicios Ambientales Hidrológicos](<../../Fuentes/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf>) | **P. 8, §8.1.1.1:** superficie factible mediante análisis cartográfico y campo; formaciones, cobertura, tala y plagas. **P. 12, §8.1.2:** incidencia de cambio de uso del suelo, verificación y cartografía; presión de forestal a urbano o agrícola. Sustenta el uso de información territorial en este programa, no una aprobación automática mediante GeoBosque. |
+| **[TAB-NG]** | [Tabla de necesidades general](<../../Pedidos por el profesor/01-Tabla-de-necesidades.md>) | **NG-012:** cobertura y superficie; **NG-013:** consulta de información geoespacial; **NG-014:** cambios de cobertura; **V-T07:** metodología satelital pendiente. Es antecedente del análisis, no fuente normativa independiente. |
 | **[INEGI-VI]** | [INEGI, Uso del Suelo y Vegetación, Serie VI](https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463598459) | Conjunto nacional a escala 1:250 000. La fecha de referencia de la Serie VI es 2014, según la guía de interpretación (§3). |
 | **[GEO-README]** | Descripción técnica del proyecto GeoBosque citado como antecedente | El análisis original documentó un cruce de series VI y VII y estadísticas municipales con geometrías simplificadas. Está pendiente conseguir una copia compartida del documento y de los insumos que permitan reproducir ese procesamiento. [V-CMF-06](#V-CMF-06). |
 | **[USUARIO]** | Solicitud de esta conversación, incorporada al alcance de §1 | Requiere tipos de vegetación y árboles, comparación entre años, estadísticas, razón del cambio de suelo y separación visual entre tabla y diferencias del mapa. |
@@ -141,15 +141,15 @@ Los siguientes criterios son **decisiones técnicas pendientes de validación** 
 | C-03 · Cuantificación de cambios | SE-09 · HU-30 | CMF-004 |
 | C-04 · Causa documentada | SE-10 · HU-31 | CMF-005 |
 
-CMF-006 respalda la procedencia de los resultados de los cuatro servicios. [Necesidades vigentes en módulos](modulos.md#necesidades-del-módulo-mexbosque) · [Historias de Mexbosque](<historias de usuario.md#mod-14--mexbosque>).
+CMF-006 respalda la procedencia de los resultados de los cuatro servicios. [Necesidades vigentes en módulos](<../../Pedidos por el profesor/02-Modulos-y-servicios.md#necesidades-del-módulo-mexbosque>) · [Historias de Mexbosque](<../../Pedidos por el profesor/03-Historias-de-usuario.md#mod-14--mexbosque>).
 
 **Resultado:** existe fundamento para atender la consulta por tipos de vegetación y la cuantificación de cambios entre periodos. La interacción anual, la distribución de mapas y tablas, sus líneas divisorias y la selección relacionada son soluciones solicitadas para atender esa necesidad. La identificación de especies y la explicación causal dependen del detalle y evidencia disponibles. La tabla conserva **seis necesidades distintas por finalidad** y reúne los elementos visuales como condiciones de las necesidades correspondientes, sin multiplicar filas por cada control de pantalla.
 
 **Alcance de la revisión:** se contrastaron las citas centrales con el texto de los PDF originales del acervo y con los metadatos locales indicados. Los análisis del equipo se usaron como antecedentes. Los archivos escaneados sin texto no se utilizaron para afirmar ausencia de requisitos. No se modificó la tabla general de PROBOSQUE.
 
-[RLGDFS]: <Fuentes/Masa forestal/Reg_LGDFS.pdf>
-[MGO25]: <Fuentes/Manual Jurídico/dic161d.pdf>
-[RO-PSAH]: <Fuentes/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf>
-[TAB-NG]: <TABLA_NECESIDADES.md>
+[RLGDFS]: <../../Fuentes/Masa forestal/Reg_LGDFS.pdf>
+[MGO25]: <../../Fuentes/Manual Jurídico/dic161d.pdf>
+[RO-PSAH]: <../../Fuentes/Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf>
+[TAB-NG]: <../../Pedidos por el profesor/01-Tabla-de-necesidades.md>
 [INEGI-VI]: https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463598459
 [GEO-README]: #V-CMF-06

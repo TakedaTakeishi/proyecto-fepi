@@ -1,5 +1,5 @@
-// Generador de los diagramas SVG de MF-13 (Rescisión y reintegro de recursos)
-// Mismo motor/estilo que Docs/Procesos/Diagramas/PA01/gen-diagramas.mjs (plantilla canónica)
+// Generador de los diagramas SVG de T-01 (Gestión documental y calidad ISO 9001)
+// Mismo motor/estilo que Docs/Operación de PROBOSQUE/Diagramas/PA01/gen-diagramas.mjs (plantilla canónica)
 // Uso: node gen-diagramas.mjs <dir-de-salida>
 import { writeFileSync } from 'fs';
 
@@ -115,111 +115,95 @@ class Diagram {
   }
 }
 
-// ------------------------------ MF13·A DETECCIÓN, RESCISIÓN Y REINTEGRO
+// -------------------- T01·A INSTRUMENTOS DE CONTROL Y CONSULTA ARCHIVÍSTICOS
 {
   const d = new Diagram({
-    title: 'MF13·A — Detección del incumplimiento, rescisión (baja) y reintegro',
+    title: 'T01·A — Instrumentos archivísticos (Cuadro, Guía Simple, Inventario)',
     lanes: [
-      { id: 'R28', name: 'Beneficiaria/o' }, { id: 'R29·R30', name: 'DRF / área responsable' },
-      { id: 'R20', name: 'UJIGEV' }, { id: 'R32·R38', name: 'Comité (FIPASAHEM/CAS)' },
-      { id: 'R15·R33', name: 'DAFGD · Fiduciaria' },
+      { id: 'R40·R41', name: 'Coordinadora de Archivos / SIA' }, { id: 'R27', name: 'Unidades (archivo de trámite)' },
+      { id: 'R42', name: 'Instancia de registro' }, { id: 'R26', name: 'Sitio (coordinacion_archivos)' },
     ],
-    laneW: 216, gutter: 24, bottom: 960,
+    laneW: 224, gutter: 24, bottom: 800,
   });
-  d.node('start', 1, 108, [], 'start');
-  d.node('A1', 1, 158, ['A1 · Detecta incumplimiento', '(minuta, informe, denuncia)']);
-  d.node('A2', 1, 232, ['A2 · Clasifica la causal', '(incumplimiento / baja)']);
-  d.node('A3', 2, 306, ['A3 · UJIGEV revisa listado', 'y predios con sanciones']);
-  d.node('A4', 0, 380, ['A4 · Notificación con', 'motivos a la beneficiaria']);
-  d.node('A5', 3, 455, ['A5 · Comité acuerda baja', 'y ordena reintegro (acta)']);
-  d.node('A6', 2, 530, ['A6 · Instruye a UJIGEV', 'gestionar la devolución']);
-  d.node('A7', 4, 605, ['A7 · DAFGD proporciona', 'cuenta (fiduciaria/PROB.)']);
-  d.node('A8', 0, 680, ['A8 · Beneficiaria reintegra', '(transferencia o cheque)']);
-  d.node('dec', 0, 755, ['¿Reintegra?'], 'dec');
-  d.node('A8c', 2, 830, ['A8c · Sanción del Comité', '(instruye a UJIGEV)']);
-  d.node('A9', 1, 905, ['A9 · Publica Listado de', 'Beneficiarias Incumplidas']);
-  d.node('end', 1, 945, [], 'end');
+  d.node('start', 0, 108, [], 'start');
+  d.node('A1', 0, 158, ['A1 · Opera el Sistema', 'Institucional de Archivos']);
+  d.node('A2', 1, 232, ['A2 · Aporta series y', 'expedientes por unidad']);
+  d.node('A3', 0, 306, ['A3 · Elabora/actualiza el', 'Cuadro de Clasificación']);
+  d.node('A4', 2, 380, ['A4 · Registro y validación', 'del Cuadro (dictamen)']);
+  d.node('A5', 0, 455, ['A5 · Elabora la Guía', 'Simple de Archivo']);
+  d.node('A6', 1, 530, ['A6 · Integra el Inventario', '(firmas: resp. + titular)']);
+  d.node('A7', 0, 605, ['A7 · Carátula de expediente', 'e instructivo de llenado']);
+  d.node('A8', 3, 680, ['A8 · Publica instrumentos', 'en el sitio']);
+  d.node('end', 3, 745, [], 'end');
   d.edge('start', 'A1');
   d.edge('A1', 'A2');
   d.edge('A2', 'A3');
   d.edge('A3', 'A4');
-  d.edge('A4', 'A5');
+  d.edge('A4', 'A5', { exit: 'bottom', enter: 'top', midY: 420 });
   d.edge('A5', 'A6');
   d.edge('A6', 'A7');
   d.edge('A7', 'A8');
-  d.edge('A8', 'dec');
-  d.edge('dec', 'A8c', { exit: 'left', enter: 'top' });
-  d.label('no', 300, 747, { anchor: 'end' });
-  d.edge('dec', 'A9', { exit: 'bottom', enter: 'top', midY: 868 });
-  d.label('sí (comprueba)', 120, 800, { anchor: 'start', size: 9.5 });
-  d.edge('A8c', 'A9', { exit: 'bottom', enter: 'top', midY: 885 });
-  d.edge('A9', 'end');
-  writeFileSync(process.argv[2] + '/MF13-A-rescision.svg', d.render(), 'utf8');
+  d.edge('A8', 'end');
+  writeFileSync(process.argv[2] + '/T01-A-archivo.svg', d.render(), 'utf8');
 }
 
-// --------------------------- MF13·B SUSPENSIÓN TEMPORAL Y SUBSANACIÓN
+// ------------------------- T01·B CICLO ISO 9001 (CERTIFICACIÓN Y AUDITORÍAS)
 {
   const d = new Diagram({
-    title: 'MF13·B — Suspensión temporal y subsanación (vía que evita la rescisión)',
+    title: 'T01·B — Sistema de Gestión de Calidad ISO 9001:2015 (cert. 2019CRE-811)',
     lanes: [
-      { id: 'R28', name: 'Beneficiaria/o' }, { id: 'R29·R30', name: 'DRF / área responsable' },
-      { id: 'R32·R38', name: 'Comité (FIPASAHEM/CAS)' }, { id: 'R20', name: 'UJIGEV' },
+      { id: 'R43', name: 'Responsable del SGC' }, { id: 'R44', name: 'Auditor interno' },
+      { id: 'R45', name: 'NYCE / IQNET (externo)' }, { id: 'R26', name: 'Sitio (certificacion_iso9001)' },
     ],
-    laneW: 216, gutter: 24, bottom: 580,
+    laneW: 224, gutter: 24, bottom: 760,
   });
-  d.node('start', 2, 108, [], 'start');
-  d.node('B1', 2, 158, ['B1 · Comité fija suspensión', 'temporal (periodo)']);
-  d.node('B2', 1, 232, ['B2 · Informa omisiones', 'y motivos a subsanar']);
-  d.node('B3', 0, 306, ['B3 · Beneficiaria subsana', 'y acredita']);
-  d.node('dec', 1, 380, ['¿Subsanó?'], 'dec');
-  d.node('B4', 2, 455, ['B4 · Levanta la suspensión', 'y continúa el apoyo']);
-  d.node('B5', 3, 455, ['B5 · Cancelación y baja', '(→ A5 · reintegro)']);
-  d.node('end', 2, 535, [], 'end');
+  d.node('start', 0, 108, [], 'start');
+  d.node('B1', 0, 158, ['B1 · Mantiene política y', 'objetivos de calidad']);
+  d.node('B2', 0, 232, ['B2 · Opera los 7 procesos', 'del alcance (formatos SGC)']);
+  d.node('B3', 1, 306, ['B3 · Auditoría interna', 'del SGC']);
+  d.node('B4', 2, 380, ['B4 · Auditoría externa', 'NYCE (acreditada ema)']);
+  d.node('B5', 2, 455, ['B5 · Emite certificado', '2019CRE-811 (2022-11-28)']);
+  d.node('dec', 2, 530, ['¿Recertifica antes', 'del 2025-10-10?'], 'dec');
+  d.node('B6', 3, 615, ['B6 · Publica certificados', 'en el sitio']);
+  d.node('B7', 0, 615, ['B7 · Sin cert. vigente', '(vencido → V-01)'], 'term');
+  d.node('end', 3, 690, [], 'end');
   d.edge('start', 'B1');
   d.edge('B1', 'B2');
   d.edge('B2', 'B3');
-  d.edge('B3', 'dec');
-  d.edge('dec', 'B4', { exit: 'bottom', enter: 'top', midY: 420 });
-  d.label('sí', 560, 412, { anchor: 'end' });
-  d.edge('dec', 'B5', { exit: 'right', enter: 'top' });
-  d.label('no', 830, 372, { anchor: 'start' });
-  d.edge('B4', 'end');
-  d.edge('B5', 'end', { exit: 'bottom', enter: 'top', midY: 500 });
-  writeFileSync(process.argv[2] + '/MF13-B-suspension.svg', d.render(), 'utf8');
+  d.edge('B3', 'B4');
+  d.edge('B4', 'B5');
+  d.edge('B5', 'dec');
+  d.edge('dec', 'B6', { exit: 'right', enter: 'top' });
+  d.label('sí', 830, 522, { anchor: 'start' });
+  d.edge('dec', 'B7', { exit: 'left', enter: 'top' });
+  d.label('no', 300, 560, { anchor: 'end' });
+  d.edge('B6', 'end');
+  writeFileSync(process.argv[2] + '/T01-B-iso9001.svg', d.render(), 'utf8');
 }
 
-// ------------- MF13·C MONTOS NO EJERCIDOS, REASIGNACIÓN Y EXCLUSIÓN DEL LISTADO
+// ---------------------- T01·C PADA, CONTROL DE TRÁMITES Y DIFUSIÓN
 {
   const d = new Diagram({
-    title: 'MF13·C — Montos no ejercidos, reasignación y exclusión del Listado',
+    title: 'T01·C — PADA, formatos de trámite y difusión',
     lanes: [
-      { id: 'R29·R30', name: 'DRF / área responsable' }, { id: 'R20', name: 'UJIGEV' },
-      { id: 'R32·R38', name: 'Comité' }, { id: 'R15', name: 'DAFGD' }, { id: 'R31→E-02', name: 'DRFF · Informe anual' },
+      { id: 'R40', name: 'Coordinadora de Archivos' }, { id: 'R22', name: 'Comité / GIPB' },
+      { id: 'R27', name: 'Unidades' }, { id: 'R26', name: 'Sitio (coordinacion_archivos)' },
     ],
-    laneW: 216, gutter: 24, bottom: 720,
+    laneW: 224, gutter: 24, bottom: 560,
   });
   d.node('start', 0, 108, [], 'start');
-  d.node('C1', 0, 158, ['C1 · Calcula monto no', 'ejercido (ajuste <70%)']);
-  d.node('C2', 2, 232, ['C2 · Comité acuerda reintegro', 'y reasignación (acta)']);
-  d.node('C3', 3, 306, ['C3 · Reasigna a predios', 'factibles sin cobertura']);
-  d.node('C4', 1, 380, ['C4 · Solicitud de exclusión', 'del Listado (prueba)']);
-  d.node('dec', 1, 455, ['¿Comprueba', 'cumplimiento?'], 'dec');
-  d.node('C5', 2, 545, ['C5 · Acuerda exclusión', 'del Listado']);
-  d.node('C6', 4, 545, ['C6 · Permanece en el Listado', '(sin 2.ª ministración)']);
-  d.node('C7', 4, 625, ['C7 · Cifras de reintegro', '→ informe anual (E-02)']);
-  d.node('end', 4, 685, [], 'end');
+  d.node('C1', 0, 158, ['C1 · Elabora el PADA', 'del ejercicio']);
+  d.node('C2', 1, 232, ['C2 · Aprueba en sesión', 'del GIPB / Comité']);
+  d.node('C3', 2, 306, ['C3 · Ejecuta acciones', 'por unidad (p. ej. DPTS)']);
+  d.node('C4', 0, 380, ['C4 · Informe anual de', 'cumplimiento del PADA']);
+  d.node('C5', 3, 455, ['C5 · Publica PADA e', 'informes en el sitio']);
+  d.node('end', 3, 515, [], 'end');
   d.edge('start', 'C1');
   d.edge('C1', 'C2');
   d.edge('C2', 'C3');
   d.edge('C3', 'C4');
-  d.edge('C4', 'dec');
-  d.edge('dec', 'C5', { exit: 'bottom', enter: 'top', midY: 505 });
-  d.label('sí', 560, 500, { anchor: 'end' });
-  d.edge('dec', 'C6', { exit: 'bottom', enter: 'top', midY: 515 });
-  d.label('no', 700, 505, { anchor: 'start', size: 9.5 });
-  d.edge('C5', 'C7', { exit: 'bottom', enter: 'top', midY: 590 });
-  d.edge('C6', 'C7');
-  d.edge('C7', 'end');
-  writeFileSync(process.argv[2] + '/MF13-C-reasignacion.svg', d.render(), 'utf8');
+  d.edge('C4', 'C5');
+  d.edge('C5', 'end');
+  writeFileSync(process.argv[2] + '/T01-C-pada.svg', d.render(), 'utf8');
 }
 console.log('OK');

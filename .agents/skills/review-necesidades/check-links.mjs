@@ -53,7 +53,7 @@ for (const f of targets) {
       const cands = [path.resolve(path.dirname(f), rel0), path.resolve(DOCS, rel0), path.resolve(cwd, rel0)];
       if (!cands.some(c => existsSync(c))) { console.log(`${rel}:${i + 1} ERROR roto [${m[1]}](${t})`); errors++; }
     }
-    if (path.basename(f) === 'TABLA_NECESIDADES.md' && l.includes('NG-')) {
+    if (path.basename(f) === '01-Tabla-de-necesidades.md' && l.includes('NG-')) {
       for (const m of l.matchAll(keyRe)) { console.log(`${rel}:${i + 1} WARN clave sin enlace: ${m[0]}`); warnings++; }
     }
   });

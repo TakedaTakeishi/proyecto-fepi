@@ -17,7 +17,7 @@
 | HU-06 | SC-05, SC-55 | Integración de expedientes y faltantes | Como personal central, deseo integrar o reclasificar expedientes con su historial, revisar la lista de aspirantes, verificar restricciones activas (Listado de Incumplidos y sanciones) y notificar documentos faltantes, a fin de turnar a evaluación solo los expedientes completos y ordenados. |
 | HU-32 | SC-07 | Entrega o corrección de documentos | Como solicitante o beneficiario, quiero agregar o corregir un documento solicitado para atender el requerimiento (por ejemplo, entregar una identificación faltante, reemplazar un acta ilegible o corregir un informe de actividades observado). |
 
-El documento queda asociado al requerimiento y vuelve a la revisión que lo pidió. [SC-07 · Entrega o corrección de documentos](modulos.md#sc-07)
+El documento queda asociado al requerimiento y vuelve a la revisión que lo pidió. [SC-07 · Entrega o corrección de documentos](02-Modulos-y-servicios.md#sc-07)
 
 ## MOD-03 · Evaluación y asignación
 
@@ -99,7 +99,7 @@ El documento queda asociado al requerimiento y vuelve a la revisión que lo pidi
 | HU-30 | SE-09 | Cuantificación de cambios de superficie | Como público general, deseo cuantificar los cambios de superficie de la vegetación y los usos del suelo entre periodos seleccionados (superficie inicial, final y variación), a fin de conocer cuánto aumentó o disminuyó cada cobertura. |
 | HU-31 | SE-10 | Consulta de causas documentadas | Como público general, deseo consultar las causas documentadas de los cambios de superficie observados (área, periodo y evidencia registrada), a fin de comprender los motivos de esas variaciones. |
 
-Las historias HU-28 a HU-31 corresponden, en ese orden, a las [necesidades C-01 a C-04](modulos.md#necesidades-del-módulo-mexbosque).
+Las historias HU-28 a HU-31 corresponden, en ese orden, a las [necesidades C-01 a C-04](02-Modulos-y-servicios.md#necesidades-del-módulo-mexbosque).
 
 ## Matriz de historias × servicios
 

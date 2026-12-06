@@ -132,4 +132,4 @@ flowchart TD
 
 ## 10. Nota de mantenimiento
 
-Documento técnico transversal **X-01** dentro del Módulo de Masa Forestal / SIG. Archivar en `Docs/Procesos/Masa%20forestal/X-01_CRITERIOS_CLASIFICACION_SATELITAL.md`. Establece las definiciones, umbrales radiométricos y modelos espectrales que alimentan operativamente a **MF-02**, **MF-03** y las alertas de fiscalización de **MF-07**.
+Documento técnico transversal **X-01** dentro del Módulo de Masa Forestal / SIG. Archivar en `Docs/Operación de PROBOSQUE/Masa%20forestal/X-01_CRITERIOS_CLASIFICACION_SATELITAL.md`. Establece las definiciones, umbrales radiométricos y modelos espectrales que alimentan operativamente a **MF-02**, **MF-03** y las alertas de fiscalización de **MF-07**.

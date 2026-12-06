@@ -26,7 +26,7 @@ Realizar las visitas periciales de inspección y auditoría técnica física en 
 |---|---|---|
 | [RO-PSAH] | `Programas de apoyo/RO_2026_PagoServiciosAmbientales_Hidrológicos.pdf` | pp. 4–5 (Definiciones: Verificación en campo, Cédula de Inspección); pp. 19–22 (Mecánica operativa: visitas periódicas, levantamiento de minutas, causales de suspensión de ministraciones y sanciones)[cite: 1]. |
 | [RO-CARB] | `Programas de apoyo/RO_2026_CapturandoCarbono.pdf` | pp. 9–11 (Obligaciones de los beneficiarios, cronograma de obras, auditoría física de reforestaciones y retención de carbono). |
-| [MAN-PROC] | [Manual de procedimientos de la DRFF de 2006](<../../Fuentes/Masa forestal/86_manualProcDirRestYFtoFtal.pdf#page=27>) | Las pp. 27–32 citadas en el análisis tratan del vale de planta y la colecta de germoplasma. La evidencia para la inspección y revisión regional queda pendiente en [V-T09](../../TABLA_NECESIDADES.md#V-T09). |
+| [MAN-PROC] | [Manual de procedimientos de la DRFF de 2006](<../../Fuentes/Masa forestal/86_manualProcDirRestYFtoFtal.pdf#page=27>) | Las pp. 27–32 citadas en el análisis tratan del vale de planta y la colecta de germoplasma. La evidencia para la inspección y revisión regional queda pendiente en [V-T09](<../../Pedidos por el profesor/01-Tabla-de-necesidades.md#V-T09>). |
 | [FO-503] | `Programas de apoyo/FORMATO_FO-PB-503_ReporteAvance_2026.docx` | Formato oficial de reporte de actividades y metas físicas reportadas por el beneficiario. ⚠ **No localizado en `Docs/Fuentes/`** → `V-MF07-04`. |
 | [LGDFS] | Ley General de Desarrollo Forestal Sustentable | Arts. 154, 156–158 (Atribuciones de inspección, vigilancia forestal y levantamiento de actas administrativas). |
 
@@ -141,7 +141,7 @@ flowchart TD
 
 ## 11. Nota de mantenimiento
 
-Documento técnico del proceso **MF-07** dentro del Dominio 1 (Masa Forestal)[cite: 1]. Archivar en `Docs/Procesos/Masa%20forestal/MF-07_INSPECCION_VIGILANCIA.md`[cite: 1]. Los resultados físicos auditados en este proceso alimentan directamente el entregable **E-03 (Estadísticas y panel de cierre anual de programas)**[cite: 1].
+Documento técnico del proceso **MF-07** dentro del Dominio 1 (Masa Forestal)[cite: 1]. Archivar en `Docs/Operación de PROBOSQUE/Masa%20forestal/MF-07_INSPECCION_VIGILANCIA.md`[cite: 1]. Los resultados físicos auditados en este proceso alimentan directamente el entregable **E-03 (Estadísticas y panel de cierre anual de programas)**[cite: 1].
 
 ---
 
@@ -155,5 +155,5 @@ Una fila por paso del §6 (retro-ajuste 2026-09-24, énfasis #1 del profesor). T
 | **MF07·P2** | Orden de P1; dispositivo móvil con GPS; beneficiario acreditado (BR-MF07-01) | Estado del arbolado, brechas cortafuego, obras de conservación de suelo; fotografías con metadatos EXIF | Evidencia georreferenciada (JPEG + EXIF WGS84, traza GPX/KML) |
 | **MF07·P3** | Hallazgos del recorrido; plantilla de minuta (**sin formato oficial** → `V-MF07-02`) | % de avance, observaciones del beneficiario, firmas | Minuta Circunstanciada de Inspección (firmada por duplicado) |
 | **MF07·P4** | Minuta + evidencias; reporte del beneficiario `FORMATO_FO-PB-503` (**citado en §2 pero sin archivo en `Docs/Fuentes/`** → `V-MF07-04`) | Calificación % de cumplimiento | Informe de Verificación Técnica de Campo |
-| **MF07·P5** | Informe de P4; umbral 80% (BR-MF07-03); manual de procedimientos responsable y sustento del dictamen por confirmar ([V-T09](../../TABLA_NECESIDADES.md#V-T09)) | Validación regional del avance | Dictamen de Inspección (favorable / suspensión temporal de pago) |
-| **MF07·P6** | Dictamen de P5 | Resolución administrativa | Acuerdo de liberación de ministración (→ proceso financiero) o turnado a rescisión y reintegro (`Docs/Procesos/Masa%20forestal/MF-13_RESCISION_REINTEGRO.md`) |
+| **MF07·P5** | Informe de P4; umbral 80% (BR-MF07-03); manual de procedimientos responsable y sustento del dictamen por confirmar ([V-T09](<../../Pedidos por el profesor/01-Tabla-de-necesidades.md#V-T09>)) | Validación regional del avance | Dictamen de Inspección (favorable / suspensión temporal de pago) |
+| **MF07·P6** | Dictamen de P5 | Resolución administrativa | Acuerdo de liberación de ministración (→ proceso financiero) o turnado a rescisión y reintegro (`Docs/Operación de PROBOSQUE/Masa%20forestal/MF-13_RESCISION_REINTEGRO.md`) |

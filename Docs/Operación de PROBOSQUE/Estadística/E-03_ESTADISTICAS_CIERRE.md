@@ -137,7 +137,7 @@ flowchart TD
 
 ## 11. Nota de mantenimiento
 
-Documento técnico del entregable especial **E-03** dentro del Dominio 1 (Masa Forestal)[cite: 1]. Archivar en `Docs/Procesos/Estad%C3%ADstica/E-03_ESTADISTICAS_CIERRE.md`[cite: 1]. Este reporte consolida y cierra el ciclo de los procesos **MF-01 a MF-07**, constituyendo el repositorio histórico de resultados institucionales de PROBOSQUE[cite: 1].
+Documento técnico del entregable especial **E-03** dentro del Dominio 1 (Masa Forestal)[cite: 1]. Archivar en `Docs/Operación de PROBOSQUE/Estad%C3%ADstica/E-03_ESTADISTICAS_CIERRE.md`[cite: 1]. Este reporte consolida y cierra el ciclo de los procesos **MF-01 a MF-07**, constituyendo el repositorio histórico de resultados institucionales de PROBOSQUE[cite: 1].
 
 ---
 

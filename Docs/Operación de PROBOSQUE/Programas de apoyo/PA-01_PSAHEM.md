@@ -107,7 +107,7 @@ Se reutilizan IDs de procesos previos cuando la unidad ya estaba definida (R13 O
 
 - **A1** Publicación en la **Gaceta** (27-ene-2026) y en el sitio de las RO y la Convocatoria [RO; CONV; BR-16 T-02·A8].
 - **A2** R28 integra la solicitud: [501A] + [502] + identificación + CURP + documento de propiedad/posesión (PHINA/ADDATE para núcleos; escritura, inmatriculación, constancia de posesión del Comisariado o del Ayuntamiento con plano y coordenadas) + actas RAN; plazo: día hábil siguiente de la publicación **hasta el 27-mar-2026** [RO 8.1; CONV CUARTA/QUINTA].
-- **A3** R29 recibe **en la DRF que corresponde al predio**, verifica requisitos, entrega **comprobante de recepción** y genera el **folio de solicitud**; faltantes: 5 días hábiles [RO 10.1·I; CONV CUARTA; 501A anverso] (acuse = comprobante; folio y entrega incompleta → `Docs/TABLA_NECESIDADES.md` §6 pend. 6).
+- **A3** R29 recibe **en la DRF que corresponde al predio**, verifica requisitos, entrega **comprobante de recepción** y genera el **folio de solicitud**; faltantes: 5 días hábiles [RO 10.1·I; CONV CUARTA; 501A anverso] (acuse = comprobante; folio y entrega incompleta → `Docs/Pedidos%20por%20el%20profesor/01-Tabla-de-necesidades.md` §6 pend. 6).
 - **A4** R29 abre el expediente y lo **turna en conjunto** al área ejecutora (no se reciben expedientes sueltos) [RO 8.1.1.2·II].
 - **A5** **Levantamiento en campo de la poligonal** y recopilación de datos técnicos (R29 + R30) [RO 10.1·I].
 - **A6** R30/R31 revisan, registran, integran, validan y **digitalizan** expedientes; los refrendos ≤3 años se validan con visita + nuevo dictamen jurídico [RO 10.1·II; BR-10].
@@ -139,7 +139,7 @@ Se reutilizan IDs de procesos previos cuando la unidad ya estaba definida (R13 O
 
 ## 8. Diagramas de actividad
 
-Generados por `Docs/Procesos/Diagramas/PA01/gen-diagramas.mjs` (editar el script, no los `.svg`).
+Generados por `Docs/Operación de PROBOSQUE/Diagramas/PA01/gen-diagramas.mjs` (editar el script, no los `.svg`).
 
 ![PA1·A](../Diagramas/PA01/PA1-A-solicitud.svg)
 
@@ -152,7 +152,7 @@ Generados por `Docs/Procesos/Diagramas/PA01/gen-diagramas.mjs` (editar el script
 | ID | Rol | Necesidad | P | Paso | Origen |
 |---|---|---|---|---|---|
 | N-01 | R28 | **Disponer de la información completa y vigente sobre dónde** (DRF que le corresponde por municipio), **hasta cuándo y qué documentos exactos** presentar | A | A2 | [CONV pdf pp. 8–9 tabla de 9 DRF con municipios]; [RO pdf pp. 10–12 §8.1.1.2 I–XII] |
-| N-02 | R28 | Que la entrega de su solicitud quede **comprobada con un acuse recuperable** | A | A3 | [501A hoja 2: "De este anexo se otorga a la persona solicitante comprobante de la recepción… con firma y sello de la Delegación"]; [CONV pdf p. 9 — "acuse" = comprobante; vacío folio/tiempo: `Docs/TABLA_NECESIDADES.md` §6 pend. 6] |
+| N-02 | R28 | Que la entrega de su solicitud quede **comprobada con un acuse recuperable** | A | A3 | [501A hoja 2: "De este anexo se otorga a la persona solicitante comprobante de la recepción… con firma y sello de la Delegación"]; [CONV pdf p. 9 — "acuse" = comprobante; vacío folio/tiempo: `Docs/Pedidos%20por%20el%20profesor/01-Tabla-de-necesidades.md` §6 pend. 6] |
 | N-03 | R29 | Que los requisitos puedan **verificarse con original y copia cotejada** (constancias de posesión del Comisariado o del Ayuntamiento, actas RAN, vigencia) | A | A3 | [RO pdf pp. 10–11 §8.1.1.2 VI–VII — exige original/cotejada, firmas de Presidencia/Secretaría/Tesorería, vigencia ligada al periodo del comisariado] |
 | N-04 | R29 | Que los faltantes **se comuniquen** y el plazo de **5 días hábiles se controle** antes del desechamiento | A | A3 | [CONV pdf p. 9: "contará con un término de cinco días hábiles… en caso de no complementar… se tendrá por desechada"] |
 | N-05 | R30 | Que **pueda localizarse el expediente de años anteriores** (folio de expediente) para el refrendo simplificado | A | A6 | [501A hoja 2 nota: "mencionando el folio del expediente donde se ubica dicha documentación"]; [RO pdf p. 19 §10.1·II] |

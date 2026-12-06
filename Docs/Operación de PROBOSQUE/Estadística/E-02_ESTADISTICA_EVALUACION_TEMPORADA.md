@@ -29,7 +29,7 @@
 | [FIN-AYS] | `Finanzas y adquisiciones/FINANZAS_AyudasYSubsidios_2026T2.pdf` | Formato oficial trimestral "Montos pagados por ayudas y subsidios" (verificado visualmente 2026-09-19: escaneado; el T2-2026 declara "NO APLICA") |
 | [RECL] | `Programas de apoyo/Reportes por reclamar/` (PSAHEM_Probosque_Informe.pdf + 2 docx + PNG) | Informes de investigación elaborados por el equipo (sep-2026) a partir de fuentes públicas — **secundarios**, no son los informes oficiales de ejecución |
 | [MGO25] | `Manual Jurídico/dic161d.pdf` | SSA/MIF f.2 "remitir información al Comité Técnico FIPASAHEM" **pdf p. 28**; DRFF f.1 avances a la DG **pdf p. 25**; UIPPE funciones de evaluación **pdf pp. 16–17** |
-| [T02] | `Docs/Procesos/Transversales/T02_MARCO_JURIDICO_INSTITUCIONAL.md` | El circuito A ocurre dentro de los comités que gobierna T-02 (acuerdos, actas, Gaceta); el Consejo Directivo aprueba las RO (PBE/…) |
+| [T02] | `Docs/Operación de PROBOSQUE/Transversales/T02_MARCO_JURIDICO_INSTITUCIONAL.md` | El circuito A ocurre dentro de los comités que gobierna T-02 (acuerdos, actas, Gaceta); el Consejo Directivo aprueba las RO (PBE/…) |
 
 > Convención: `pdf p.` = página del archivo PDF. En [RO-*] el pie de la Gaceta difiere del PDF (p. ej. RO-PSAH pdf p. 20 = pie impreso 42).
 
@@ -109,7 +109,7 @@ Reutilizo IDs previos (R13 OIC, R15 DAFGD, R19 DG, R20 UJIGEV, R21 UIPPE, R29 DR
 
 ## 8. Diagramas de actividad
 
-Generados por `Docs/Procesos/Diagramas/E02/gen-diagramas.mjs`.
+Generados por `Docs/Operación de PROBOSQUE/Diagramas/E02/gen-diagramas.mjs`.
 
 ![E2·A](../Diagramas/E02/E2-A-informe-anual.svg)
 

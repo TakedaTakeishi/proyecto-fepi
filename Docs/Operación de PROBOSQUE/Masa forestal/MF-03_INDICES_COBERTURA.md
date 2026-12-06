@@ -139,7 +139,7 @@ flowchart TD
 
 ## 11. Nota de mantenimiento
 
-Documento técnico del proceso **MF-03** dentro del Dominio 1 (Masa Forestal)[cite: 1]. Archivar en `Docs/Procesos/Masa%20forestal/MF-03_INDICES_COBERTURA.md`[cite: 1]. La cédula aprobatoria de cobertura y el porcentaje de dosel calculados en este proceso son el insumo obligatorio para que el expediente pase a **MF-04 (Aprobación en Comité Técnico y Asignación de Recursos)**[cite: 1].
+Documento técnico del proceso **MF-03** dentro del Dominio 1 (Masa Forestal)[cite: 1]. Archivar en `Docs/Operación de PROBOSQUE/Masa%20forestal/MF-03_INDICES_COBERTURA.md`[cite: 1]. La cédula aprobatoria de cobertura y el porcentaje de dosel calculados en este proceso son el insumo obligatorio para que el expediente pase a **MF-04 (Aprobación en Comité Técnico y Asignación de Recursos)**[cite: 1].
 
 ---
 
