@@ -128,7 +128,7 @@
     <!-- A2 (Beneficiario) -->
     <rect x="50" y="290" width="180" height="60" class="node" />
     <text x="140" y="315" class="node-text">
-        <tspan x="140" dy="0">PA6·A2 - Ingresar FO-PB-501B</tspan>
+        <tspan x="140" dy="0">PA6·A2 - Ingresar FO-PB-501A</tspan>
         <tspan x="140" dy="15">y entregar expediente</tspan>
     </text>
 

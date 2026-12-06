@@ -1,4 +1,4 @@
-# PA-06 · Restauración Forestal Integral (Restauración Ecológica de Ecosistemas Forestales)
+# PA-06 · Restauración Forestal Integral (concepto de RHF)
 
 > Plantilla adaptada para el Programa de Restauración Hidrológico-Forestal (Restauración Forestal Integral), alineada a los requerimientos técnicos del PTRFI y el mapa de procesos institucionales[cite: 13, 19, 22].
 > Fecha de análisis: 23 de septiembre de 2026. Método: extracción de lineamientos operativos, requisitos de geomática (shapefiles), roles del comité y fiscalización según el reparto del sprint[cite: 13].
@@ -6,17 +6,17 @@
 
 ## 1. Objeto y alcance
 
-**Incluye** el ciclo anual completo del Programa de Restauración Ecológica de Ecosistemas Forestales 2026: aprobación de reglas por el Comité de Admisión y Seguimiento → presentación de la Solicitud Única y el Proyecto Técnico de Restauración Forestal Integral (PTRFI) → validación de parámetros geomáticos (shapefiles) → integración de expedientes en Delegaciones Regionales → dictaminación técnica y jurídica → autorización de factibilidad y montos → firma del Contrato de Adhesión → primera ministración (70%) → ejecución de obras de conservación de suelos, captación de agua y reforestación → verificación en campo y minuta → pago final (30%) → informe final y graduación, o en su defecto, cancelación y reintegro por incumplimiento[cite: 15, 19, 22].
+**Incluye** el recorrido de Restauración Forestal Integral, concepto de Restauración Hidrológico-Forestal (RHF): aprobación de reglas por el Comité de Admisión y Seguimiento → presentación de la Solicitud Única y el Proyecto Técnico de Restauración Forestal Integral (PTRFI) → validación de parámetros geomáticos (shapefiles) → integración de expedientes en Delegaciones Regionales → dictaminación técnica y jurídica → autorización de factibilidad y montos → firma del Contrato de Adhesión → primera ministración (70%) → ejecución de obras de conservación de suelos, captación de agua y reforestación → verificación en campo y minuta → pago final (30%) → informe final y graduación, o en su defecto, cancelación y reintegro por incumplimiento[cite: 15, 19, 22].
 
-**Fuera del alcance:** La producción en vivero de la planta forestal que será donada/entregada para las acciones de reforestación del proyecto, la cual se gestiona mediante el proceso de Salida Externa (G9) y Viveros (G8)[cite: 13, 22].
+El [RO de RHF](<../../../Fuentes/Programas de apoyo/RO_2026_Restauración_Hidrológico-Forestal.pdf#page=5>) regula las dos modalidades de RFI. La entrega de planta se conserva como referencia operativa. El alcance del SGD para el proyecto se consulta en [HU-24](<../../03-Historias-de-usuario.md#mod-10--proyectos-de-restauración-integral>).
 
 ## 2. Base documental (claves de cita)
 
 | Clave | Archivo / ubicación | Qué aporta |
 |---|---|---|
 | [GUIA] | `GUÍA_ProyectoTécnico_RestauraciónForestalIntegral_2026_2.pdf` | Establece la estructura obligatoria del PTRFI, las dos modalidades de apoyo financiero ($30k y $14k), el catálogo de obras permitidas (zanjas, presas, terrazas) y los requerimientos estrictos para polígonos GIS[cite: 19, 28]. |
-| [RIC-RE] | `REGLAMENTO_Comite_RestauracionEcosistemas_2.pdf` | Reglamento Interno del Comité de Admisión y Seguimiento. Fija la composición del cuerpo colegiado, facultades para asignar recursos y decretar cancelaciones/reintegros[cite: 15, 24]. |
-| [501B] | `FORMATO_FO-PB-501B_SolicitudUnica_2026.docx` | Formato de Solicitud Única, incluye la declaratoria de no litigio y el listado de documentos de cotejo legal y técnico[cite: 23]. |
+| [RIC-RE] | [Reglamento del comité REEF](<../../../Fuentes/Programas de apoyo/Comites/REGLAMENTO_Comite_RestauracionEcosistemas.pdf>) | Referencia histórica del análisis para el programa Restauración Ecológica de Ecosistemas Forestales. El reglamento aplicable al comité de RHF se solicita en V-04 de [Revisiones y formatos](<../../../Diseño/Análisis de apoyo/Revisiones-y-formatos.md#7-vacíos>). |
+| [501A] | [Solicitud Única FO-PB-501A](<../../../Fuentes/Programas de apoyo/FORMATO_FO-PB-501A_SolicitudUnica_2026.docx>) | La hoja 1 identifica RFI en RHF con las modalidades uno y dos. La hoja 2 contiene el comprobante de recepción. |
 | [INFO] | `Probosque_Programa_Restauracion_Manejo_Forestal_Sustentable.docx` | Informe de investigación que detalla el marco operativo, los montos máximos por hectárea, y la mecánica de ministración 70/30[cite: 22]. |
 
 ## 3. Glosario de siglas
@@ -32,7 +32,7 @@
 |---|---|---|---|
 | R28 | Persona solicitante / beneficiaria | Propietarias/poseedoras de terrenos forestales degradados; responsables de firmar y cumplir el PTRFI[cite: 19, 23]. | Externo |
 | R33 | Prestador de Servicios Forestales (PSF) | Asesor técnico externo que elabora el PTRFI, define las obras de suelo (ej. presas de gavión) y supervisa su ejecución[cite: 19, 28]. | Externo |
-| R29 | DRF receptoras | Titulares de las 9 Delegaciones Regionales Forestales; reciben la solicitud FO-PB-501B, previenen faltantes y supervisan obras[cite: 22, 23]. | Interno desconcentrado |
+| R29 | DRF receptoras | Titulares de las 9 Delegaciones Regionales Forestales; reciben la solicitud FO-PB-501A, previenen faltantes y supervisan obras[cite: 22, 23]. | Interno desconcentrado |
 | R30 | Depto. Restauración Forestal | Área técnica encargada de evaluar el PTRFI, validar la topología de los shapefiles y emitir el dictamen técnico[cite: 15, 19]. | Interno |
 | R20 | UJIGEV (Jurídico) | Unidad Jurídica y de Igualdad de Género; elabora el dictamen jurídico de la propiedad y gestiona la recuperación de fondos[cite: 15, 22]. | Interno |
 | R31 | DRFF (Dir. Ejecutora) | Dirección de Restauración y Fomento Forestal; coordina la validación, emite contratos y solicita pagos[cite: 22]. | Interno |
@@ -62,8 +62,8 @@
 
 ### Proceso A — Aprobación, Solicitud y Dictaminación
 
-*   **PA6·A1** R32 (Comité) sesiona para aprobar criterios y montos del programa de Restauración Ecológica[cite: 15, 24].
-*   **PA6·A2** R33 (PSF) elabora el PTRFI y los polígonos GIS; R28 acude a la Ventanilla Regional (R29) para entregar la solicitud FO-PB-501B[cite: 19, 23].
+*   **PA6·A1** R32 (Comité de RHF) interviene conforme a las reglas de RHF[cite: 15, 24].
+*   **PA6·A2** R33 (PSF) elabora el PTRFI y los polígonos GIS; R28 acude a la Ventanilla Regional (R29) para entregar la solicitud FO-PB-501A [501A].
 *   **PA6·A3** R29 coteja la documentación y previene faltantes en un lapso de 5 días hábiles; luego turna el expediente[cite: 22, 23].
 *   **PA6·A4** R31 registra y digitaliza el expediente; R30 evalúa la topología del shapefile para asegurar que no hay traslapes históricos (-5 años)[cite: 19, 28].
 *   **PA6·A5** R20 emite el dictamen jurídico de tenencia de la tierra; R30 emite el dictamen técnico[cite: 15, 22].
@@ -103,7 +103,7 @@ Prioridad: **A** = obligatoria · **M** = media · **B** = deseable.
 
 ## 10. Registros que el SGD debe gestionar (catálogo documental)
 
-*   Solicitud Única (FO-PB-501B) y Acreditaciones Legales[cite: 23].
+*   Solicitud Única (FO-PB-501A) y Acreditaciones Legales[cite: 23].
 *   Archivos GIS (`.shp`, `.shx`, `.dbf`, `.prj`) estrictamente validados[cite: 19, 28].
 *   Documento PDF del Proyecto Técnico (PTRFI)[cite: 19, 28].
 *   Dictámenes (Técnico y Jurídico)[cite: 15, 22].
@@ -113,7 +113,7 @@ Prioridad: **A** = obligatoria · **M** = media · **B** = deseable.
 
 ## 11. Vacíos y siguientes pasos
 
-*   **V-01 Control de Insumos de Planta:** El programa exige reforestación obligatoria, pero no detalla cómo se vincula el PTRFI aprobado con el Vale de Salida de Planta de los viveros. El SGD debe automatizar la generación del Vale (G9) a partir del PTRFI.
+*   **V-01 · Vale de Salida de Planta.** Se conserva como antecedente del trámite. La entrega del SGD se guía por HU-24, que registra el PTRFI y su avance por modalidad y anualidad. [Alcance de viveros y planta, V-T10](<../../01-Tabla-de-necesidades.md#V-T10>).
 *   **Siguiente paso:** Desarrollar en el SGD el "Módulo Validador de Shapefiles" para que la carga de polígonos rechace automáticamente formatos inválidos antes de llegar al analista (R30).
 
 ## 12. Tabla de entrada/salida por paso (Fiscalización y Trazabilidad)
@@ -121,8 +121,8 @@ Prioridad: **A** = obligatoria · **M** = media · **B** = deseable.
 | Paso | Actor | Documento / Dato de Entrada (Fuente) | Datos Capturados en Sistema | Documento de Salida (Formato) |
 |---|---|---|---|---|
 | **PA6·A1** | R32 (Comité) | RO y Presupuesto asignado[cite: 15] | Fechas de convocatoria, topes financieros. | Acta de Sesión del Comité[cite: 15, 24] |
-| **PA6·A2** | R28 / R33 | Guía de elaboración del PTRFI[cite: 19, 28] | Costo desglosado de obras, degradación ASSOD. | PTRFI, Shapefiles, FO-PB-501B[cite: 19, 23] |
-| **PA6·A3** | R29 (DRF) | Expediente físico y mapas[cite: 23] | Folio de ingreso, checklist (FO-PB-501B). | Comprobante de Recepción[cite: 23] |
+| **PA6·A2** | R28 / R33 | Guía de elaboración del PTRFI[cite: 19, 28] | Costo desglosado de obras, degradación ASSOD. | PTRFI, Shapefiles, FO-PB-501A [501A] |
+| **PA6·A3** | R29 (DRF) | Expediente físico y mapas[cite: 23] | Folio de ingreso, checklist (FO-PB-501A). | Comprobante de Recepción[cite: 23] |
 | **PA6·A4** | R31 / R30 | Expediente digitalizado[cite: 19] | Análisis de traslapes (-5 años), topología. | Reporte de Validación Topológica[cite: 19, 28] |
 | **PA6·A5** | R20 / R30 | Reportes de validación y legales[cite: 15] | Puntaje de factibilidad, legalidad de tenencia. | Dictámenes Técnico y Jurídico[cite: 15, 22] |
 | **PA6·A6** | R32 (Comité) | Dictámenes emitidos[cite: 15, 24] | Aprobación de beneficiarios y montos. | Acta de Sesión y Listado de Factibles[cite: 15, 24] |

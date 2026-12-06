@@ -111,7 +111,7 @@ Prioridad: **A** = obligatoria · **M** = media · **B** = deseable.
 
 ## 11. Vacíos y siguientes pasos
 
-*   **V-01 Excepción de Vales:** La Mod 1 no recibe planta. El sistema debe tener una validación de negocio (BR) que impida generar un "Vale de Planta" si el concepto apoyado es "Restauración Forestal Integral Modalidad 1"[cite: 54].
+*   **V-01 · Vales de planta.** La modalidad uno de RFI comprende obras y preparación del sitio. La modalidad dos contempla planta adicional. Se conserva esa variante como referencia del trámite. El alcance del SGD para el proyecto se detalla en [HU-24](<../../03-Historias-de-usuario.md#mod-10--proyectos-de-restauración-integral>).
 *   **V-02 Cruce de Lista de Incumplidos:** El paso A4 (Integración) debe incorporar una llamada a la base de datos de PROBOSQUE para rechazar automáticamente solicitantes que aparezcan en el "Listado de Personas Beneficiarias Incumplidas"[cite: 54].
 *   **Siguiente paso:** Desarrollar en el SGD el motor de **Cálculo de Ajustes (C3)**, ya que la regla estipula que si se trabajó entre el 70% y el 99% del polígono, el pago final sufre recortes; si es menor al 70%, detona una alarma a UJIGEV para cancelación.
 

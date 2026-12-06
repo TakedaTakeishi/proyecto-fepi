@@ -109,7 +109,7 @@ Prioridad: **A** = obligatoria · **M** = media · **B** = deseable.
 ## 11. Vacíos y siguientes pasos
 
 *   **V-01 Restricción Navideña:** El concepto III (Mantenimiento Navideñas) no lleva recurso económico, solo planta y asesoría. El SGD debe bloquear la generación del pago del 70/30 si se selecciona este concepto en el FO-PB-501A[cite: 66, 75].
-*   **Siguiente paso:** Desarrollar en el Módulo de Finanzas del SGD la interconexión con el sistema de viveros (Salida G9), ya que la emisión del Vale de Planta en el paso B1 depende directamente de la disponibilidad del stock reportado por las Delegaciones.
+*   **Alcance del SGD.** Los vales y el movimiento de planta se conservan como referencia operativa. En el Sprint 2 se registra la evaluación de sobrevivencia conforme a [HU-14 y SC-47](<../../03-Historias-de-usuario.md#mod-05--seguimiento-y-cumplimiento>).
 
 ## 12. Tabla de entrada/salida por paso (Fiscalización y Trazabilidad)
 

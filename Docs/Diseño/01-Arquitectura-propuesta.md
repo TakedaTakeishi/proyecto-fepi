@@ -67,7 +67,7 @@ Esta sección define los perfiles y los permisos que se usan en todo el SGD. Cad
 | Perfil | Quién actúa y dónde tiene acceso |
 | --- | --- |
 | Público general | Quien consulta una convocatoria vigente o los datos públicos de Mexbosque. |
-| Persona solicitante | Quien presenta una solicitud. Para recuperar el comprobante, consultar su solicitud o responder a un requerimiento del trámite usa el folio y la clave privada. |
+| Persona solicitante | Quien presenta una solicitud. Para recuperar el comprobante, consultar su solicitud o responder a un requerimiento del trámite usa el folio de envío del SGD y la clave privada. |
 | Persona beneficiaria | Quien tiene un apoyo autorizado y una cuenta vinculada a ese apoyo, programa y ejercicio. Consulta sus avisos y atiende requerimientos de su expediente. |
 | Personal regional | Personal de la Delegación Regional Forestal que atiende los trámites de su región. El cotejo inicial se hace en ventanilla. |
 | Personal central | Personal del área central que interviene según su función asignada, por ejemplo Jurídico, dictaminación técnica, archivo o el área responsable del programa. |
@@ -84,7 +84,7 @@ La convocatoria y las reglas usan «persona solicitante» para el trámite. El t
 | HU-01 · SC-02 | Coordinador del programa | Crear y editar el borrador de la convocatoria de su programa. |
 | HU-02 · SC-50 | Personal central · publicación | Publicar la convocatoria autorizada de los programas asignados. |
 | HU-03 · SC-03 | Público general | Consultar convocatorias vigentes y descargar documentos públicos. |
-| HU-04 · SC-04 | Persona solicitante | Presentar su solicitud y recuperar su comprobante con folio y clave privada. |
+| HU-04 · SC-04 | Persona solicitante | Presentar su solicitud. Al registrar el envío, el SGD genera el folio de envío y emite el comprobante de recepción. La persona solicitante puede recuperarlo con ese folio y la clave privada. |
 | HU-04 · SC-04 | Personal regional · ventanilla | Capturar y registrar una solicitud recibida en su delegación. |
 | HU-05 · SC-05 | Personal regional · ventanilla | Cotejar las solicitudes de su delegación y turnarlas al área central. |
 | HU-06 · SC-05, SC-55 | Personal central · integración | Integrar expedientes asignados, consultar aspirantes, comprobar restricciones y avisar de los documentos faltantes. |
@@ -124,14 +124,14 @@ La convocatoria y las reglas usan «persona solicitante» para el trámite. El t
 | HU-29 · SE-08 | Público general y personal central | Consultar la comparación pública de vegetación entre periodos en Mexbosque. |
 | HU-30 · SE-09 | Público general y personal central | Consultar las cifras públicas de cambios de superficie en Mexbosque. |
 | HU-31 · SE-10 | Público general y personal central | Consultar la evidencia pública de las causas documentadas en Mexbosque. |
-| HU-32 · SC-07 | Persona solicitante | Entregar o corregir documentos solicitados para su propio trámite con folio y clave privada. |
+| HU-32 · SC-07 | Persona solicitante | Entregar o corregir documentos solicitados para su propio trámite con el folio de envío y la clave privada. |
 | HU-32 · SC-07 | Persona beneficiaria | Entregar o corregir documentos solicitados para el expediente de su propio apoyo en su cuenta. |
 
 ## Flujo de datos y documentos
 
 | Momento | Entrada y resultado que deben quedar vinculados |
 | --- | --- |
-| Convocatoria y recepción | La convocatoria autorizada aporta programa, fechas y formatos. SC-04 registra la solicitud y sus anexos y emite el acuse al enviar, aunque el cotejo esté pendiente. El turno parte del municipio del predio y de la relación con la delegación prevista en la convocatoria. |
+| Convocatoria y recepción | La convocatoria autorizada aporta programa, fechas y formatos. SC-04 registra la solicitud y sus anexos. Al registrar el envío, genera el folio de envío del SGD y emite el comprobante de recepción con ese folio, aunque el cotejo esté pendiente. El mismo comprobante se puede recuperar con el folio de envío y la clave privada. El turno parte del municipio del predio y de la relación con la delegación prevista en la convocatoria. |
 | Cotejo e integración | Ventanilla deja el resultado del cotejo de la solicitud. El área central integra los documentos, registra su validación y las restricciones y emite el aviso de faltantes que corresponda. SC-07 conserva el documento entregado o corregido asociado al requerimiento y lo devuelve a la revisión que lo pidió, también durante el seguimiento. |
 | Dictámenes y asignación | Jurídico registra su dictamen y el personal técnico registra el suyo cuando aplica. El coordinador reúne los insumos y organiza las listas de beneficiarios, espera y solicitudes rechazadas conforme al resultado autorizado. El expediente conserva el acuerdo o resultado recibido de la instancia que decide. |
 | Formalización y ministración | Se parte de un resultado autorizado y comunicado. Se vinculan el contrato firmado, los datos bancarios, los requisitos de la ministración, el aviso y el acuse o póliza de cobro. El trámite conserva la evidencia de la autorización o ejecución emitida por quien tenga esa atribución. |
@@ -150,8 +150,8 @@ Los IDs V-A conservan la referencia del análisis de Alan. Las personas o áreas
 | V-A04 · SC-29, NG-067 | Identificar la evidencia de conclusión, quién recibe el aviso y quién confirma la graduación por programa. En FSC, verificar por separado el documento del segundo pago y la evidencia de cierre. [Mapa de formatos](<Análisis de apoyo/Revisiones-y-formatos.md>). | Área responsable del programa y delegación. | Sprints 1 y 2 |
 | V-A05 · SE-06 | Acordar si el inventario de CC se captura por variables y sitios de muestreo o se adjunta como reporte. | Área técnica de Capturando Carbono. | Sprint 1 |
 | V-A06 y V-A09 · MOD-09 | Confirmar capas autorizadas, formatos, responsable de actualización y mecanismo de consulta o intercambio. Verificar el acceso al expediente durante una visita. [Tareas GIS](<Análisis de apoyo/Tareas-geograficas-por-programa.md>). | Personal SIG y personal de campo. | Sprints 1 y 2 |
-| V-A07 · SC-04, SC-05 | Acordar la relación entre folio de solicitud, expediente, programa y ejercicio. Verificar la correspondencia municipio–delegación de la convocatoria. [Pendiente sobre folio](<../Pedidos por el profesor/01-Tabla-de-necesidades.md#pend6>). | Equipo de implementación con ventanilla y archivo. | Sprint 1 |
-| V-A08 · Planta y SE-05 | Confirmar qué documentos registran la entrega o reposición de planta y la sustitución de Guardabosques en las variantes del segundo sprint. | Áreas responsables de RHF, Plantaciones y Guardabosques. | Sprint 2 |
+| V-A07 · SC-04, SC-05 | Acordar la correspondencia del folio de envío del SGD con el folio institucional de solicitud, el expediente, el programa y el ejercicio. El folio de envío se genera al registrar el envío. Verificar la correspondencia municipio–delegación de la convocatoria. [Pendiente sobre folio](<../Pedidos por el profesor/01-Tabla-de-necesidades.md#pend6>). | Equipo de implementación con ventanilla y archivo. | Sprint 1 |
+| V-A08 · SE-05 | Confirmar los documentos con que se registra la sustitución autorizada de una persona de Guardabosques. | Área responsable de Guardabosques. | Sprint 2 |
 | V-A10 · SC-18 | Confirmar quién integra y entrega los documentos a la instancia decisora, cuándo y qué acta o acuerdo se devuelve al expediente. | Secretaría técnica de la instancia correspondiente. | Sprints 1 y 2 |
 | V-A11 · SC-04, SC-51 | Confirmar cómo se configura el turno regional y si campo requiere consultar o capturar datos sin conexión. Si se requiere, acordar qué datos debe poder usar y cómo se registra el trabajo al restablecerse la conexión. | Ventanilla regional, personal técnico de campo y equipo de implementación. | Sprint 1 |
 | SC-22, NG-031 y NG-066 | Confirmar quién comprueba los requisitos y restricciones antes de la ministración, quién autoriza o ejecuta el pago y qué constancia queda en el SGD. | Finanzas y área ejecutora. | Sprint 1 |
