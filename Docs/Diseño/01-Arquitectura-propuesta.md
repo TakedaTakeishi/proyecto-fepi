@@ -1,6 +1,6 @@
 # Arquitectura del SGD PROBOSQUE
 
-Propuesta de implementación derivada de los documentos de Alan y alineada con el catálogo y las historias consolidadas. La primera entrega incluye Capturando Carbono, PSAH, Manejo Forestal Sustentable y Mexbosque. Los servicios, sus momentos y su cobertura se consultan en [módulos](<../Pedidos por el profesor/02-Modulos-y-servicios.md>). Las acciones y perfiles se detallan en las [32 historias](<../Pedidos por el profesor/03-Historias-de-usuario.md>) y sus pruebas se organizan en el [plan de entregas](<../Pedidos por el profesor/04-Plan-de-sprints.md>).
+Propuesta de implementación derivada de los documentos de Alan y alineada con el catálogo y las historias consolidadas. La primera entrega incluye Capturando Carbono, PSAH, Manejo Forestal Sustentable y Mexbosque. Los servicios, sus momentos y su cobertura se consultan en [módulos](<../Pedidos por el profesor/02-Modulos-y-servicios.md>). Los recorridos se detallan en las [32 historias](<../Pedidos por el profesor/03-Historias-de-usuario.md>) y sus pruebas se organizan en el [plan de entregas](<../Pedidos por el profesor/04-Plan-de-sprints.md>).
 
 ## Capas y módulos
 
@@ -14,8 +14,9 @@ Una aplicación web con un servidor monolítico modular. Los módulos comparten 
 
 ```mermaid
 flowchart TB
-    PUBLICO["Público y personas solicitantes"]
-    BEN["Personas beneficiarias"]
+    PUBLICO["Público general"]
+    SOL["Persona solicitante"]
+    BEN["Persona beneficiaria"]
     INT["Personal interno"]
 
     subgraph APP["Monolito modular"]
@@ -43,6 +44,7 @@ flowchart TB
     end
 
     PUBLICO --> PORTAL & CONSULTA
+    SOL --> PORTAL
     BEN --> CUENTA
     INT --> BANDEJA
     PORTAL -->|Convocatorias vigentes| CONV
@@ -60,17 +62,70 @@ flowchart TB
 
 ## Roles y permisos
 
-La [matriz de historias × roles](<../Pedidos por el profesor/03-Historias-de-usuario.md#matriz-de-historias--roles>) indica el responsable principal, las consultas complementarias y el acceso técnico de administración. La lógica de negocio comprueba el permiso para la acción concreta y su ámbito, con programa, región, función o expediente según corresponda.
+Esta sección define los perfiles y los permisos que se usan en todo el SGD. Cada acción interna se limita a la función asignada y al programa, la delegación, el ejercicio o el expediente que corresponda.
 
-| Perfil | Acciones y ámbito |
+| Perfil | Quién actúa y dónde tiene acceso |
 | --- | --- |
-| Público general | Consulta convocatorias vigentes y Mexbosque. Como solicitante, envía los documentos y recupera el comprobante o responde a requerimientos de su propio trámite con folio y clave privada. |
-| Personal regional | Captura y coteja solicitudes para su delegación y las turna al área central. Atiende el Proyecto Técnico RFI y los reportes, bajas y sustituciones de Guardabosques conforme a su función y a las autorizaciones. |
-| Personal central | Publica convocatorias autorizadas, integra expedientes y revisa restricciones y documentos. Interviene en contratos, evidencias, ministraciones, cierre y reportes según su función. Los permisos de dictaminación jurídica y técnica son distintos. |
-| Personal técnico de campo | Levanta poligonales, documenta visitas y sobrevivencia y registra la evidencia del inventario de carbono en los predios asignados, según el programa. |
-| Coordinador del programa | Prepara el borrador de la convocatoria, consulta dictámenes y ordena solicitudes para preparar las listas. Registra reasignaciones autorizadas y consulta avances y resultados de su programa. |
-| Persona beneficiaria | Accede a sus apoyos y avisos, y responde a requerimientos de documentos de su expediente. La cuenta se vincula a la persona y al apoyo autorizado del programa y ejercicio correspondientes. |
-| Administrador | Gestiona usuarios, permisos y configuración técnica. La operación de un trámite requiere la función operativa correspondiente. |
+| Público general | Quien consulta una convocatoria vigente o los datos públicos de Mexbosque. |
+| Persona solicitante | Quien presenta una solicitud. Para recuperar el comprobante, consultar su solicitud o responder a un requerimiento del trámite usa el folio y la clave privada. |
+| Persona beneficiaria | Quien tiene un apoyo autorizado y una cuenta vinculada a ese apoyo, programa y ejercicio. Consulta sus avisos y atiende requerimientos de su expediente. |
+| Personal regional | Personal de la Delegación Regional Forestal que atiende los trámites de su región. El cotejo inicial se hace en ventanilla. |
+| Personal central | Personal del área central que interviene según su función asignada, por ejemplo Jurídico, dictaminación técnica, archivo o el área responsable del programa. |
+| Personal técnico de campo | Personal comisionado para levantamientos y verificaciones en los predios asignados. |
+| Coordinador del programa | Personal que prepara la convocatoria y coordina, registra o consulta resultados dentro del programa a su cargo. |
+| Administrador | Personal que gestiona cuentas, permisos y configuración técnica. Para intervenir en un trámite se requiere la función operativa correspondiente. |
+
+La convocatoria y las reglas usan «persona solicitante» para el trámite. El término incluye también los núcleos agrarios y las personas jurídico colectivas en los casos previstos por el programa. [Convocatoria, pp. 4 y 11](<../Fuentes/Programas de apoyo/CONVOCATORIA_2026_Programas_Apoyo.pdf#page=4>) · [Reglas de Manejo Forestal Sustentable, p. 6](<../Fuentes/Programas de apoyo/RO_2026_ManejoForestalSustentable.pdf#page=6>).
+
+### Permisos por historia y servicio
+
+| Historia y servicio | Perfil y función | Acción y ámbito |
+| --- | --- | --- |
+| HU-01 · SC-02 | Coordinador del programa | Crear y editar el borrador de la convocatoria de su programa. |
+| HU-02 · SC-50 | Personal central · publicación | Publicar la convocatoria autorizada de los programas asignados. |
+| HU-03 · SC-03 | Público general | Consultar convocatorias vigentes y descargar documentos públicos. |
+| HU-04 · SC-04 | Persona solicitante | Presentar su solicitud y recuperar su comprobante con folio y clave privada. |
+| HU-04 · SC-04 | Personal regional · ventanilla | Capturar y registrar una solicitud recibida en su delegación. |
+| HU-05 · SC-05 | Personal regional · ventanilla | Cotejar las solicitudes de su delegación y turnarlas al área central. |
+| HU-06 · SC-05, SC-55 | Personal central · integración | Integrar expedientes asignados, consultar aspirantes, comprobar restricciones y avisar de los documentos faltantes. |
+| HU-06 · SC-05 | Personal central · archivo | Reclasificar expedientes en el ámbito de archivo asignado y conservar el historial. |
+| HU-06 · SC-55 | Persona solicitante | Consultar el aviso de faltantes de su propia solicitud. La respuesta se entrega mediante SC-07. |
+| HU-07 · SC-15 | Personal central · función jurídica | Registrar el dictamen jurídico de la solicitud asignada. |
+| HU-08 · SC-16 | Personal central · función técnica | Registrar la evaluación y el dictamen técnico de la solicitud asignada. |
+| HU-09 · SC-17, SC-18 | Coordinador del programa | Consultar los dictámenes e informes y preparar las listas de su programa conforme al resultado autorizado. |
+| HU-09 · SC-18 | Personal central | Consultar dictámenes e informes de los expedientes a su cargo. La responsabilidad de integrar y entregar el paquete a la instancia correspondiente queda por confirmar en V-A10. |
+| HU-10 · SC-19 | Personal central · formalización | Registrar el contrato, su formalización y los cambios autorizados del apoyo asignado. |
+| HU-11 · SC-22, SC-23 | Personal central · trámite de ministración | Verificar requisitos, calcular y tramitar la ministración, emitir su aviso y registrar el cobro con su comprobante. La autorización y la ejecución de la dispersión quedan [por confirmar](#decisiones-pendientes). |
+| HU-11 · SC-22 | Persona beneficiaria | Consultar el aviso de ministración de su propio apoyo. |
+| HU-12 · SC-25 | Coordinador del programa | Registrar el acuerdo y aplicar la reasignación autorizada en la lista de espera del programa y ejercicio correspondientes. |
+| HU-13 · SC-27 | Personal técnico de campo | Registrar la visita de verificación y su evidencia en el predio asignado. |
+| HU-14 · SC-47 | Personal técnico de campo | Registrar la evaluación de sobrevivencia y sus evidencias en el predio asignado. |
+| HU-15 · SC-28 | Personal central · seguimiento | Revisar las evidencias y los cambios de cobertura de los expedientes asignados. |
+| HU-15 · SC-28 | Coordinador del programa | Consultar las evidencias y resultados de seguimiento de su programa. |
+| HU-16 · SC-30 | Personal central · seguimiento | Registrar incumplimientos, suspensiones o bajas y emitir el aviso correspondiente en los expedientes asignados. |
+| HU-16 · SC-30 | Personal central · función jurídica | Registrar las altas y exclusiones autorizadas del Listado de Incumplidos. |
+| HU-16 · SC-30 | Persona beneficiaria | Consultar el aviso de incumplimiento de su propio apoyo. |
+| HU-17 · SC-24 | Personal central · función jurídica | Registrar el requerimiento de reintegro, emitir el aviso y adjuntar el comprobante en el expediente asignado. |
+| HU-17 · SC-24 | Persona beneficiaria | Consultar el aviso de reintegro de su propio apoyo. |
+| HU-18 · SC-29 | Personal central · cierre | Comprobar el cumplimiento y registrar la graduación del apoyo asignado. La función que confirma el cierre por programa queda por confirmar en V-A04. |
+| HU-19 · SC-33, SC-34 | Personal central · reportes | Generar cifras e integrar informes para los programas y ejercicios a su cargo. |
+| HU-19 · SC-33, SC-34 | Coordinador del programa | Consultar las cifras, los cortes y los informes de su programa. |
+| HU-20 · SC-35, SC-37 | Personal central · evaluación | Registrar y dar seguimiento a los requerimientos de información y evaluaciones a su cargo. |
+| HU-21 · SC-36 | Personal central · padrón | Integrar, actualizar y consultar el padrón y la lista de espera de los programas y ejercicios asignados. |
+| HU-21 · SC-36 | Coordinador del programa | Consultar el padrón y la lista de espera de su programa. |
+| HU-22 · SC-38, SC-40 | Personal central · función SIG | Registrar y comparar polígonos de los expedientes asignados y cruzarlos con los mapas de referencia aplicables. |
+| HU-23 · SC-51 | Personal técnico de campo | Registrar el levantamiento inicial de la poligonal del predio asignado. |
+| HU-24 · SE-01 | Personal regional | Registrar y dar seguimiento al Proyecto Técnico RFI de su delegación. |
+| HU-25 · SE-02, SE-03 | Personal central | Registrar los estudios técnicos y documentos de certificación FSC de los expedientes de Manejo Forestal Sustentable que le correspondan. |
+| HU-26 · SE-04, SE-05 | Personal regional | Registrar reportes, evaluaciones, bajas y sustituciones de Guardabosques de su delegación. Las bajas y sustituciones requieren la aprobación del CASPEG. |
+| HU-26 · SE-04, SE-05 | Personal central | Consultar el seguimiento de Guardabosques a su cargo. |
+| HU-27 · SE-06 | Personal técnico de campo | Registrar y consultar la evidencia del inventario de carbono de los predios asignados. |
+| HU-28 · SE-07 | Público general | Consultar los tipos de vegetación del territorio seleccionado en Mexbosque. |
+| HU-29 · SE-08 | Público general y personal central | Consultar la comparación pública de vegetación entre periodos en Mexbosque. |
+| HU-30 · SE-09 | Público general y personal central | Consultar las cifras públicas de cambios de superficie en Mexbosque. |
+| HU-31 · SE-10 | Público general y personal central | Consultar la evidencia pública de las causas documentadas en Mexbosque. |
+| HU-32 · SC-07 | Persona solicitante | Entregar o corregir documentos solicitados para su propio trámite con folio y clave privada. |
+| HU-32 · SC-07 | Persona beneficiaria | Entregar o corregir documentos solicitados para el expediente de su propio apoyo en su cuenta. |
 
 ## Flujo de datos y documentos
 

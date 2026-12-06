@@ -17,7 +17,7 @@ Para empezar, localiza en el plan las historias de tu entrega y usa el checklist
 
 ## Diseño
 
-- **Arquitectura propuesta.** Capas, permisos, flujo de datos y decisiones por validar. [Arquitectura propuesta](<Diseño/01-Arquitectura-propuesta.md>).
+- **Arquitectura propuesta.** Capas, flujo de datos y decisiones por validar. Los perfiles y las acciones permitidas por historia y servicio se consultan en esta sección. [Arquitectura propuesta](<Diseño/01-Arquitectura-propuesta.md>) · [Roles y permisos](<Diseño/01-Arquitectura-propuesta.md#roles-y-permisos>).
 - **Checklist.** Comprobaciones para cada sprint y pendientes del equipo. [Checklist de implementación](<Diseño/02-Checklist-de-implementacion.md>).
 - **Análisis de apoyo.** Reglas según el programa, requisitos geográficos, formatos y criterios de cálculo de Mexbosque. [Variantes por programa](<Diseño/Análisis de apoyo/Variantes-por-programa.md>) · [Tareas geográficas](<Diseño/Análisis de apoyo/Tareas-geograficas-por-programa.md>) · [Revisiones y formatos](<Diseño/Análisis de apoyo/Revisiones-y-formatos.md>) · [Análisis de Mexbosque](<Diseño/Análisis de apoyo/Analisis-de-Mexbosque.md>).
 
