@@ -129,6 +129,161 @@ El perfil **Coordinador del programa** tiene el permiso de preparar el borrador 
 | HU-32 · SC-07        | Persona solicitante                           | Entregar o corregir documentos solicitados para su propio trámite con el folio de envío y la clave privada.                                                                                                                                                                                                                                                                          |
 | HU-32 · SC-07        | Persona beneficiaria                          | Entregar o corregir los documentos solicitados en un requerimiento y consultar la fecha en que se recibieron.                                                                                                                                                                                                                                                                        |
 
+### Permisos por programa
+
+Las siguientes tablas especializan la matriz general para la primera entrega: [CC](#permisos-cc), [PSAH](#permisos-psah) y [MFS](#permisos-mfs). Conservan los IDs de historias y servicios y los mismos perfiles. Describen los permisos funcionales previstos; la disponibilidad de cada captura en la aplicación se consulta en el [seguimiento de implementación](../../../FEPIW/SEGUIMIENTO_HISTORIAS.md).
+
+En las tres tablas, las acciones internas requieren la función y el ámbito asignados: programa y ejercicio, delegación para atención regional y expediente o predio cuando corresponda. La persona solicitante accede solo a su trámite mediante folio de envío y clave privada; la persona beneficiaria, a los apoyos vinculados a su cuenta. El **Administrador** administra cuentas, permisos y configuración técnica de los tres programas; para operar un trámite necesita además el perfil, la función y el ámbito correspondientes. No tiene una historia de trámite propia en esta matriz.
+
+La convocatoria conjunta se prepara y publica una sola vez para todos los programas incluidos. Las listas, reasignaciones y medidas registran resultados autorizados por la instancia competente. Se conservan las verificaciones **V-A10** (integración y entrega del paquete a la instancia decisora), **V-A04** (responsables y documentos de conclusión y graduación) y las relativas a ministración, cobro y reintegro de [Verificaciones institucionales](#verificaciones-institucionales).
+
+Base del desglose: [catálogo de módulos y servicios](<../Pedidos por el profesor/02-Modulos-y-servicios.md>), [historias de usuario](<../Pedidos por el profesor/03-Historias-de-usuario.md>), [variantes por programa](<Análisis de apoyo/Variantes-por-programa.md>) y [tareas geográficas por programa](<Análisis de apoyo/Tareas-geograficas-por-programa.md>).
+
+<a id="permisos-cc"></a>
+
+#### CC · Capturando Carbono
+
+Particularidades tomadas del [procedimiento de Capturando Carbono](<../Pedidos por el profesor/Operación de PROBOSQUE/Programas de apoyo/PA-03-capturando-carbono.md>): solicitud FO-PB-501A, inventario de carbono, pago único del 100 % para superficies de hasta 5 ha y dos ministraciones 70/30 para superficies mayores de 5 ha, con la evidencia exigible para la entrega final y la graduación.
+
+| Historia y servicio | Perfil y función | Acción y ámbito |
+| --- | --- | --- |
+| HU-01 · SC-02 | Coordinador del programa | Crear, editar, previsualizar o eliminar el borrador de la convocatoria que incluya CC, dentro de los programas a su cargo. |
+| HU-02 · SC-50 | Coordinador del programa | Publicar la convocatoria autorizada y sus documentos para CC; si es conjunta, mantener una sola publicación para todos los programas incluidos. |
+| HU-03 · SC-03 | Público general | Consultar la convocatoria vigente de CC y descargar sus reglas, formatos y documentos públicos. |
+| HU-04 · SC-04 | Persona solicitante | Presentar la solicitud FO-PB-501A de CC, los datos del anexo FO-PB-502 y los documentos exigibles. Recuperar el comprobante de recepción con el folio de envío y la clave privada. |
+| HU-04 · SC-04 | Personal regional · ventanilla | Capturar y registrar en ventanilla una solicitud de CC recibida en su delegación, con los documentos correspondientes. |
+| HU-05 · SC-05 | Personal regional · ventanilla | Cotejar la solicitud y los documentos de CC en su delegación; integrar los requisitos y abrir o entregar el expediente en la etapa prevista por las reglas. Conservar el folio institucional separado del folio de envío del SGD. |
+| HU-06 · SC-05, SC-55 | Personal central · integración | Revisar e integrar la documentación de CC, consultar aspirantes, comprobar restricciones y notificar faltantes en los expedientes de su ámbito. |
+| HU-06 · SC-05 | Personal central · archivo | Reclasificar expedientes en el ámbito de archivo asignado y conservar el historial. |
+| HU-06 · SC-55 | Persona solicitante | Consultar el aviso de faltantes de su propia solicitud. La respuesta se entrega mediante SC-07. |
+| HU-07 · SC-15 | Personal central · función jurídica | Registrar el dictamen jurídico de la solicitud CC asignada, con su resultado, fundamentos y documentos de respaldo. |
+| HU-08 · SC-16 | Personal central · función técnica | Registrar la evaluación y el dictamen técnico de la solicitud CC asignada, considerando los criterios de elegibilidad, superficie y evidencia técnica del predio. |
+| HU-09 · SC-17, SC-18 | Coordinador del programa | Consultar dictámenes e informes y preparar las listas de personas beneficiarias, de espera y de solicitudes rechazadas de CC, conforme al resultado autorizado y al presupuesto del ejercicio. |
+| HU-09 · SC-18 | Personal central | Consultar dictámenes e informes de los expedientes a su cargo. La responsabilidad de integrar y entregar el paquete a la instancia correspondiente queda por confirmar en V-A10. |
+| HU-10 · SC-19 | Personal central · contratos y apoyos | Usar los datos y la superficie aprobada del expediente CC para apoyar el contrato o convenio; registrar el documento firmado, los datos y cambios autorizados que correspondan a su función. |
+| HU-11 · SC-22, SC-23 | Personal central · trámite de ministración | Aplicar el pago único del 100 % para superficies de hasta 5 ha o el esquema 70/30 para superficies mayores; la segunda entrega requiere la evidencia técnica y el Informe Final de Actividades exigibles. Emitir el aviso, incorporar o revisar el comprobante y registrar fecha y monto del cobro solo después de verificar la evidencia. Se mantienen las verificaciones institucionales de ministración y cobro. |
+| HU-11 · SC-22, SC-23 | Persona beneficiaria | Consultar los avisos de ministración del apoyo CC vinculado a su cuenta, adjuntar el comprobante correspondiente y consultar si el cobro se confirmó. La entrega del comprobante no confirma por sí misma el cobro. |
+| HU-12 · SC-25 | Coordinador del programa | Registrar el acuerdo y aplicar la reasignación autorizada de recursos de CC a solicitudes de su lista de espera y ejercicio, dentro del monto disponible. |
+| HU-13 · SC-27 | Personal técnico de campo | Registrar la visita de verificación al predio CC asignado, con fecha, asistentes, fotografías georreferenciadas y minuta o formato firmado; incorporar la evidencia exigida antes de liberar la segunda ministración cuando corresponda. |
+| HU-15 · SC-28 | Personal central · seguimiento | Revisar las evidencias de las visitas y los cambios de cobertura o uso del suelo de los predios CC asignados, como respaldo del seguimiento de los compromisos del apoyo. |
+| HU-15 · SC-28 | Coordinador del programa | Consultar las evidencias y los resultados de seguimiento de los apoyos de CC a su cargo. |
+| HU-16 · SC-30 | Personal central · seguimiento | Registrar los incumplimientos, suspensiones o bajas de los apoyos asignados y emitir el aviso. Cuando corresponda, registrar el resultado autorizado de la subsanación. |
+| HU-16 · SC-30 | Personal central · función jurídica | Registrar las altas y exclusiones autorizadas del Listado de Incumplidos. |
+| HU-16 · SC-30 | Persona beneficiaria | Consultar el aviso de incumplimiento y el resultado de la subsanación. Si se solicitan documentos para acreditar la corrección, enviarlos mediante SC-07. |
+| HU-17 · SC-24 | Personal central · función jurídica | Usar la cuenta de PROBOSQUE que el área competente indique para el caso CC. Registrar y notificar el requerimiento autorizado, revisar o incorporar el comprobante y comunicar la confirmación solo cuando se verifique la devolución. |
+| HU-17 · SC-24 | Persona beneficiaria | Consultar el aviso de reintegro, adjuntar el comprobante al requerimiento mediante SC-07 y ver la fecha de recepción y si se confirmó la devolución. |
+| HU-18 · SC-29 | Personal regional · recepción | Registrar la recepción del aviso de conclusión y el Informe Final de Actividades FO-PB-509-A o la documentación de verificación admitida para el caso, cuando se entreguen a su delegación por los medios previstos. La recepción no registra por sí misma la graduación. |
+| HU-18 · SC-29 | Personal central · graduación | Verificar la recepción del apoyo y el cumplimiento de las actividades CC, y registrar la graduación con el aviso de conclusión y el Informe Final de Actividades FO-PB-509-A o la documentación de verificación admitida para el caso. La función responsable y los documentos exigibles se mantienen sujetos a V-A04. |
+| HU-18 · SC-29 | Persona beneficiaria | Consultar la recepción de los documentos de conclusión de su apoyo CC. Cuando el programa admita el portal, enviar el aviso de conclusión y el Informe Final de Actividades FO-PB-509-A o la documentación de verificación admitida para el caso. La entrega y la graduación se muestran como momentos distintos. |
+| HU-19 · SC-33, SC-34 | Personal central · reportes | Generar cifras y cortes fechados de personas beneficiarias, superficies y montos de CC; integrar los informes de los ejercicios a su cargo. |
+| HU-19 · SC-33, SC-34 | Coordinador del programa | Consultar cifras, cortes e informes de CC dentro de su ámbito. |
+| HU-20 · SC-35, SC-37 | Personal central · evaluación | Registrar los requerimientos de información a su cargo y darles seguimiento hasta documentar la entrega. Registrar los informes de evaluación externa y dar seguimiento a la atención de sus hallazgos. [Diseño del seguimiento](03-Decisiones-de-implementacion.md#d-10). |
+| HU-21 · SC-36 | Personal central · padrón | Integrar, actualizar y consultar el padrón y la lista de espera de CC, con asignaciones, bajas y sustituciones autorizadas de los ejercicios asignados. |
+| HU-21 · SC-36 | Coordinador del programa | Consultar el padrón y la lista de espera de CC a su cargo. |
+| HU-22 · SC-38, SC-40 | Personal central · función SIG | Registrar y comparar los polígonos del expediente CC asignado y cruzarlos con los mapas de referencia aplicables. En refrendos, conservar la comparación con el ejercicio anterior; el polígono puede variar conforme a las reglas del programa. |
+| HU-23 · SC-51 | Personal técnico de campo | Registrar el levantamiento inicial de la poligonal del predio CC asignado: vértices, superficie medida, fotografías georreferenciadas, fecha y firma. |
+| HU-27 · SE-06 | Personal técnico de campo | Registrar y consultar el inventario de carbono del predio CC asignado, con sitios de muestreo, variables dasométricas y el reporte o evidencia correspondiente. |
+| HU-32 · SC-07 | Persona solicitante | Entregar o corregir documentos requeridos de su solicitud CC con folio de envío y clave privada; conservar su vinculación con el requerimiento y la fecha de recepción. |
+| HU-32 · SC-07 | Persona beneficiaria | Entregar o corregir documentos requeridos del apoyo CC vinculado a su cuenta, incluidos informes, subsanación o comprobantes de reintegro cuando el aviso los solicite; consultar cuándo se recibieron y conservar el turno al área de origen. |
+
+<a id="permisos-psah"></a>
+
+#### PSAH · Pago por Servicios Ambientales Hidrológicos
+
+Particularidades tomadas del [procedimiento de PSAHEM](<../Pedidos por el profesor/Operación de PROBOSQUE/Programas de apoyo/PA-01_PSAHEM.md>): solicitud FO-PB-501A, expediente y polígono del predio, tratamiento del refrendo y pago en dos ministraciones 70/30 con informe final y minuta de verificación firmada para la segunda. Las excepciones de pago único deben corresponder al caso autorizado y conservar su fundamento; no se trasladan a PSAH los umbrales de superficie de CC. La cuenta de reintegro se confirma para el caso concreto en **V-A03**.
+
+| Historia y servicio | Perfil y función | Acción y ámbito |
+| --- | --- | --- |
+| HU-01 · SC-02 | Coordinador del programa | Crear, editar, previsualizar o eliminar el borrador de la convocatoria que incluya PSAH, dentro de los programas a su cargo. |
+| HU-02 · SC-50 | Coordinador del programa | Publicar la convocatoria autorizada y sus documentos para PSAH; si es conjunta, mantener una sola publicación para todos los programas incluidos. |
+| HU-03 · SC-03 | Público general | Consultar la convocatoria vigente de PSAH y descargar sus reglas, formatos y documentos públicos. |
+| HU-04 · SC-04 | Persona solicitante | Presentar la solicitud FO-PB-501A de PSAH, los datos del anexo FO-PB-502 y los documentos exigibles. Recuperar el comprobante de recepción con el folio de envío y la clave privada. |
+| HU-04 · SC-04 | Personal regional · ventanilla | Capturar y registrar en ventanilla una solicitud de PSAH recibida en su delegación, con los documentos correspondientes. |
+| HU-05 · SC-05 | Personal regional · ventanilla | Cotejar la solicitud y los documentos de PSAH en su delegación; integrar los requisitos y abrir o entregar el expediente en la etapa prevista por las reglas. Conservar el folio institucional separado del folio de envío del SGD. |
+| HU-06 · SC-05, SC-55 | Personal central · integración | Revisar e integrar la documentación de PSAH, consultar aspirantes, comprobar restricciones y notificar faltantes en los expedientes de su ámbito. En refrendos, vincular el expediente anterior y revisar la documentación actualizada sin omitir el nuevo dictamen jurídico. |
+| HU-06 · SC-05 | Personal central · archivo | Reclasificar expedientes en el ámbito de archivo asignado y conservar el historial. |
+| HU-06 · SC-55 | Persona solicitante | Consultar el aviso de faltantes de su propia solicitud. La respuesta se entrega mediante SC-07. |
+| HU-07 · SC-15 | Personal central · función jurídica | Registrar el dictamen jurídico de la solicitud PSAH asignada, con su resultado, fundamentos y documentos de respaldo. |
+| HU-08 · SC-16 | Personal central · función técnica | Registrar la evaluación y el dictamen técnico de la solicitud PSAH asignada, considerando los criterios de elegibilidad y cobertura del predio y la evidencia de campo y gabinete. |
+| HU-09 · SC-17, SC-18 | Coordinador del programa | Consultar dictámenes e informes y preparar las listas de personas beneficiarias, de espera y de solicitudes rechazadas de PSAH, conforme al resultado autorizado y al presupuesto del ejercicio. |
+| HU-09 · SC-18 | Personal central | Consultar dictámenes e informes de los expedientes a su cargo. La responsabilidad de integrar y entregar el paquete a la instancia correspondiente queda por confirmar en V-A10. |
+| HU-10 · SC-19 | Personal central · contratos y apoyos | Usar los datos y la superficie aprobada del expediente PSAH para apoyar el contrato o convenio; registrar el documento firmado, los datos y cambios autorizados que correspondan a su función. |
+| HU-11 · SC-22, SC-23 | Personal central · trámite de ministración | Tramitar el esquema 70/30; para la segunda entrega, verificar el informe final y la minuta de verificación en campo firmada. Si procede un pago único, conservar el fundamento del caso autorizado. Emitir el aviso, incorporar o revisar el comprobante y registrar fecha y monto del cobro solo después de verificar la evidencia. Se mantienen las verificaciones institucionales de ministración y cobro. |
+| HU-11 · SC-22, SC-23 | Persona beneficiaria | Consultar los avisos de ministración del apoyo PSAH vinculado a su cuenta, adjuntar el comprobante correspondiente y consultar si el cobro se confirmó. La entrega del comprobante no confirma por sí misma el cobro. |
+| HU-12 · SC-25 | Coordinador del programa | Registrar el acuerdo y aplicar la reasignación autorizada de recursos de PSAH a solicitudes de su lista de espera y ejercicio, dentro del monto disponible. |
+| HU-13 · SC-27 | Personal técnico de campo | Registrar la visita de verificación al predio PSAH asignado, con fecha, asistentes, fotografías georreferenciadas y minuta o formato firmado; incorporar la evidencia exigida antes de liberar la segunda ministración cuando corresponda. |
+| HU-15 · SC-28 | Personal central · seguimiento | Revisar las evidencias de las visitas y los cambios de cobertura o uso del suelo de los predios PSAH asignados, como respaldo del seguimiento de los compromisos del apoyo. |
+| HU-15 · SC-28 | Coordinador del programa | Consultar las evidencias y los resultados de seguimiento de los apoyos de PSAH a su cargo. |
+| HU-16 · SC-30 | Personal central · seguimiento | Registrar los incumplimientos, suspensiones o bajas de los apoyos asignados y emitir el aviso. Cuando corresponda, registrar el resultado autorizado de la subsanación. |
+| HU-16 · SC-30 | Personal central · función jurídica | Registrar las altas y exclusiones autorizadas del Listado de Incumplidos. |
+| HU-16 · SC-30 | Persona beneficiaria | Consultar el aviso de incumplimiento y el resultado de la subsanación. Si se solicitan documentos para acreditar la corrección, enviarlos mediante SC-07. |
+| HU-17 · SC-24 | Personal central · función jurídica | Verificar la cuenta de la fiduciaria aplicable a PSAH antes de notificar la devolución; conservar la validación de V-A03. Registrar y notificar el requerimiento autorizado, revisar o incorporar el comprobante y comunicar la confirmación solo cuando se verifique la devolución. |
+| HU-17 · SC-24 | Persona beneficiaria | Consultar el aviso de reintegro, adjuntar el comprobante al requerimiento mediante SC-07 y ver la fecha de recepción y si se confirmó la devolución. |
+| HU-18 · SC-29 | Personal regional · recepción | Registrar la recepción del aviso de conclusión, el informe final de actividades y la documentación de verificación que corresponda, cuando se entreguen a su delegación por los medios previstos. La recepción no registra por sí misma la graduación. |
+| HU-18 · SC-29 | Personal central · graduación | Verificar la recepción del apoyo y el cumplimiento de las actividades PSAH, y registrar la graduación con el aviso de conclusión, el informe final de actividades y la documentación de verificación que corresponda. La función responsable y los documentos exigibles se mantienen sujetos a V-A04. |
+| HU-18 · SC-29 | Persona beneficiaria | Consultar la recepción de los documentos de conclusión de su apoyo PSAH. Cuando el programa admita el portal, enviar el aviso de conclusión, el informe final de actividades y la documentación de verificación que corresponda. La entrega y la graduación se muestran como momentos distintos. |
+| HU-19 · SC-33, SC-34 | Personal central · reportes | Generar cifras y cortes fechados de personas beneficiarias, superficies y montos de PSAH; integrar los informes de los ejercicios a su cargo. |
+| HU-19 · SC-33, SC-34 | Coordinador del programa | Consultar cifras, cortes e informes de PSAH dentro de su ámbito. |
+| HU-20 · SC-35, SC-37 | Personal central · evaluación | Registrar los requerimientos de información a su cargo y darles seguimiento hasta documentar la entrega. Registrar los informes de evaluación externa y dar seguimiento a la atención de sus hallazgos. [Diseño del seguimiento](03-Decisiones-de-implementacion.md#d-10). |
+| HU-21 · SC-36 | Personal central · padrón | Integrar, actualizar y consultar el padrón y la lista de espera de PSAH, con asignaciones, bajas y sustituciones autorizadas de los ejercicios asignados. |
+| HU-21 · SC-36 | Coordinador del programa | Consultar el padrón y la lista de espera de PSAH a su cargo. |
+| HU-22 · SC-38, SC-40 | Personal central · función SIG | Registrar y comparar los polígonos del expediente PSAH asignado y cruzarlos con los mapas de referencia aplicables. En refrendos, verificar la correspondencia con el mismo polígono y el expediente anterior conforme a las reglas. |
+| HU-23 · SC-51 | Personal técnico de campo | Registrar el levantamiento inicial de la poligonal del predio PSAH asignado: vértices, superficie medida, fotografías georreferenciadas, fecha y firma. |
+| HU-32 · SC-07 | Persona solicitante | Entregar o corregir documentos requeridos de su solicitud PSAH con folio de envío y clave privada; conservar su vinculación con el requerimiento y la fecha de recepción. |
+| HU-32 · SC-07 | Persona beneficiaria | Entregar o corregir documentos requeridos del apoyo PSAH vinculado a su cuenta, incluidos informes, subsanación o comprobantes de reintegro cuando el aviso los solicite; consultar cuándo se recibieron y conservar el turno al área de origen. |
+
+<a id="permisos-mfs"></a>
+
+#### MFS · Manejo Forestal Sustentable
+
+Particularidades tomadas del [procedimiento de Manejo Forestal Sustentable](<../Pedidos por el profesor/Operación de PROBOSQUE/Programas de apoyo/PA-05-manejo-forestal.md>): solicitud FO-PB-501B y conceptos de Estudios Técnicos Forestales (ETF) o certificación FSC. ETF usa ministraciones 70/30; FSC, 50/50. La bitácora o documentación para autorizar el estudio y la solicitud o plan de auditoría se distinguen de los documentos que acreditan la graduación. El apoyo de un técnico externo para el polígono o estudio no crea un perfil adicional de acceso al SGD.
+
+| Historia y servicio | Perfil y función | Acción y ámbito |
+| --- | --- | --- |
+| HU-01 · SC-02 | Coordinador del programa | Crear, editar, previsualizar o eliminar el borrador de la convocatoria que incluya MFS, dentro de los programas a su cargo. |
+| HU-02 · SC-50 | Coordinador del programa | Publicar la convocatoria autorizada y sus documentos para MFS; si es conjunta, mantener una sola publicación para todos los programas incluidos. |
+| HU-03 · SC-03 | Público general | Consultar la convocatoria vigente de MFS y descargar sus reglas, formatos y documentos públicos. |
+| HU-04 · SC-04 | Persona solicitante | Presentar la solicitud FO-PB-501B de MFS, los datos del anexo FO-PB-502 y los documentos exigibles. Recuperar el comprobante de recepción con el folio de envío y la clave privada. |
+| HU-04 · SC-04 | Personal regional · ventanilla | Capturar y registrar en ventanilla una solicitud de MFS recibida en su delegación, con los documentos correspondientes. |
+| HU-05 · SC-05 | Personal regional · ventanilla | Cotejar la solicitud y los documentos de MFS en su delegación; integrar los requisitos y abrir o entregar el expediente en la etapa prevista por las reglas. Conservar el folio institucional separado del folio de envío del SGD. |
+| HU-06 · SC-05, SC-55 | Personal central · integración | Revisar e integrar la documentación de MFS, consultar aspirantes, comprobar restricciones y notificar faltantes en los expedientes de su ámbito. |
+| HU-06 · SC-05 | Personal central · archivo | Reclasificar expedientes en el ámbito de archivo asignado y conservar el historial. |
+| HU-06 · SC-55 | Persona solicitante | Consultar el aviso de faltantes de su propia solicitud. La respuesta se entrega mediante SC-07. |
+| HU-07 · SC-15 | Personal central · función jurídica | Registrar el dictamen jurídico de la solicitud MFS asignada, con su resultado, fundamentos y documentos de respaldo. |
+| HU-08 · SC-16 | Personal central · función técnica | Registrar la evaluación y el dictamen técnico de la solicitud MFS asignada, considerando los criterios del concepto ETF o FSC, la información del predio y el puntaje normativo cuando aplique. |
+| HU-09 · SC-17, SC-18 | Coordinador del programa | Consultar dictámenes e informes y preparar las listas de personas beneficiarias, de espera y de solicitudes rechazadas de MFS, conforme al resultado autorizado y al presupuesto del ejercicio. |
+| HU-09 · SC-18 | Personal central | Consultar dictámenes e informes de los expedientes a su cargo. La responsabilidad de integrar y entregar el paquete a la instancia correspondiente queda por confirmar en V-A10. |
+| HU-10 · SC-19 | Personal central · contratos y apoyos | Usar los datos y la superficie aprobada del expediente MFS para apoyar el contrato o convenio; registrar el documento firmado, los datos y cambios autorizados que correspondan a su función. |
+| HU-11 · SC-22, SC-23 | Personal central · trámite de ministración | Aplicar 70/30 para ETF o 50/50 para FSC. Verificar la bitácora o documentación para autorizar el estudio en ETF y la solicitud o plan de auditoría en FSC antes de tramitar la segunda entrega. Emitir el aviso, incorporar o revisar el comprobante y registrar fecha y monto del cobro solo después de verificar la evidencia. Se mantienen las verificaciones institucionales de ministración y cobro. |
+| HU-11 · SC-22, SC-23 | Persona beneficiaria | Consultar los avisos de ministración del apoyo MFS vinculado a su cuenta, adjuntar el comprobante correspondiente y consultar si el cobro se confirmó. La entrega del comprobante no confirma por sí misma el cobro. |
+| HU-12 · SC-25 | Coordinador del programa | Registrar el acuerdo y aplicar la reasignación autorizada de recursos de MFS a solicitudes de su lista de espera y ejercicio, dentro del monto disponible. |
+| HU-13 · SC-27 | Personal técnico de campo | Registrar las visitas de verificación que correspondan al expediente MFS asignado, con fecha, asistentes y evidencia. Su aplicación se vincula al concepto ETF o FSC y a los entregables exigibles; no se presupone una frecuencia fija ni un formato de cierre común a otros programas. |
+| HU-15 · SC-28 | Personal central · seguimiento | Revisar las evidencias técnicas y de cumplimiento de los expedientes MFS asignados, de acuerdo con el concepto ETF o FSC. No trasladar automáticamente las obligaciones de cobertura o el informe final propios de CC y PSAH. |
+| HU-15 · SC-28 | Coordinador del programa | Consultar las evidencias y los resultados de seguimiento de los apoyos de MFS a su cargo. |
+| HU-16 · SC-30 | Personal central · seguimiento | Registrar los incumplimientos, suspensiones o bajas de los apoyos asignados y emitir el aviso. Cuando corresponda, registrar el resultado autorizado de la subsanación. |
+| HU-16 · SC-30 | Personal central · función jurídica | Registrar las altas y exclusiones autorizadas del Listado de Incumplidos. |
+| HU-16 · SC-30 | Persona beneficiaria | Consultar el aviso de incumplimiento y el resultado de la subsanación. Si se solicitan documentos para acreditar la corrección, enviarlos mediante SC-07. |
+| HU-17 · SC-24 | Personal central · función jurídica | Usar la cuenta de PROBOSQUE que el área competente indique para el caso MFS. Registrar y notificar el requerimiento autorizado, revisar o incorporar el comprobante y comunicar la confirmación solo cuando se verifique la devolución. |
+| HU-17 · SC-24 | Persona beneficiaria | Consultar el aviso de reintegro, adjuntar el comprobante al requerimiento mediante SC-07 y ver la fecha de recepción y si se confirmó la devolución. |
+| HU-18 · SC-29 | Personal regional · recepción | Registrar la recepción del aviso de conclusión y los entregables ETF o FSC que correspondan al caso, cuando se entreguen a su delegación por los medios previstos. Distinguir el documento de segunda ministración del que acredita la conclusión. La recepción no registra por sí misma la graduación. |
+| HU-18 · SC-29 | Personal central · graduación | Verificar la recepción del apoyo y el cumplimiento de las actividades MFS, y registrar la graduación con el aviso de conclusión y los entregables ETF o FSC que correspondan al caso. Distinguir el documento de segunda ministración del que acredita la conclusión. La función responsable y los documentos exigibles se mantienen sujetos a V-A04. |
+| HU-18 · SC-29 | Persona beneficiaria | Consultar la recepción de los documentos de conclusión de su apoyo MFS. Cuando el programa admita el portal, enviar el aviso de conclusión y los entregables ETF o FSC que correspondan al caso. Distinguir el documento de segunda ministración del que acredita la conclusión. La entrega y la graduación se muestran como momentos distintos. |
+| HU-19 · SC-33, SC-34 | Personal central · reportes | Generar cifras y cortes fechados de personas beneficiarias, superficies y montos de MFS; integrar los informes de los ejercicios a su cargo. |
+| HU-19 · SC-33, SC-34 | Coordinador del programa | Consultar cifras, cortes e informes de MFS dentro de su ámbito. |
+| HU-20 · SC-35, SC-37 | Personal central · evaluación | Registrar los requerimientos de información a su cargo y darles seguimiento hasta documentar la entrega. Registrar los informes de evaluación externa y dar seguimiento a la atención de sus hallazgos. [Diseño del seguimiento](03-Decisiones-de-implementacion.md#d-10). |
+| HU-21 · SC-36 | Personal central · padrón | Integrar, actualizar y consultar el padrón y la lista de espera de MFS, con asignaciones, bajas y sustituciones autorizadas de los ejercicios asignados. |
+| HU-21 · SC-36 | Coordinador del programa | Consultar el padrón y la lista de espera de MFS a su cargo. |
+| HU-22 · SC-38, SC-40 | Personal central · función SIG | Registrar y comparar los polígonos del expediente MFS asignado y cruzarlos con los mapas de referencia aplicables. Conservar la procedencia de la cartografía que aporte la persona solicitante con apoyo de su técnico externo cuando corresponda a ETF. |
+| HU-23 · SC-51 | Personal técnico de campo | Registrar en el expediente asignado el levantamiento inicial de la poligonal que corresponda. En ETF, conservar la procedencia del polígono aportado por la persona solicitante con apoyo de un técnico externo; esta fila no obliga a duplicar ese trabajo con personal interno. Ver la particularidad de MFS en tareas geográficas. |
+| HU-25 · SE-02 | Personal central | Registrar y dar seguimiento a los Estudios Técnicos Forestales del expediente MFS asignado: prestador, bitácora o documentación para la autorización y entregables correspondientes. Diferenciar el respaldo de segunda ministración del resolutivo o documento de conclusión. |
+| HU-25 · SE-03 | Personal central | Registrar y dar seguimiento al proceso de certificación FSC del expediente MFS asignado: solicitud o plan de auditoría y las constancias correspondientes. Diferenciar el requisito de segunda ministración de la evidencia exigible para la graduación. |
+| HU-32 · SC-07 | Persona solicitante | Entregar o corregir documentos requeridos de su solicitud MFS con folio de envío y clave privada; conservar su vinculación con el requerimiento y la fecha de recepción. |
+| HU-32 · SC-07 | Persona beneficiaria | Entregar o corregir documentos requeridos del apoyo MFS vinculado a su cuenta, incluidos informes, subsanación o comprobantes de reintegro cuando el aviso los solicite; consultar cuándo se recibieron y conservar el turno al área de origen. |
+
+#### Delimitación de las tres matrices
+
+HU-14 · SC-47 (sobrevivencia de planta) corresponde a RHF y PS en las tareas geográficas revisadas, por lo que no se asigna como permiso específico de CC, PSAH o MFS. HU-24 · SE-01 pertenece a RFI/RHF y HU-26 · SE-04/SE-05 a Guardabosques. HU-25 · SE-02/SE-03 se incluye solo en MFS y HU-27 · SE-06 solo en CC. HU-28 a HU-31 · SE-07 a SE-10 permanecen en la aplicación pública independiente Mexbosque; su consulta pública no concede acceso a expedientes de ninguno de estos programas.
+
 ## Flujo de datos y documentos
 
 Consulta las [conexiones entre módulos](04-Integracion-de-modulos.md) para ver qué registro se comparte en cada paso y cómo se consulta desde las pantallas del trámite.
